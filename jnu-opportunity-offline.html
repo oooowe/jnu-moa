@@ -181,6 +181,10 @@
       .mini-cal {
         width: 17rem;
       }
+      /* 폰 '내 달력'에선 작은 달력을 화면 너비로 */
+      @media (max-width: 768px) {
+        .mini-cal { width: 100%; }
+      }
       .mini-cell {
         min-width: 0;
         padding-block-end: var(--spacing-1);
@@ -307,7 +311,7 @@
         Heading, Text, Button, Link, Token, Card, List, ListItem,
         SegmentedControl, SegmentedControlItem, MultiSelector, CheckboxInput, DropdownMenu, Collapsible,
         Drawer, DrawerHeader, BottomSheet, TabList, Tab, TextInput,
-        useCalendarDays, useGridFocus, Icon, useToast, InternationalizationProvider,
+        useCalendarDays, useGridFocus, Icon, useToast, InternationalizationProvider, Skeleton,
       } from '@astryxdesign/core';
       import {neutralTheme} from '@astryxdesign/theme-neutral';
 
@@ -625,6 +629,34 @@
         return `${isoLabel(n.deadline)} 마감.`;
       };
       const SrOnly = ({children}) => h`<${Text} className="sr-only">${children}</${Text}>`;
+      // 처음 불러오는 동안: 첫 문장·탭·검색창·목록 줄 모양의 자리표시 (화면 낭독기에는 '불러오는 중'만 읽힘)
+      function LoadingSkeleton({isNarrow}) {
+        const row = i => h`
+          <${HStack} key=${i} gap=${4} vAlign="start" paddingBlock=${3}>
+            ${!isNarrow && h`<${StackItem} size="static"><${Skeleton} width=${64} height=${40} index=${i} /></${StackItem}>`}
+            <${StackItem} size="fill">
+              <${VStack} gap=${2}>
+                <${Skeleton} width=${56} height=${14} index=${i} />
+                <${Skeleton} width="80%" height=${18} index=${i} />
+                <${Skeleton} width="50%" height=${14} index=${i} />
+              </${VStack}>
+            </${StackItem}>
+            <${StackItem} size="static"><${Skeleton} width=${44} height=${28} index=${i} /></${StackItem}>
+          </${HStack}>`;
+        return h`
+          <${VStack} gap=${6} role="status">
+            <${SrOnly}>공지를 불러오는 중…</${SrOnly}>
+            <${VStack} gap=${3} aria-hidden="true">
+              <${Skeleton} width=${120} height=${14} />
+              <${Skeleton} width=${isNarrow ? '85%' : 420} height=${36} />
+              <${Skeleton} width=${isNarrow ? '70%' : 360} height=${14} />
+            </${VStack}>
+            <${VStack} gap=${4} aria-hidden="true">
+              <${Skeleton} width="100%" height=${40} radius="rounded" />
+              ${[0, 1, 2, 3, 4].map(row)}
+            </${VStack}>
+          </${VStack}>`;
+      }
       // 분야 이름 + 아래 색 밑줄 (글자가 있으니 색을 못 구분해도 읽힌다)
       const CategoryMark = ({category, size = 'sm'}) => h`
         <${Text} type="supporting" size=${size} weight="medium" className=${`cat-mark cat-${CATEGORY_KEY[category] || 'none'}`}>${category}</${Text}>`;
@@ -1299,6 +1331,10 @@
           return h`
             <${VStack} gap=${5}>
               ${header}
+              <${MiniMonth} dayMap=${dayMap} month=${ym} selected=${selected} onPick=${setSelected} hint="날짜를 누르면 아래에 그날 일정이 나와요" />
+              <${DayDetail} iso=${selected} entry=${dayMap.get(selected)} onOpen=${onOpen} />
+              <${Divider} />
+              <${Heading} level=${3}>이달 남은 일정</${Heading}>
               ${monthDays.length === 0
                 ? h`<${Text} type="supporting">이번 달에는 학사일정도, 담은 공지 마감도 없어요. 목록에서 공지를 담아 보세요.</${Text}>`
                 : h`
@@ -1364,9 +1400,11 @@
       // ================================================================
       // 화면 조각 — 첫 문장 옆 작은 달력 (점: 담은 공지 마감, 짧은 줄: 학사일정)
       // ================================================================
-      function MiniMonth({dayMap, onPick}) {
+      // month를 주면 그 달을 보여 주고 제목·화살표는 숨긴다 (폰 '내 달력'에서 위쪽 달 이동 버튼을 같이 씀)
+      function MiniMonth({dayMap, onPick, month, selected, hint = '날짜를 누르면 내 달력에서 열려요'}) {
         const todayIso = toIso(todayStart());
-        const [ym, setYm] = useState(() => { const t = todayStart(); return {y: t.getFullYear(), m: t.getMonth() + 1}; });
+        const [ownYm, setYm] = useState(() => { const t = todayStart(); return {y: t.getFullYear(), m: t.getMonth() + 1}; });
+        const ym = month || ownYm;
         const shift = delta => { const d = new Date(ym.y, ym.m - 1 + delta, 1); setYm({y: d.getFullYear(), m: d.getMonth() + 1}); };
         const {weeks} = useCalendarDays({year: ym.y, month: ym.m, weekStartsOn: 0, hasVariableRowCount: true});
         // 이번 달이면 오늘, 다른 달이면 1일이 키보드 첫 칸
@@ -1380,14 +1418,14 @@
         });
         return h`
           <${VStack} gap=${2} className="mini-cal">
-            <${HStack} hAlign="between" vAlign="center" gap=${2}>
+            ${!month && h`<${HStack} hAlign="between" vAlign="center" gap=${2}>
               <${Text} weight="semibold" id="mini-cal-title" aria-live="polite">${ym.y !== todayStart().getFullYear() ? `${ym.y}년 ` : ''}${ym.m}월</${Text}>
               <${HStack} gap=${1}>
                 <${Button} label="이전 달" icon=${h`<${Icon} icon="chevronLeft" />`} isIconOnly variant="ghost" size="sm" onClick=${() => shift(-1)} />
                 <${Button} label="다음 달" icon=${h`<${Icon} icon="chevronRight" />`} isIconOnly variant="ghost" size="sm" onClick=${() => shift(1)} />
               </${HStack}>
-            </${HStack}>
-            <${VStack} gap=${0} role="grid" aria-labelledby="mini-cal-title" ref=${gridRef} onKeyDown=${handleKeyDown} onFocus=${handleFocus}>
+            </${HStack}>`}
+            <${VStack} gap=${0} role="grid" aria-labelledby=${month ? 'calendar-title' : 'mini-cal-title'} ref=${gridRef} onKeyDown=${handleKeyDown} onFocus=${handleFocus}>
               <${Grid} columns=${7} role="row">
                 ${['일', '월', '화', '수', '목', '금', '토'].map((d, i) => h`<${Text} key=${d} role="columnheader" aria-label=${WEEKDAYS[i]} type="supporting" size="xsm" justify="center">${d}</${Text}>`)}
               </${Grid}>
@@ -1401,7 +1439,7 @@
                     const urgent = saved.some(isUrgent);
                     return h`
                       <${VStack} key=${day.iso} role="gridcell" className="mini-cell" hAlign="center" gap=${1}>
-                        <${Button} size="sm" width="100%" variant=${day.iso === todayIso ? 'primary' : 'ghost'}
+                        <${Button} size="sm" width="100%" variant=${day.iso === todayIso ? 'primary' : day.iso === selected ? 'secondary' : 'ghost'}
                           tabIndex=${day.iso === tabIso ? 0 : -1}
                           label=${dayAriaLabel(day.iso, entry)}
                           onClick=${() => onPick(day.iso)}>${String(day.dayNumber)}</${Button}>
@@ -1417,7 +1455,7 @@
               <${HStack} gap=${1} vAlign="center"><${Text} className="mini-dot" aria-hidden="true">${'\u00a0'}</${Text}><${Text} type="supporting" size="sm">담은 공지 마감</${Text}><${Text} className="mini-dot is-urgent" aria-hidden="true">${'\u00a0'}</${Text}><${Text} type="supporting" size="sm">오늘·내일</${Text}></${HStack}>
               <${HStack} gap=${1} vAlign="center"><${Text} className="mini-line" aria-hidden="true">${'\u00a0'}</${Text}><${Text} type="supporting" size="sm">학사일정</${Text}></${HStack}>
             </${HStack}>
-            <${Text} type="supporting" size="sm">날짜를 누르면 내 달력에서 열려요</${Text}>
+            <${Text} type="supporting" size="sm">${hint}</${Text}>
           </${VStack}>`;
       }
 
@@ -1627,7 +1665,7 @@
               </${HStack}>
             </${VStack}>`
           : !notices
-          ? h`<${Center} padding=${10}><${Text} type="supporting">공지를 불러오는 중…</${Text}></${Center}>`
+          ? h`<${LoadingSkeleton} isNarrow=${isNarrow} />`
           : h`
             <${VStack} gap=${8}>
               <${HStack} gap=${8} vAlign="start">
@@ -1678,8 +1716,8 @@
                     </${VStack}>
                     ${isNarrow
                       ? h`
-                        <${VStack} gap=${0}>
-                          <${Text} size="sm">${updatedAt ? `${updatedAt.getMonth() + 1}/${updatedAt.getDate()} ${hhmm(updatedAt)}에 학교 공지 확인` : ''}</${Text}>
+                        <${VStack} gap=${0} hAlign="end">
+                          <${Text} size="sm" textWrap="nowrap">${updatedAt ? `${updatedAt.getMonth() + 1}/${updatedAt.getDate()} ${hhmm(updatedAt)} 확인` : ''}</${Text}>
                           ${isStaleData && h`<${Text} size="sm" color="urgent" weight="semibold">${Math.floor(hoursOld / 24)}일째 새 공지를 확인하지 못했어요.</${Text}>`}
                         </${VStack}>`
                       : h`
