@@ -991,7 +991,7 @@
         const allOr = (v, all) => targetText(v) === '전체' ? all : targetText(v);
         const missing = notice ? [!filled(notice.who) && '대상', !filled(notice.benefit) && '혜택'].filter(Boolean) : [];
         return h`
-          <${Drawer} isOpen=${isOpen} onOpenChange=${setIsOpen} label="공지 상세" width=${460} experimental=${{isFullWidthOnMobile: true}}>
+          <${Drawer} isOpen=${isOpen} onOpenChange=${setIsOpen} label="공지 상세" width=${460}>
             ${notice && h`
               <${Layout}
                 header=${h`<${DrawerHeader} title=${notice.title} subtitle=${`${notice.category}, ${notice.author}`} onOpenChange=${setIsOpen} hasDivider />`}
@@ -1017,12 +1017,16 @@
                 footer=${h`
                   <${LayoutFooter} hasDivider>
                     <${VStack} gap=${2}>
-                      <${Grid} columns=${hasDate(notice) ? 3 : 2} gap=${2}>
+                      <${Grid} columns=${2} gap=${2}>
                         <${Button} label=${isSaved ? '담기 취소' : '담기'} size="lg" width="100%" onClick=${() => onToggleSave(notice.id, false)} />
-                        ${hasDate(notice) && h`<${AddToCalendar} cal=${noticeEvent(notice)} size="lg" width="100%" label="캘린더" />`}
-                        <${Button} label=${copied ? '복사했어요' : '링크 복사'} size="lg" width="100%" onClick=${copyLink} />
+                        ${hasDate(notice)
+                          ? h`<${AddToCalendar} cal=${noticeEvent(notice)} size="lg" width="100%" label="캘린더" />`
+                          : h`<${Button} label=${copied ? '복사했어요' : '링크 복사'} size="lg" width="100%" onClick=${copyLink} />`}
                       </${Grid}>
-                      <${Button} label="원문 공지 열기" variant="primary" size="lg" width="100%" href=${notice.url} target="_blank" rel="noopener noreferrer" />
+                      <${HStack} gap=${2}>
+                        ${hasDate(notice) && h`<${Button} label=${copied ? '복사했어요' : '링크 복사'} size="lg" onClick=${copyLink} />`}
+                        <${StackItem} size="fill"><${Button} label="원문 공지 열기" variant="primary" size="lg" width="100%" href=${notice.url} target="_blank" rel="noopener noreferrer" /></${StackItem}>
+                      </${HStack}>
                     </${VStack}>
                   </${LayoutFooter}>`}
               />`}
@@ -1618,7 +1622,8 @@
           setHash(null);
           // 창이 다 닫히며 포커스가 빠져나간 뒤, 갈 곳이 없어 body에 떨어졌으면 본문 시작으로
           document.addEventListener('focusout', () => requestAnimationFrame(() => {
-            if (document.activeElement === document.body) document.getElementById('content-start')?.focus();
+            // 아이폰은 탭해도 줄에 포커스가 안 남아 여기로 온다 — 화면은 그대로 두고 포커스만 옮긴다
+            if (document.activeElement === document.body) document.getElementById('content-start')?.focus({preventScroll: true});
           }), {once: true});
         };
 
