@@ -238,6 +238,8 @@
       }
       /* 화면 낭독기만 읽는 글 */
       .break-all { overflow-wrap: anywhere; }
+      /* 연주황 '마감' 표: 바탕 위 글자 대비 4.5:1 이상 */
+      .astryx-token[data-color="orange"] { color: var(--moa-orange-on-tint) !important; }
       /* 큰 달력: 요일 글자를 날짜 숫자 버튼 가운데에 맞춤, 칸 안 표는 말줄임표로 */
       .cal-grid [role="columnheader"] {
         margin-inline-start: var(--spacing-1);
@@ -276,6 +278,7 @@
       @media (pointer: coarse) {
         .save-btn, .touch-44 { min-block-size: 44px; min-inline-size: 44px; }
         #panel-list .astryx-text-input { min-block-size: 44px; }
+        .mini-cell button, #panel-calendar .astryx-collapsible-trigger { min-block-size: 44px; }
       }
       .sr-only {
         position: absolute;
@@ -437,6 +440,7 @@
           '--moa-cat-event': ['#9A7400', '#E3C25A'],
           // 머리말 띠: 제주 현무암
           '--moa-basalt': ['#232527', '#232527'],
+          '--moa-orange-on-tint': ['#A04A09', '#F5B27A'],
         },
         tokens: {
           '--color-background-body': ['#FFFFFF', '#1A1C1D'],
@@ -677,13 +681,12 @@
       const CategoryMark = ({category, size = 'sm'}) => h`
         <${Text} type="supporting" size=${size} weight="medium" className=${`cat-mark cat-${CATEGORY_KEY[category] || 'none'}`}>${category}</${Text}>`;
 
-      // isDimmed: 맨 위 '내가 담은 공지'에도 있는 공지 — 원래 자리에선 흐리게 둬서 두 번 세지 않게 한다
-      function NoticeRow({notice, onOpen, isNarrow, isUndated, isSaved, isDimmed, onToggleSave}) {
+      function NoticeRow({notice, onOpen, isNarrow, isUndated, isSaved, onToggleSave}) {
         const summary = [filled(notice.who) && notice.who, filled(notice.benefit) && notice.benefit].filter(Boolean);
         const side = isUndated ? postedLabel(notice) : notice.category;
         const body = h`
           <${SrOnly}>${srDeadline(notice)}</${SrOnly}>
-          <${Text} weight=${isDimmed ? 'normal' : 'semibold'} type=${isDimmed ? 'supporting' : undefined}>${notice.title}</${Text}>
+          <${Text} weight="semibold">${notice.title}</${Text}>
           ${summary.length > 0 && h`<${Text} type="supporting" size="sm" maxLines=${1}>${summary.join('  /  ')}</${Text}>`}`;
         return h`
           <${ListItem}
@@ -758,7 +761,7 @@
           <${VStack} gap=${2} hAlign="start">
             <${VStack} width="100%">
               <${List} hasDividers edge="outset" density="balanced">
-                ${shown.map(n => h`<${NoticeRow} key=${n.id} notice=${n} onOpen=${onOpen} isNarrow=${isNarrow} isUndated=${group.undated} isSaved=${saved.has(n.id)} isDimmed=${group.key !== 'saved' && saved.has(n.id)} onToggleSave=${onToggleSave} />`)}
+                ${shown.map(n => h`<${NoticeRow} key=${n.id} notice=${n} onOpen=${onOpen} isNarrow=${isNarrow} isUndated=${group.undated} isSaved=${saved.has(n.id)} onToggleSave=${onToggleSave} />`)}
               </${List}>
             </${VStack}>
             ${group.undated && group.items.length > UNDATED_PREVIEW && h`
@@ -1313,13 +1316,13 @@
                 <${Text} type="supporting" hasTabularNumbers aria-live="polite">일정 ${monthCount}건</${Text}>
               </${HStack}>
               <${HStack} gap=${2}>
-                <${Button} label="이전 달" size="sm" onClick=${() => moveMonth(-1)} />
-                <${Button} label="오늘" size="sm" onClick=${goToday} />
-                <${Button} label="다음 달" size="sm" onClick=${() => moveMonth(1)} />
+                <${Button} label="이전 달" size="sm" className="touch-44" onClick=${() => moveMonth(-1)} />
+                <${Button} label="오늘" size="sm" className="touch-44" onClick=${goToday} />
+                <${Button} label="다음 달" size="sm" className="touch-44" onClick=${() => moveMonth(1)} />
               </${HStack}>
             </${HStack}>
             <${HStack} gap=${4} wrap="wrap" vAlign="center">
-              <${HStack} gap=${2} vAlign="center"><${Token} label="마감" size="sm" color="teal" /><${Text} size="sm">담은 공지</${Text}><${Token} label="마감" size="sm" color="orange" /><${Text} size="sm">오늘·내일</${Text}></${HStack}>
+              ${!isNarrow && h`<${HStack} gap=${2} vAlign="center"><${Token} label="마감" size="sm" color="teal" /><${Text} size="sm">담은 공지</${Text}><${Token} label="마감" size="sm" color="orange" /><${Text} size="sm">오늘·내일</${Text}></${HStack}>`}
               ${!isNarrow && h`
                 <${HStack} gap=${2} vAlign="center"><${Text} size="sm" weight="medium" className="cal-inline">종강</${Text}><${Text} size="sm">학사일정</${Text}></${HStack}>
                 <${HStack} gap=${2} vAlign="center"><${Text} size="sm" weight="medium" className="cal-bar-sample">기말시험</${Text}><${Text} size="sm">며칠 이어지는 일정</${Text}></${HStack}>
@@ -1635,7 +1638,10 @@
         const activeFilters = activeFilterLabels(filters);
 
         const listPanel = h`
-          <${VStack} id="panel-list" role="tabpanel" aria-label="목록" gap=${8}>
+          <${VStack} id="panel-list" role="tabpanel" aria-label="목록" gap=${isNarrow ? 5 : 8}>
+            <${VStack} gap=${1}>
+            <${HStack} gap=${2} vAlign="center">
+            <${StackItem} size="fill">
             <${TextInput}
               type="search"
               label="공지 검색"
@@ -1648,11 +1654,16 @@
               autoComplete="off"
               size="lg"
               width="100%" />
+            </${StackItem}>
             ${isNarrow && h`
-              <${VStack} gap=${1}>
-                <${Button} label=${activeFilters.length ? `내 조건 바꾸기 (${activeFilters.length})` : '학년·분야·단과대로 좁히기'} size="lg" width="100%" className="touch-44" onClick=${() => setIsSheetOpen(true)} />
-                ${activeFilters.length > 0 && h`<${Text} type="supporting" size="sm">지금 조건: ${activeFilters.join(', ')}</${Text}>`}
-              </${VStack}>
+              <${StackItem} size="static">
+                <${Button} label=${activeFilters.length ? `조건 ${activeFilters.length}` : '조건'} aria-label=${activeFilters.length ? `내 조건 바꾸기, ${activeFilters.length}개 적용 중` : '학년·분야·단과대로 좁히기'}
+                  icon=${h`<${Icon} icon="funnel" />`} size="lg" className="touch-44" onClick=${() => setIsSheetOpen(true)} />
+              </${StackItem}>`}
+            </${HStack}>
+            ${isNarrow && activeFilters.length > 0 && h`<${Text} type="supporting" size="sm">지금 조건: ${activeFilters.join(', ')}</${Text}>`}
+            </${VStack}>
+            ${isNarrow && h`
               <${BottomSheet} isOpen=${isSheetOpen} onOpenChange=${setIsSheetOpen} label="내 조건" height="tall">
                 <${VStack} gap=${5}>
                   <${FilterPanel} filters=${filters} setFilters=${setFilters} hasTitle=${true} onShowDirectory=${() => { setIsSheetOpen(false); showDirectory(); }} />
