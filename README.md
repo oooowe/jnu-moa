@@ -6,4 +6,11 @@
 - 공지 상세(마감·대상·혜택·신청 방법·문의처)
 - 담기와 내 달력(학사일정 + 담은 공지 마감), 구글 캘린더·.ics 보내기
 
-`index.html` 한 파일로 동작합니다. 공지 데이터는 파일 안에 담긴 저장본(2026-11-27 기준)입니다.
+## 실시간 연동
+
+- `scraper/crawl.py`가 GitHub Actions(`.github/workflows/crawl.yml`)로 **30분마다** 제주대 공지사항을, **12시간마다** 학사일정을 가져와 `docs/data/`에 저장합니다.
+- `index.html`은 `docs/data/notices.json`, `docs/data/academic.json`을 읽어 보여 줍니다.
+- 수집할 때마다 `scripts/bundle.py`가 인터넷 없이 볼 저장본 `jnu-opportunity-offline.html`을 다시 만듭니다.
+- 바로 갱신하려면 Actions 탭 → "공지 수집" → Run workflow.
+
+수집기는 [kangworkplace/jnu-notice](https://github.com/kangworkplace/jnu-notice)의 것을 그대로 옮겼습니다.
