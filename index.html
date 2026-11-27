@@ -184,8 +184,10 @@
         .mini-cal { width: 100%; }
       }
       .mini-cell {
+        position: relative;
         min-width: 0;
-        padding-block-end: var(--spacing-1);
+        /* 줄 사이를 띄워 학사일정 줄이 위 날짜에 붙어 보이게 */
+        padding-block-end: var(--spacing-3);
       }
       .mini-cell button {
         min-width: 0;
@@ -200,6 +202,20 @@
         overflow: hidden;
         font-size: 0;
       }
+      /* 학사일정 줄: 같은 일정이 이어지는 날은 칸 끝까지 그어 한 줄로 잇는다 */
+      .mini-cell.has-line::after {
+        content: '';
+        position: absolute;
+        /* 점 표시 줄 한가운데 (날짜 바로 밑) — 아래 칸 숫자에 붙어 보이지 않게 */
+        inset-block-end: calc(var(--spacing-3) + 0.09375rem);
+        inset-inline: 30%;
+        block-size: 0.1875rem;
+        border-radius: var(--radius-inner);
+        background: var(--color-text-secondary);
+      }
+      .mini-cell.run-l::after { inset-inline-start: 0; border-start-start-radius: 0; border-end-start-radius: 0; }
+      .mini-cell.run-r::after { inset-inline-end: 0; border-start-end-radius: 0; border-end-end-radius: 0; }
+      .mini-dot { position: relative; z-index: 1; }
       .mini-dot {
         width: 0.375rem;
         border-radius: 50%;
@@ -1155,14 +1171,14 @@
             description=${h`<${Text} type="supporting" size="sm">${`학사일정, ${ev.type}, ${rangeLabel(ev)}`}</${Text}>`}
             endContent=${h`<${AddToCalendar} cal=${academicEvent(ev)} size="sm" label="내 캘린더로" />`} />`;
       }
-      function SavedRow({n, onOpen}) {
+      function SavedRow({n, onOpen, hasDate}) {
         return h`
           <${ListItem}
             align="first-line"
             onClick=${() => onOpen(n)}
             startContent=${h`<${VStack} width=${44}><${Token} label="마감" size="sm" color=${isUrgent(n) ? 'orange' : 'teal'} /></${VStack}>`}
             label=${h`<${Text} weight="medium">${n.title}</${Text}>`}
-            description=${h`<${Text} type="supporting" size="sm">${`담은 공지 마감, ${n.category}`}</${Text}>`}
+            description=${h`<${Text} type="supporting" size="sm">${hasDate ? `${isoLabel(n.deadline)} 마감, ${n.category}` : `담은 공지 마감, ${n.category}`}</${Text}>`}
             endContent=${h`<${Text} size="sm" hasTabularNumbers weight=${isUrgent(n) ? 'semibold' : 'normal'} color=${isUrgent(n) ? 'urgent' : 'secondary'}>${ddayLabel(n)}</${Text}>`} />`;
       }
       function DayEntries({entry, onOpen}) {
@@ -1302,8 +1318,8 @@
             </${HStack}>
             <${HStack} gap=${4} wrap="wrap" vAlign="center">
               <${HStack} gap=${2} vAlign="center"><${Token} label="마감" size="sm" color="teal" /><${Text} size="sm">담은 공지</${Text}><${Token} label="마감" size="sm" color="orange" /><${Text} size="sm">오늘·내일</${Text}></${HStack}>
-              <${HStack} gap=${2} vAlign="center"><${Text} size="sm" weight="medium" className="cal-inline">종강</${Text}><${Text} size="sm">학사일정</${Text}></${HStack}>
               ${!isNarrow && h`
+                <${HStack} gap=${2} vAlign="center"><${Text} size="sm" weight="medium" className="cal-inline">종강</${Text}><${Text} size="sm">학사일정</${Text}></${HStack}>
                 <${HStack} gap=${2} vAlign="center"><${Text} size="sm" weight="medium" className="cal-bar-sample">기말시험</${Text}><${Text} size="sm">며칠 이어지는 일정</${Text}></${HStack}>
                 <${HStack} gap=${2} vAlign="center"><${Text} size="sm" className="cal-period-sample">${'\u00a0\u00a0\u00a0\u00a0'}</${Text}><${Text} size="sm">방학 같은 긴 기간</${Text}></${HStack}>`}
             </${HStack}>
@@ -1319,29 +1335,27 @@
           </${VStack}>`;
 
         if (isNarrow) {
-          // 폰에선 오늘부터 보여 주고, 지난 날은 접어 둔다
-          const pastDays = monthDays.filter(iso => iso < todayIso), upcomingDays = monthDays.filter(iso => iso >= todayIso);
-          const agendaDay = iso => h`
-            <${VStack} gap=${1} key=${iso}>
-              <${Text} weight="bold" color=${(isoRel(iso) === '오늘' || isoRel(iso) === '내일') && dayMap.get(iso).saved.length ? 'urgent' : undefined}>${isoLabel(iso)}${isoRel(iso) ? ` (${isoRel(iso)})` : ''}</${Text}>
-              <${DayEntries} entry=${dayMap.get(iso)} onOpen=${onOpen} />
-            </${VStack}>`;
+          // 폰: 공지 확인이 먼저라 담은 공지 마감을 펼치고, 학사일정은 일정마다 한 줄로 모아 접어 둔다
+          const savedThisMonth = savedDated.filter(n => n.deadline.startsWith(prefix)).sort((x, y) => x.deadline.localeCompare(y.deadline));
+          const academicThisMonth = (academic || [])
+            .filter(ev => ev.start <= `${prefix}-31` && (ev.end || ev.start) >= `${prefix}-01`)
+            .sort((x, y) => x.start.localeCompare(y.start));
           return h`
             <${VStack} gap=${5}>
               ${header}
               <${MiniMonth} dayMap=${dayMap} month=${ym} selected=${selected} onPick=${setSelected} hint="날짜를 누르면 아래에 그날 일정이 나와요" />
               <${DayDetail} iso=${selected} entry=${dayMap.get(selected)} onOpen=${onOpen} />
               <${Divider} />
-              <${Heading} level=${3}>이달 남은 일정</${Heading}>
-              ${monthDays.length === 0
-                ? h`<${Text} type="supporting">이번 달에는 학사일정도, 담은 공지 마감도 없어요. 목록에서 공지를 담아 보세요.</${Text}>`
-                : h`
-                  ${upcomingDays.length === 0 && h`<${Text} type="supporting">이달 남은 일정은 없어요.</${Text}>`}
-                  ${upcomingDays.map(agendaDay)}
-                  ${pastDays.length > 0 && h`
-                    <${Collapsible} defaultIsOpen=${false} trigger=${h`<${Text} size="sm" type="supporting">${`지난 일정 ${pastDays.length}일`}</${Text}>`}>
-                      <${VStack} gap=${5} paddingBlockStart=${3}>${pastDays.map(agendaDay)}</${VStack}>
-                    </${Collapsible}>`}`}
+              <${Heading} level=${3}>이달 담은 공지 마감</${Heading}>
+              ${savedThisMonth.length === 0
+                ? h`<${Text} type="supporting">이달에 마감되는 담은 공지가 없어요. 목록에서 공지를 담아 보세요.</${Text}>`
+                : h`<${List} hasDividers edge="outset">${savedThisMonth.map(n => h`<${SavedRow} key=${n.id} n=${n} onOpen=${onOpen} hasDate />`)}</${List}>`}
+              ${academicThisMonth.length > 0 && h`
+                <${Collapsible} defaultIsOpen=${false} trigger=${h`<${Text} weight="semibold">${`이달 학사일정 ${academicThisMonth.length}건`}</${Text}>`}>
+                  <${List} hasDividers edge="outset">
+                    ${academicThisMonth.map(ev => h`<${AcademicRow} key=${`${ev.start}${ev.title}`} item=${{ev, part: null}} />`)}
+                  </${List}>
+                </${Collapsible}>`}
             </${VStack}>`;
         }
         return h`
@@ -1429,21 +1443,23 @@
               </${Grid}>
               ${weeks.map((week, wi) => h`
                 <${Grid} columns=${7} role="row" key=${wi}>
-                  ${week.map(day => {
+                  ${week.map((day, col) => {
                     if (day.isOutside) return h`<${VStack} key=${day.iso} role="gridcell" className="mini-cell" aria-hidden="true" />`;
                     const entry = dayMap.get(day.iso);
                     const saved = entry ? entry.saved : [];
-                    const hasAcademic = entry && (entry.academic.length > 0 || entry.periods.length > 0);
+                    const evs = entry ? entry.academic.filter(a => !a.part).map(a => a.ev) : [];
+                    const runL = col > 0 && evs.some(ev => ev.start < day.iso);
+                    const runR = col < 6 && evs.some(ev => (ev.end || ev.start) > day.iso);
+                    const lineClass = evs.length ? ` has-line${runL ? ' run-l' : ''}${runR ? ' run-r' : ''}` : '';
                     const urgent = saved.some(isUrgent);
                     return h`
-                      <${VStack} key=${day.iso} role="gridcell" className="mini-cell" hAlign="center" gap=${1}>
+                      <${VStack} key=${day.iso} role="gridcell" className=${`mini-cell${lineClass}`} hAlign="center" gap=${1}>
                         <${Button} size="sm" width="100%" variant=${day.iso === todayIso ? 'primary' : day.iso === selected ? 'secondary' : 'ghost'}
                           tabIndex=${day.iso === tabIso ? 0 : -1}
                           label=${dayAriaLabel(day.iso, entry)}
                           onClick=${() => onPick(day.iso)}>${String(day.dayNumber)}</${Button}>
                         <${HStack} gap=${0.5} hAlign="center" className="mini-marks" aria-hidden="true">
                           ${saved.length > 0 && h`<${Text} className=${`mini-dot${urgent ? ' is-urgent' : ''}`}>${'\u00a0'}</${Text}>`}
-                          ${hasAcademic && h`<${Text} className="mini-line">${'\u00a0'}</${Text}>`}
                         </${HStack}>
                       </${VStack}>`;
                   })}
