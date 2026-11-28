@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T19:15:35+09:00",
+ "updated_at": "2026-11-29T03:25:40+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,15 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "제주탄소중립지원센터, 지속가능한 캠퍼스 조성을 위한 ‘제주 청년 기후행동 숙의공론장’ 개최",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03Y1NLaTBDSUNvdEtya1l1WjlEQ2FjdWtOVDVNdnhxYUcyb0k3ZHdhQ0JPczRBYUw3NU14Z2ptc2pfbGRjODhXSUxQbEFRN2tNOXE3UURTekM5UXdadS04TUd0ZFJUS0dHblJSS1F3?oc=5",
+   "source": "지금제주",
+   "published": "2026-11-28T21:03+09:00",
+   "tags": [
+    "제주"
+   ]
+  },
   {
    "title": "김한규 “청년 예산 1원이라도 더 확보”…청년미래적금 비과세 혜택 확대 추진",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQdkFyYWtWT3M1anJIckpsVHRENHM2bUZROHdXZ0NIYVhYSjNHRGR3WXh5M01ta0RGbjYtYW53T092N3dlVHZvNURIQ1hxejZmdWsyTFJQcWxhVWpHTEx0NUhRRHVVR0QxOHBV0gFuQVVfeXFMUG5meXZEVW5mak5TRVY3OEpFYU0zMVh2VmpzT2QzNHVXc2dGMVNlMDB3MnhHai1tOFdPUkhWUGpVVC04U180OExVUEFXSEhWMlZfYTRTOFpPa1BscGM1NVJSS0RUY00ySFN6VXBudVE?oc=5",
@@ -112,6 +121,13 @@
    "tags": [
     "할인"
    ]
+  },
+  {
+   "title": "금융권, 청년 전세사기 예방·농가 지원·생태 복원까지…민관 상생 움직임",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nREN6R3h0eW5OMFEtU1ViM0ZLTVMxY2ZYTUxSZkZtMDJ0azBCTVNJWEVsaEw1NGlaQ1N6cmhXMXVhM1lFR05tQl9LRmxzbmNSZ1B1MjVleDQ1cVNyQm82YnBXV2NsLVl5ZFE?oc=5",
+   "source": "데일리팝",
+   "published": "2026-11-26T16:50+09:00",
+   "tags": []
   },
   {
    "title": "[더밸류 브리핑] 오늘의 신한은행 소식...땡겨요 교촌치킨 할인·청년창업 금융지원",
@@ -320,21 +336,21 @@
    ]
   },
   {
+   "title": "[청년지원 브리핑] 청주시, 청년 자격증 응시료 연 최대 10만원 지원",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MakV1ZkNfNkN5ZGpmN2JoUlAxT0tsRWQweERtTEh0R0lvQ2tUektJcmtSZ0k2QUJneHprbVl6ai1tdFpwaHZWUzcwZy0tcVE?oc=5",
+   "source": "뉴스N연합",
+   "published": "2026-11-25T16:37+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
+  {
    "title": "한국외대, 청년 채용박람회 개최…재학생·졸업생·지역청년 700여 명 참석",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wejFxV3BYVWc2b3B1OWczYi1lbjZqVlhNUDZELWt2NjRIMlJKWEo4VGs2bjhwVUpiYUt1U19lWWNydF9zbUsyRWhrWVFLSXp1ZV90Q2JqcXlZcWtacDdrWkQtcXNUUQ?oc=5",
    "source": "한국대학신문",
    "published": "2026-11-25T15:58+09:00",
    "tags": [
     "모집"
-   ]
-  },
-  {
-   "title": "[청년지원 브리핑] 청주시, 청년 자격증 응시료 연 최대 10만원 지원",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oOHRTd0o4OF9Yd0EzRkFfYjcwUmRnQ3lnUDZpZlZIaks1SmlqcXltQjJNMmUybjhDUGhPT2lVRWdtUmNXcnl3MF9lN21KV05IdGtv?oc=5",
-   "source": "유스연합",
-   "published": "2026-11-25T15:40+09:00",
-   "tags": [
-    "지원금"
    ]
   },
   {
@@ -684,24 +700,6 @@
    "tags": [
     "할인",
     "모집"
-   ]
-  },
-  {
-   "title": "LH-한국증권금융, 자립준비청년 주거비 지원… 1인당 200만원 지급",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaGFDeTBLMFJsbkVpNUpPaFd3Ml9SYUV0c3ExcEplYVBBWm10SWN5eEk1dl85N0dXTy1ZNXFCNHRIZXBKNFRyOHU2QlBtT3RXV3ZkRHA4STlmbDAtVnJJeHJQX0lvcUZiTDFGTXZpeC0yZjhZai05VnBNSWNWS1ByNXYxTk9SZzRramdXRFo3SERaYWJranZJb9IBrAFBVV95cUxOSjc1WGJLd2JnazNFaEZqa0U5aTAtUEpQcjAtZ25rUnBpWlRsT2ZSTFRsMHB4YTZRUHhjdXFEdldZRjRUU3AtU1lRSlA0Y25GUEc2MWs3NWtBc1R1RW1wNEU3eC1haHN3VFl2T3AteGlmSDJURXlGNVhWaDNYQzFBMDVUbkRuVUJFM3J3UlRiOUQ3ZU1VN2NyS0pGSl8zVmZvemxhNjRNbGpOYm9l?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-11-24T08:40+09:00",
-   "tags": [
-    "지원금"
-   ]
-  },
-  {
-   "title": "2027학년도 1학기 국가장학금, 오늘부터 신청…내년 1월 7일 마감",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BbG9Tb01qcV9yaWJYVGJibV9kMld3ZzBUVzV2c1FUZnRlalh2Qkl5R2l5bzhWWnJlRzVKVUtRWlZTWjhEMkNHWkhtNzNFZVBVWWZGczln?oc=5",
-   "source": "피앤피뉴스",
-   "published": "2026-11-24T07:53+09:00",
-   "tags": [
-    "장학금"
    ]
   }
  ]
