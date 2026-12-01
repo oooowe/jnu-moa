@@ -1761,9 +1761,12 @@
                   </${HStack}>
                   </${Theme}>
                 </${LayoutHeader}>`}
-              start=${!isNarrow && view !== 'calendar' && h`
+              start=${!isNarrow && h`
                 <${LayoutPanel} width=${288} hasDivider padding=${6} role="complementary" label="내 조건">
-                  <${FilterPanel} filters=${filters} setFilters=${setFilters} onShowDirectory=${showDirectory} />
+                  <${VStack} gap=${4}>
+                    <${FilterPanel} filters=${filters} setFilters=${setFilters} onShowDirectory=${showDirectory} />
+                    ${view === 'calendar' && h`<${Text} type="supporting" size="sm">조건은 목록에만 적용돼요. 내 달력에는 담은 공지와 학사일정이 보여요.</${Text}>`}
+                  </${VStack}>
                 </${LayoutPanel}>`}
               content=${h`
                 <${LayoutContent} padding=${isNarrow ? 4 : 8}>
