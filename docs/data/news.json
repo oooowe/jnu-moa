@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T15:47:11+09:00",
+ "updated_at": "2026-12-02T13:19:27+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,41 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "내년 1학기 국가장학금, 지방 국립대 신입생도 신청 필수… 내달 7일까지",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqOWxWNjFSRnVWWS1PWTg5QzYzQXY1T2hqa2pvUVEwTkR0V0tKMEV6NVY3QXpVYUFFWDJfSDg1TzlTLUp4V05icXZpbXRnZTF1TEJweXVhVmFBTnNfTnZwRFlR?oc=5",
+   "source": "매일신문",
+   "published": "2026-12-02T11:10+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
+  {
+   "title": "대학생 대상 청년창업농 장학생 선발…농식품부, ‘등록금 전액’ 지원",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDSl96VmNRRlZmaGIyY2g0QmZRVmJBYy1Eb2lKMi1BZTBQS0daVS1iOG83TWhnd21vR3luTlpzejVKX2VMYVVKRm1ud3hCUzIxMTJ3VjE4MDZ3UQ?oc=5",
+   "source": "농민신문",
+   "published": "2026-12-01T20:13+09:00",
+   "tags": [
+    "장학금",
+    "모집"
+   ]
+  },
+  {
+   "title": "[전남광주 소식] '강진-장흥-보성 청년협의체 교류의 밤' 개최·신안군 '직원 인권교육' 실시·영광군 환경관리센터 주민지원협의체 '제주도 선진 환경시설' 견학·장성군 북이면 '제설자원봉사단' 발대",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wSVJmQ3ktcS1tNjI3QWNfSnVQVkRZbzB6RGl5cUlZVHg2QjMwMDRmcnM2aVJucC1DSEtkcS1lNy1aRXAtREZhdDEwdmV4bkZsU3QyU29PMWp0UmhDTjBPdEQ0ZzhSbG1oajlUdTNrQdIBc0FVX3lxTE9ZT1d5MFdSU01SMnNvNmtBQWp4NDFsRDJsQlU3T3VXeU9qeGpkRTd5bEZXLVJyTzZaS0FaNnRlcHJ1TTFveDFJbHdUQjczYTZFdXFLdlJROGQzc0FxOVhnRk5VcnI2X2xfM1l1OEh2d2xWNnc?oc=5",
+   "source": "뉴스웍스",
+   "published": "2026-12-01T16:32+09:00",
+   "tags": [
+    "제주"
+   ]
+  },
+  {
+   "title": "네이버, 멤버십 6년 만에 개편...오프라인 결제 연계·청년 전용 혜택 신설",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBreUtxNFBnaDV6NmdPNXlIdUVRUVVMaW1TMWhzZXlNdzdkOW04Yzh6YVV3aXRXQ3NtbEJwTFVlMEtBTU1MNXJ4RFJOMEF4VlVJZEZBSXgwZnB0cjl2Q3RuTlBMR3FXNWxVNHA3ZWJuekPSAXRBVV95cUxQOW42YlRUODhGNU5FZWhUaThHUVdubnUzaUUxU2I5a3RHeF94dFE5YWRJTklqQTlPVTZyUng4THNUczJWQkhyRW4tSFlhY2VSRkZuRlM2MllDdDVUckVRbXJuQ25CcXlzdDhmLWIxU29EbkRjSg?oc=5",
+   "source": "우먼타임스",
+   "published": "2026-12-01T15:57+09:00",
+   "tags": []
+  },
   {
    "title": "유가네닭갈비, 고등학생·대학생 대상 5천 원 할인… ‘올해 마지막 CHEER-UP(치얼업) 프로모션’ 실시",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wN21jVjZINnBZb0NENS1kMjZwSVNJZ2RQSWtDaUl6blVKNXBOMXFrSHdGRVM3enBFM0ZIRkdyM2staFJoWmhQY3VCTW9La1ZrbV9BX0Y5eVlXeDBtU1E?oc=5",
@@ -23,6 +58,25 @@
    "source": "www.newsinjn.com",
    "published": "2026-12-01T14:35+09:00",
    "tags": []
+  },
+  {
+   "title": "농식품 분야로 진로 정한 대학생, 등록금 전액에 250만 원…청년창업농장학금 1월 5일까지 신청",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iX2gyRGJQVzVtZDFkYWVLTExaQnY5OUE2clJIOW5vSG83MDItTmdSbDY1Um1OUVM4QV9ibm5FQjNCLXdCMDRaLURFZ05lVS1BSk5wZmEyZExuaEt0bG5FTHRhdU00bENQaXBPYWJHQQ?oc=5",
+   "source": "피플투데이",
+   "published": "2026-12-01T13:30+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
+  {
+   "title": "[제주 24시] 제주개발공사, 청년·신혼부부 행복주택 예비입주자 138세대 모집⋯10일 마감",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaa1JkYU03cVBJUzFyUm9zaW9fSlZVMDQ4NThyOUV3cWdZeTkxdWJ2Y0g1RmR5R1UwUk9NaW1rVzNfTjdpcExlbm93ZEYybjBDNHZRZWZ2azU5X1JYNnZYc3JfYlRtMHJSdHg3RjRJSEtzY03SAXNBVV95cUxQWmtSZGFNN3FQSVMxclJvc2lvX0pWVTA0ODU4cjlFd3FnWXk5MXVidmNINUZkeUdVMFJPTWlta1czX043aXBMZW5vd2RGMm4wQzR2UWVmdms1OV9SWDZ2WHNyX2JUbTByUnR4N0Y0SUhLc2NN?oc=5",
+   "source": "시사저널",
+   "published": "2026-12-01T11:49+09:00",
+   "tags": [
+    "제주",
+    "모집"
+   ]
   },
   {
    "title": "청년창업농 장학금 신청 시작…1학기 740명 선발",
@@ -114,6 +168,16 @@
    "published": "2026-11-30T13:33+09:00",
    "tags": [
     "할인"
+   ]
+  },
+  {
+   "title": "제주시, 제1기 청년정책협의체 청년위원 공개모집",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zdG95cC1wUEt0VVJqMkVuRHh4TlhHVGNrQkdQbWtFNEZFWFNWT0Q5SWVzb0hIRUk2VjhvOXZfcmhKSXZGZzQwRmlZUXNSYjg4S1BrZ3JyZFpERzZhVDdzRm53bEFBMWJfaFZWVlBkaw?oc=5",
+   "source": "제주도민일보",
+   "published": "2026-11-30T13:10+09:00",
+   "tags": [
+    "제주",
+    "모집"
    ]
   },
   {
@@ -646,68 +710,6 @@
    "published": "2026-11-25T15:58+09:00",
    "tags": [
     "모집"
-   ]
-  },
-  {
-   "title": "관광산업 종사 청년 지원 5개년 계획 수립 추진",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3azNDUjJyM29ibDZSd2lzNkl1a2FnUW9iV25Ta0c2NzgwVm9DN09OWlJGMVMzWDRIdkY1UFdZT0dwT2lLczhIcEctaEtvN3Q3TGFFel9tT1FUUFNwemtjRTZMcTNvcmxUZ1d3ZA?oc=5",
-   "source": "삼다일보",
-   "published": "2026-11-25T15:17+09:00",
-   "tags": []
-  },
-  {
-   "title": "부산 북구, 18세 청년에게 기차여행비 최대 10만원 지원…'낭만18세 기차여행' 시행",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXOGwwVzBvMHQ4NjVnWE5QUjZrX3hTS0hiY1R4NUVnVEhmWTJMemtxbWNFSjBRcUZ0ZGlhU2VQd3p2UHdpNGVxR3loNmZ0SG1ObGpqOEUyYThYb0V6b2JOZTF2NFd6Wmh3?oc=5",
-   "source": "복지TV부울경방송",
-   "published": "2026-11-25T15:10+09:00",
-   "tags": [
-    "지원금"
-   ]
-  },
-  {
-   "title": "아파트 숲 너머 179척의 어선… 김포시, 청년 수산업 정착에 월 최대 110만 원 지원 : 네이버 블로그",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTE9nWnVMQlhyd0xTbzZqWjJ6T3ZoWFBzbUdzalc4VzlRV3NXeTlWMkg2ZzRRSUQtdC15VXRmRHlpN0NaQ1ZGT000TzAxeGhBLWFoYmlQVkROZVBndUZRZ3dVcjBQMjBVeHQzTWd5VVp5akx3X3g2aVpyV3d3X2lDbFJBWHAxNHhtbmtBOUhVcEFxZw?oc=5",
-   "source": "Naver Blog",
-   "published": "2026-11-25T12:17+09:00",
-   "tags": [
-    "지원금"
-   ]
-  },
-  {
-   "title": "제주도, 관광업계 청년 이탈 막는다…5개년 지원책 첫 윤곽",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHcF9YXzVKU2xQM1o4UmFpNmNPN1RKMFNFUTVmWk9PcWxKTFJnUEVDZ1BFSXFKdlJkaTc3M3RJRzMxamhxYlNLb3ZNV2V5OTlvdmFwd3pSRkRRSi1OR3ZpZtIBeEFVX3lxTE80NWd0VWVxZnl6NVNFWFdya1FvZTRJME9WX2hHLTRjc0Fpdl9XbVlwM29HbUozd05uR1ppRjJsT3hxSzhhRFFFWUVqNUJQd1BjeEZ6d0c3cE5NVEVSYjVpNHhLa21HVFNsMjY3djZnWTJ2NUhxang5cw?oc=5",
-   "source": "뉴시스",
-   "published": "2026-11-25T11:26+09:00",
-   "tags": [
-    "제주"
-   ]
-  },
-  {
-   "title": "청양 장학회, 대학생 장학금 개편 논의",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByNzVZLUxtS2xNa2N0VXQ1b1FLMExCazRIQkpneWNpTGFTX3FpNnlQcExJUGQxU3UyOExZSDd3d1czUkpJQVVIU0RpTzRDelh2V2MwaUtDNTUyeC1XaVZuZURWOUVYdEQ0RWUyM21BVkVfZw?oc=5",
-   "source": "투데이충남",
-   "published": "2026-11-25T11:07+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "제주 관광산업 청년 인력 이탈 막는다…고용 안정·장기근속 지원 첫 5개년 지원계획 마련",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2MHpRdDE3Zm5PbEZsRzA4TEFRcnFQckxVb2hkT0lBVTNzNVlnaWJ5ZTlVaUtwaXdyUTZtNFkzVjJQN0lrRHkwX3gzOHpXdDBCRU02RkF0X2xLZmNPQU9SdHBXMWwzVDJ2ZXFj0gFuQVVfeXFMTTZrbmRVZ3liWEdGcHF4UzlBaGExTDFDaTZ5SWdYNGJpX09uUUNoX1lhazNBNnMtTU1aSVpteVdYS2lWWk44SmtjdHJrWFpNVmJfVXVSb3RSUEdmdlpjR3pILWtwV0MtNG8tcDdqaFE?oc=5",
-   "source": "제주뉴스",
-   "published": "2026-11-25T11:00+09:00",
-   "tags": [
-    "제주"
-   ]
-  },
-  {
-   "title": "제주 복지정책 4년 청사진 나왔다…청년 기본소득 시범사업·손주돌봄수당·AI 돌봄 활성화 추진",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Xb1hucGtEX0ZQLXJfXy1PcUJrR3VPUF9RUGJOWmVESXJYRnhlUVRGa3BvVlI5QmRoVng0N2hMb19SZHV1emlxVFQ4dlBPVnhJcEtWUk9DMmlFOVBWbHdtU3RKZHpLNVNJTDZ30gFuQVVfeXFMUHdaY1ZHM0EzZUIzOHhfMTFBM25hYnJsNWZKcnU5LXh2a1M1MVoxa2V5Smd2ZDIzTGxKV2lxLWpidzNLZnhtclRXUk9ETWtkTDdRRHUzWkJ0SGtsd25WVXp6SWlsVTdHV0RZSWV2Y0E?oc=5",
-   "source": "제주뉴스",
-   "published": "2026-11-25T09:42+09:00",
-   "tags": [
-    "제주",
-    "지원금"
    ]
   }
  ]
