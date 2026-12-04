@@ -320,6 +320,47 @@ def _grades(texts: list[str]) -> list[int] | str:
     return sorted(found) if found and len(found) < 4 else "전체"
 
 
+# 신청 대상 표시: 공지 본문에서 '누가 신청할 수 있나'를 짧은 꼬리표로 뽑는다 (최대 4개)
+# '휴학생 제외'처럼 제외·불가를 말하는 줄에서는 꼬리표를 만들지 않는다
+TARGET_RULES = [
+    ("grade", re.compile(r"([1-4])\s*(?:학년)?\s*[~∼\-]\s*([1-4])\s*학년|([1-4])\s*학년(?:\s*(?:이상|이하|만|재학생|학생))?")),
+    ("재학생", re.compile(r"재학생")),
+    # 휴학생·대학원생은 '및·포함·도·가능' 처럼 함께 받는다는 표현이 있을 때만 (예: '휴학생은 별도 문의'는 아님)
+    ("휴학생 가능", re.compile(r"(?:및|·|,|/)\s*휴학생|휴학생\s*(?:도|포함|가능|및|·|,|/)")),
+    ("졸업(예정)자", re.compile(r"졸업\s*예정자|졸업생|졸업자")),
+    ("대학원생 포함", re.compile(r"(?:및|·|,|/)\s*대학원생|대학원생\s*(?:도|포함|가능|및|·|,|/)")),
+    ("신입생", re.compile(r"신입생")),
+    ("외국인 유학생", re.compile(r"외국인\s*(?:유학생|학생)|유학생")),
+    ("소득 구간", re.compile(r"(\d{1,2})\s*구간\s*이하")),
+    ("성적 기준", re.compile(r"(?:직전\s*학기\s*)?(?:성적|평점|평균\s*평점)\s*\d(?:\.\d+)?")),
+]
+EXCLUDE_LINE = re.compile(r"제외|불가|해당\s*없|신청\s*할\s*수\s*없")
+
+
+def extract_targets(title: str, lines: list[str]) -> list[str]:
+    tags: list[str] = []
+    for line in [title] + lines[:60]:
+        # '재학생 (휴학·졸업 등 제외)' → 괄호 속 제외 부분만 지우고, 그래도 제외·불가가 남은 줄은 건너뛴다
+        line = re.sub(r"[(\[][^)\]]*(?:제외|불가)[^)\]]*[)\]]", " ", line)
+        if EXCLUDE_LINE.search(line):
+            continue
+        for key, pat in TARGET_RULES:
+            m = pat.search(line)
+            if not m:
+                continue
+            if key == "grade":
+                lo, hi, one = m.group(1), m.group(2), m.group(3)
+                tag = f"{lo}~{hi}학년" if lo else f"{one}학년" + ("만" if "만" in m.group(0) else "")
+            elif key == "소득 구간":
+                tag = f"소득 {m.group(1)}구간 이하"
+            else:
+                tag = key
+            if tag not in tags and not (key == "grade" and any(t.endswith(("학년", "학년만")) for t in tags)):
+                tags.append(tag)
+    # '대학원생'만 나오고 학부 언급이 없으면 대학원 전용일 수 있어 꼬리표를 그대로 둔다
+    return tags[:4]
+
+
 def extract_opp(title: str, author: str, cat_key: str, lines: list[str]) -> dict | None:
     if cat_key == "tuition" or OPP_EXCLUDE.search(title):
         return None
@@ -390,7 +431,7 @@ def main() -> int:
                 # 사진을 아직 안 모은 기회 공지도 한 번 다시 읽는다 (사진 수집을 나중에 넣어서)
                 needs_reparse = (REPARSE or "opp" not in old
                                  or (cat["key"] == "tuition" and "periods" not in old)
-                                 or (old.get("opp") and "images" not in old)) if old else False
+                                 or (old.get("opp") and ("images" not in old or "targets" not in old))) if old else False
                 if old and not needs_reparse:
                     # 이미 있는 글: 제목·조회수만 갱신
                     old.update({k: row[k] for k in ("title", "views", "pinned")})
@@ -408,6 +449,7 @@ def main() -> int:
                     "excerpt": body[:EXCERPT_LEN] + ("…" if len(body) > EXCERPT_LEN else ""),
                     "attachments": detail["attachments"],
                     "images": detail["images"],
+                    "targets": extract_targets(row["title"], detail["lines"]),
                     "deadline": guess_deadline(row["title"], detail["lines"], posted),
                     "org": guess_org(row["title"]),
                     "opp": extract_opp(row["title"], row["author"], cat["key"], detail["lines"]),
