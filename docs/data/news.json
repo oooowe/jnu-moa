@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T14:32:26+09:00",
+ "updated_at": "2026-12-04T23:05:58+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,29 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "하동군 청년 어업인 3명 모집, 3년간 최대 3600만 원",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKQzdQWVpJeVdPOGphUU1MNUFpb0R4S2R5M1gxS1V0cENNVFdKRTFwcTNzb25XY1RBaUswQ2RIQ0ROU3oyN0d0OVY5WWd4NFNSWTRWbU94M2NzWVZmRllTY1l6X2s4WEIwSGp5S1l3?oc=5",
+   "source": "폴리뉴스 Polinews",
+   "published": "2026-12-04T21:23+09:00",
+   "tags": [
+    "모집"
+   ]
+  },
+  {
+   "title": "군포시 청년공간 플라잉, 임신·육아기 청년 대상 정서 지원 프로그램 마무리",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QUVlCbmJoOGgxOGtCbU11ZklOSDFrNlFpZ3VnZ1oyUWR0X2p6Tmtia2xXNjg0dG1sZ1NPOS0tTGZ5WnNZMFRjMXBHV3c5eFBI?oc=5",
+   "source": "뉴스미터",
+   "published": "2026-12-04T19:35+09:00",
+   "tags": []
+  },
+  {
+   "title": "검단구 나선희 의원, 가족돌봄청년 지원 사각지대 해소 촉구…“돌봄 이후까지 살펴야”",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sMnY2SmVZbW5haHhDR0R2LWhtYUFEYlB1WVJXWG9VTi1iTmJVOGhXdEdKR0s0UFpxU19GSWgzZnFlZGVJMWx5ZXZJaWFPMk5WdjBDdm1QbjdBNllUYWNmelUxNmtTWnY0bF9ERGg2ZEjSAXBBVV95cUxNbDJ2NkplWW1uYWh4Q0dEdi1obWFBRGJQdVlSV1hvVU4tYk5iVThoV3RHSkdLNFBacVNfRkloM2ZxZWRlSTFseWV2SWlhTzJOVnYwQ3ZtUG43QTZZVGFjZnpVMTZrU1p2NGxfRERoNmRI?oc=5",
+   "source": "글로벌경제신문",
+   "published": "2026-12-04T16:50+09:00",
+   "tags": []
+  },
   {
    "title": "제주 청년 MICE 서포터즈 가온누리 13기, 25건 행사 지원 마쳐",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sLUYxZWVYc09BbFJnTk5YRkxmWHVvUjhaMUhjOExGWnc5LUd2bzNfellfV3hGOE1IYW9JUkR6Mk9ETHF3enBWN0VRUDVnV3hSdmdhb2FpMWNsX2xjZXl3ZVB5SVM3YURTdWVJ?oc=5",
@@ -167,6 +190,24 @@
    ]
   },
   {
+   "title": "소니코리아, `A7C2 대학생 크리에이터` 30인 모집",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MMlYtMjhiV3VTa3ZJejRrS0hWVGE0NzBRWGlHVklMM1BVRzVlTGw3dGNBMWExLU5FTDhNZ2pkNzYxR2xhQjRqWG5GZllXb3NRc19SMkdOajI2WTU3MU1jMDBvRVE?oc=5",
+   "source": "디지털데일리",
+   "published": "2026-12-03T10:15+09:00",
+   "tags": [
+    "모집"
+   ]
+  },
+  {
+   "title": "완주하면 카메라 반값···숏폼 좀 찍는 대학생 다 모이는 소니 체험단",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDQzhjWVYtSnZtYTVuMDlQYUliS05sQnBJWm9RSEV6bHBDYVQ4OGU2bnFJeUdiU2NnSWxjNGR5MkpLWEdaTTZMalZOMHd5dElCZjJHcGFHelllQUFPb2h1UzlURk1XZ0ZNZ1I5ZzBqTkdscmo0?oc=5",
+   "source": "캠페인 인사이트",
+   "published": "2026-12-03T10:05+09:00",
+   "tags": [
+    "할인"
+   ]
+  },
+  {
    "title": "‘경기도 청년구직지원금’ 필요한 사람 모집",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWk3RVk0T1A4RWtUb1ZjZlFYcGZGUW4xLWFqMGg0cGZKcmo1Wm9ERy0yVVg0U3VQUUlEVmozZEdlX096eFY1aldZaWs1VG42UUJydF9OZEhORjdfcFZGRW9sa283Ukk3LTNpeldPVnQ2R1R5NEE3eXN0ajhsUGN4aFhmX3RqdWY2YU1kZ3lreGNwOUFYVmxiNkQxcEFhTUYxSlF4RXAzLXpQclY1QkE?oc=5",
    "source": "경인뷰",
@@ -183,6 +224,15 @@
    "published": "2026-12-03T09:17+09:00",
    "tags": [
     "모집"
+   ]
+  },
+  {
+   "title": "금산애 살어리랏다…전입 환영 상품권 및 대학생 생활안정 지원금",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SY200OGNEY0lpOFBJVG9LMXluTEx3LTl5SnExRDJHRjFkXzl0TlhENlRlMU1WZHRSYnFpdHM5TmVsc3JpeHFpR3RRSnZNSkxhTFNnOXBmdW0tbHBVZ2E4VjVHZTBybU9PVjYxOE9n?oc=5",
+   "source": "세계비즈",
+   "published": "2026-12-03T09:06+09:00",
+   "tags": [
+    "지원금"
    ]
   },
   {
@@ -262,6 +312,15 @@
    ]
   },
   {
+   "title": "롯데홈쇼핑, 대학생 유통 교육에 채용 연계…현장형 인재 확보",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Pa3lsd2VkbmVDNkJmRVQzVVBmTkFmRkFDUGIyWGNaQUNmSzR0ay1MVjA3UVE2Nll6dW10UTJKNDcyR1RRT0kxa2YzLWFmc09kU2xHbGlNWGkxSVVkeEVuakM5WmxzV3YwemgwVzd1Yw?oc=5",
+   "source": "이코노미사이언스",
+   "published": "2026-12-02T15:35+09:00",
+   "tags": [
+    "모집"
+   ]
+  },
+  {
    "title": "2027년 청년월세 지원사업, 달라지는 소득·재산·연령 기준 및 신청 방법",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BelB2RVJFeGxxcDgtN1NyWFVpNmJ1WWk1MVpCN3RTV05fNE0xdmdyZUlPZGkzMlRfUGNPYTRaekNGTE1nQXVsb3hEUWR0Q0VKUmdSOXRIWXdfWjBjNWs4UzNudGZBb2JHejloOW1B?oc=5",
    "source": "국제뉴스",
@@ -273,6 +332,13 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02LWp2RmFRaFlhZEhzVmI2ZjdkNU5RaS1JZm83Y2pfdDhGWDJKUk9iWlpiemNjd2dkLUlLeXpRM29XVFpITG1pUVIwUEl2ZEVXNGpRd1V3RzViY3NqQ1N0Z3lEbm8?oc=5",
    "source": "매일일보",
    "published": "2026-12-02T15:26+09:00",
+   "tags": []
+  },
+  {
+   "title": "롯데홈쇼핑, 대학생 라이브커머스 실전 교육 확대…취업 연계 지원",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3M0JIWnRtZVFiRzRVSV9uSHRpYl9iR05LTUd5Yjd1Z1VZUDFPaF9uaXlOR3o4NmlMUVN6VnpHWDZ4eXpTT3F1dUxJWTRZY3k4M2dSc0VJWHZ1SVcwUmdhU0hZbzdKbkdMc0xj?oc=5",
+   "source": "컨슈머치",
+   "published": "2026-12-02T14:59+09:00",
    "tags": []
   },
   {
@@ -473,6 +539,15 @@
    ]
   },
   {
+   "title": "하나증권, 청년 금융 아이디어 공모전…수상자 10명 채용 서류면제",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MdGxlMWJ4bmhZSEFZcG1uVks3cTAtelBFclRlTmQ5NzA4cGluVzJLWXItbEVuQTNfb3J0Njd5d0FMM1Z6QmJ4RTBwY1NwUkNvaTlIQ0FGRk1ySEJIRi1lamg1N2o?oc=5",
+   "source": "매일일보",
+   "published": "2026-11-30T17:00+09:00",
+   "tags": [
+    "모집"
+   ]
+  },
+  {
    "title": "2027년 청년어촌정착지원 신청자 모집",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nTlQtcWpHc1VXZ2g3MnhoZFIyUDAxTkN2dzBpbkJZWGlEYUkwSUVkVTRiLXJENFk5QnBFVlpRbWp5eGdqU21QMWRLSTdISGdQMU1sT0RpZjJLRUlqY2JvXzF1aEduMnNU0gFoQVVfeXFMTWdOVC1xakdzVVdnaDcyeGhkUjJQMDFOQ3Z3MGluQllYaURhSTBJRWRVNGItckQ0WTlCcEVWWlFtanl4Z2pTbVAxZEtJN0hIZ1AxTWxPRGlmMktFSWpjYm9fMXVoR24yc1Q?oc=5",
    "source": "남해신문",
@@ -631,86 +706,6 @@
    "published": "2026-11-29T09:00+09:00",
    "tags": [
     "할인"
-   ]
-  },
-  {
-   "title": "제주탄소중립지원센터, 지속가능한 캠퍼스 조성을 위한 ‘제주 청년 기후행동 숙의공론장’ 개최",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03Y1NLaTBDSUNvdEtya1l1WjlEQ2FjdWtOVDVNdnhxYUcyb0k3ZHdhQ0JPczRBYUw3NU14Z2ptc2pfbGRjODhXSUxQbEFRN2tNOXE3UURTekM5UXdadS04TUd0ZFJUS0dHblJSS1F3?oc=5",
-   "source": "지금제주",
-   "published": "2026-11-28T21:03+09:00",
-   "tags": [
-    "제주"
-   ]
-  },
-  {
-   "title": "김한규 “청년 예산 1원이라도 더 확보”…청년미래적금 비과세 혜택 확대 추진",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQdkFyYWtWT3M1anJIckpsVHRENHM2bUZROHdXZ0NIYVhYSjNHRGR3WXh5M01ta0RGbjYtYW53T092N3dlVHZvNURIQ1hxejZmdWsyTFJQcWxhVWpHTEx0NUhRRHVVR0QxOHBV0gFuQVVfeXFMUG5meXZEVW5mak5TRVY3OEpFYU0zMVh2VmpzT2QzNHVXc2dGMVNlMDB3MnhHai1tOFdPUkhWUGpVVC04U180OExVUEFXSEhWMlZfYTRTOFpPa1BscGM1NVJSS0RUY00ySFN6VXBudVE?oc=5",
-   "source": "제주뉴스",
-   "published": "2026-11-27T23:59+09:00",
-   "tags": []
-  },
-  {
-   "title": "익산 청년정책의 조건: 지원금이 아닌 정착 경로를 설계한 도시",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0X3M4Y1NVVktTMXNMbzF2LXFEbE0ybjdxSWJzUHY2S1RzRE5GcUJ5WUltWHRLbnJheG5xZUN1bFhEM2pNempBdGo1SEdYRW1YX1JR?oc=5",
-   "source": "유스연합",
-   "published": "2026-11-27T21:37+09:00",
-   "tags": [
-    "지원금"
-   ]
-  },
-  {
-   "title": "2027년 모잠비크 협정 관련 장학금 신청 안내",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS18tOVFxdUdCTzJxR0dLUTQyQlh4XzREODZnUkloLW9YeFZiUzJPSE1HeHlBYmlOTWYxT0FtQjR5Wm9wQmplalZaQTlkRS16Y0g4RW84RlkwRnFtNkVmRTZvUmFpdXc5NW9CaG80TzRMQ2N6Rkk2X04wenlFZXIyU3BYa0ZTUmsxNzZtd0Y1dkdCVDRL?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-11-27T19:14+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "‘제5회 월파 장학재단 장학금 수여식’···중·고, 대학생 46명에 3300여만원 전달",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkVlRUM2VYek9lUnJiSXV6QTBULUUwWm55QXp5YUFvOFVONlhWdmloaGlLX05oYklMUVF2OGE0OUR1eGg3WlBFa3JrM3NFcnhnejJZ?oc=5",
-   "source": "서울신문",
-   "published": "2026-11-27T17:22+09:00",
-   "tags": [
-    "장학금",
-    "지원금"
-   ]
-  },
-  {
-   "title": "대학생 생활비 장학금, 시행 1년 만에 중단 기로",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OWGd2Z0plenZIWEFYSEVhZEZpLUJkX21GNjRsdjNmY3FPeWxpSFBNRjc3OFllV3pqY1F5Z2N2X0VsWU04UHlJUkpYNm12MGxyM0NfT0M4SXZSVWZGR1I5UXpvM0d0cnky0gFsQVVfeXFMUEZ2OVhFZmtfT2hqazF0RVhFdXVoQ0hrODh4OUpFSXVnYzFndFdnSmFNWDctdzNHZDZBUHludkx3bWNDR2pIS1EwUlgtY3E1N3l1Qm9hTlVvaG5hbUlRQ1NOc0NucFBxQ3dHWXlE?oc=5",
-   "source": "광양만신문",
-   "published": "2026-11-27T17:00+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "자립준비청년 안과 진료비 전액 지원",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TUWhzU2xZd2dRYVVZcm1PWGtKSWRCM0dLblJFZDA2cFBjNlZyUmFnMG9UbWpKVVJvSHBrV0hDN3IwZFZBNlZmTUIzNVRlWS12NWQ0RUVhZGdHSjF3aFFISFludEx2Q3hHZmxORQ?oc=5",
-   "source": "제주매일",
-   "published": "2026-11-27T14:45+09:00",
-   "tags": []
-  },
-  {
-   "title": "개벽장학회 2026년도 하반기 장학생 선발 접수",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yNEozVTFTUm1yUnpxeTBQU19ybTJWMjQ3YjNTNE1pODlGY3R0ZWNteGFGUUgxZDRFOERZQTBjcmNDV3pBd19Wa3l3M1o1Q21YUnlUWmc4dVlmY2F0MFEyODhnUmZmVHhQUHc?oc=5",
-   "source": "전북도민일보",
-   "published": "2026-11-27T13:50+09:00",
-   "tags": [
-    "장학금",
-    "모집"
-   ]
-  },
-  {
-   "title": "한국장학재단, 2027년 창업기숙사 입주생 모집",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PM1V2M1BNVVZHTExrMzdDOEJ4MmhaRmJEZ3EwNHVEakZuY2pCakZpRDhVa1k3RGlyWmRsc0RSMDFEODJrWExSOTJheFdjaFVnV09tRFBJNXhZUkpxcVdFb2Zvc2tLSWNkdnZ5RERnUlbSAXRBVV95cUxQM0stbDlTZ0ppT0JIMVdSWmlKSDRzTy1ibXY3dF9SUVU3VDNDT0hsSkJnMnBaVUVJa0loWHpnU3dLWkFQeXNDMUdVUW90YWxfQXdEaXRVNXZveWpFYkR4Z1lNUGw0RlYyb0ZOUV96dWtvb3VuWA?oc=5",
-   "source": "포인트데일리",
-   "published": "2026-11-27T13:37+09:00",
-   "tags": [
-    "장학금",
-    "모집"
    ]
   }
  ]
