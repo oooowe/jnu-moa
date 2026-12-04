@@ -206,8 +206,8 @@
       .mini-cell.has-line::after {
         content: '';
         position: absolute;
-        /* 점 표시 줄 한가운데 (날짜 바로 밑) — 아래 칸 숫자에 붙어 보이지 않게 */
-        inset-block-end: calc(var(--spacing-3) + 0.09375rem);
+        /* 칸 맨 아래: 담은 공지 점은 날짜 바로 밑, 학사일정 줄은 그 아래에 깔아 서로 겹치지 않게 */
+        inset-block-end: var(--spacing-1);
         inset-inline: 30%;
         block-size: 0.1875rem;
         border-radius: var(--radius-inner);
