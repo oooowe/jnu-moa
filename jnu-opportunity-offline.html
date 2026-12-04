@@ -188,8 +188,8 @@
       .mini-cell {
         position: relative;
         min-width: 0;
-        /* 줄 사이를 띄워 학사일정 줄이 위 날짜에 붙어 보이게 */
-        padding-block-end: var(--spacing-3);
+        /* 줄 사이를 띄워 학사일정 줄이 위 날짜에 붙어 보이게 (점·줄을 날짜 쪽으로 바짝) */
+        padding-block-end: calc(var(--spacing-2) + 0.125rem);
       }
       .mini-cell button {
         min-width: 0;
@@ -280,6 +280,8 @@
         .save-btn, .touch-44 { min-block-size: 44px; min-inline-size: 44px; }
         #panel-list .astryx-text-input { min-block-size: 44px; }
         .mini-cell button, #panel-calendar .astryx-collapsible-trigger { min-block-size: 44px; }
+        /* 44px 날짜 칸의 아래 여백 안으로 점·줄을 끌어올림 (누르는 영역은 그대로, 점은 눌림을 막지 않게) */
+        .mini-marks { margin-block-start: calc(-1 * var(--spacing-2)); pointer-events: none; }
       }
       .sr-only {
         position: absolute;
@@ -1480,7 +1482,7 @@
                     const runR = col < 6 && evs.some(ev => (ev.end || ev.start) > day.iso);
                     const lineClass = evs.length ? ` has-line${runL ? ' run-l' : ''}${runR ? ' run-r' : ''}` : '';
                     return h`
-                      <${VStack} key=${day.iso} role="gridcell" className=${`mini-cell${lineClass}`} hAlign="center" gap=${1}>
+                      <${VStack} key=${day.iso} role="gridcell" className=${`mini-cell${lineClass}`} hAlign="center" gap=${0}>
                         <${Button} size="sm" width="100%" variant=${day.iso === todayIso ? 'primary' : day.iso === selected ? 'secondary' : 'ghost'}
                           tabIndex=${day.iso === tabIso ? 0 : -1}
                           label=${dayAriaLabel(day.iso, entry)}
