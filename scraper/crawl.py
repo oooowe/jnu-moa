@@ -152,7 +152,20 @@ def parse_view(cat: dict, seq: int) -> dict:
         if m:
             posted = m.group(1)
 
-    return {"body": body, "lines": lines, "attachments": attachments, "posted": posted}
+    # 본문 사진 (포스터 등): 주소만 모은다. 아이콘 같은 작은 그림과 data: 주소는 뺀다
+    images = []
+    for img in (body_el.select("img") if body_el else []):
+        src = (img.get("src") or img.get("data-src") or "").strip()
+        if not src or src.startswith("data:"):
+            continue
+        size = [int(v) for v in (img.get("width"), img.get("height")) if v and str(v).isdigit()]
+        if size and min(size) < 60:
+            continue
+        url = BASE + src if src.startswith("/") else src
+        if url.startswith("http") and url not in images:
+            images.append(url)
+
+    return {"body": body, "lines": lines, "attachments": attachments, "posted": posted, "images": images[:8]}
 
 
 # ---------------------------------------------------------------- 정보 추출
@@ -164,6 +177,8 @@ DATE_PATTERNS = [
     re.compile(r"(?<![\d./])(\d{1,2})\s*[.월/]\s*(\d{1,2})(?!\d)(?!\s*/\s*\d)\s*[.일]?"),
 ]
 DEADLINE_KEYS = re.compile(r"마감|신청|접수|제출|모집\s*기간|지원\s*기간|납부\s*기간|기한|까지")
+# '신청기간·접수기간·모집기간·제출기한' 처럼 신청 기간을 직접 밝힌 줄 (있으면 이 줄의 날짜만 마감일로 본다)
+PERIOD_KEYS = re.compile(r"(신청|접수|모집|지원|제출|응모)\s*(기간|기한|마감|일정)|마감\s*(일|기한|일시)")
 
 
 def find_dates(text: str, base: date) -> list[date]:
@@ -193,8 +208,10 @@ def find_dates(text: str, base: date) -> list[date]:
 
 
 def guess_deadline(title: str, lines: list[str], posted: date) -> str | None:
-    """'신청/접수/마감' 등이 들어간 줄의 날짜 중 가장 늦은 날짜를 마감일로 추정."""
+    """마감일 추정: '신청기간·접수기간' 줄이 있으면 그 기간의 끝날,
+    없으면 '신청/접수/마감' 등이 들어간 줄의 날짜 중 가장 늦은 날짜 (면접·발표일 등이 섞일 수 있음)."""
     candidates: list[date] = []
+    period: list[date] = []
     all_lines = [title] + lines[:80]
     for i, line in enumerate(all_lines):
         if "기존" in line:  # 변경 공지의 이전 일정은 제외
@@ -206,9 +223,12 @@ def guess_deadline(title: str, lines: list[str], posted: date) -> str | None:
             if not found and i + 1 < len(all_lines) and not re.search(r"\d\s*[.]\s*\d+\s*/\s*\d", line):
                 found = find_dates(all_lines[i + 1], posted)
             candidates += found
+            if PERIOD_KEYS.search(line):
+                period += found
     # 게시일 이후 ~ 1년 이내만 인정
-    candidates = [d for d in candidates if posted <= d <= posted + timedelta(days=365)]
-    return max(candidates).isoformat() if candidates else None
+    ok = lambda ds: [d for d in ds if posted <= d <= posted + timedelta(days=365)]
+    best = ok(period) or ok(candidates)
+    return max(best).isoformat() if best else None
 
 
 def extract_periods(title: str, lines: list[str], posted: date) -> list[dict]:
@@ -364,10 +384,13 @@ def main() -> int:
             # 목록은 최신순(상단 고정글 제외)이라, 기준일보다 오래된 일반 글이 나오면 여기까지만 보면 된다
             reached_cutoff = any(not r["pinned"] and r["date"] and r["date"] < SINCE for r in rows)
             page_new = 0
+            page_reparsed = 0  # 다시 읽은 옛 글 수 (사진 모으기 등)
             for row in [r for r in rows if r["date"] and r["date"] >= SINCE]:
                 old = by_seq.get(row["seq"])
+                # 사진을 아직 안 모은 기회 공지도 한 번 다시 읽는다 (사진 수집을 나중에 넣어서)
                 needs_reparse = (REPARSE or "opp" not in old
-                                 or (cat["key"] == "tuition" and "periods" not in old)) if old else False
+                                 or (cat["key"] == "tuition" and "periods" not in old)
+                                 or (old.get("opp") and "images" not in old)) if old else False
                 if old and not needs_reparse:
                     # 이미 있는 글: 제목·조회수만 갱신
                     old.update({k: row[k] for k in ("title", "views", "pinned")})
@@ -384,6 +407,7 @@ def main() -> int:
                     "posted": detail["posted"] or row["date"],
                     "excerpt": body[:EXCERPT_LEN] + ("…" if len(body) > EXCERPT_LEN else ""),
                     "attachments": detail["attachments"],
+                    "images": detail["images"],
                     "deadline": guess_deadline(row["title"], detail["lines"], posted),
                     "org": guess_org(row["title"]),
                     "opp": extract_opp(row["title"], row["author"], cat["key"], detail["lines"]),
@@ -396,6 +420,7 @@ def main() -> int:
                         row["deadline"] = max(p["end"] for p in row["periods"])
                 by_seq[row["seq"]] = row
                 if old:  # 재분석만 한 글은 새 글로 세지 않음
+                    page_reparsed += 1
                     continue
                 page_new += 1
                 new_count += 1
@@ -404,7 +429,7 @@ def main() -> int:
                 backfilled[cat["key"]] = SINCE
                 break
             # 기준일까지 한 번 다 받아둔 탭은, 새 글이 없는 페이지가 나오면 멈춘다 (평소 30분 실행)
-            if page_new == 0 and not REPARSE and backfilled.get(cat["key"]) == SINCE:
+            if page_new == 0 and page_reparsed == 0 and not REPARSE and backfilled.get(cat["key"]) == SINCE:
                 break
 
     # 기준일(SINCE) 이후 게시된 글만 보관

@@ -328,7 +328,7 @@
         Heading, Text, Button, Link, Token, Card, List, ListItem,
         SegmentedControl, SegmentedControlItem, MultiSelector, CheckboxInput, DropdownMenu, Collapsible,
         Drawer, DrawerHeader, BottomSheet, TabList, Tab, TextInput,
-        useCalendarDays, useGridFocus, Icon, useToast, InternationalizationProvider, Skeleton,
+        useCalendarDays, useGridFocus, Icon, useToast, InternationalizationProvider, Skeleton, Thumbnail, Lightbox,
       } from '@astryxdesign/core';
       import {neutralTheme} from '@astryxdesign/theme-neutral';
 
@@ -510,6 +510,7 @@
           author: n.author,
           postedAt: n.date,
           url: n.url,
+          images: n.images || [], // 본문 사진 (수집기가 모은 주소)
           cat: n.cat,
           closed: n.closed,
         };
@@ -976,7 +977,8 @@
 
       function NoticeDrawer({notice, isOpen, setIsOpen, isSaved, onToggleSave}) {
         const [copied, setCopied] = useState(false);
-        useEffect(() => setCopied(false), [notice]);
+        const [photo, setPhoto] = useState(null); // 크게 보는 사진 번호
+        useEffect(() => { setCopied(false); setPhoto(null); }, [notice]);
         const copyLink = () => {
           const url = location.href;
           (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject())
@@ -1007,6 +1009,16 @@
                       <${DetailRow} label="대상">${`${allOr(notice.grades, '모든 학년')}, ${allOr(notice.colleges, '모든 단과대')}`}</${DetailRow}>
                       ${missing.length > 0 && h`
                         <${Text} type="supporting" size="sm">${missing.join('이나 ')}이 본문에 정리돼 있지 않아요. 원문에서 확인하세요.</${Text}>`}
+                      ${notice.images.length > 0 && h`
+                        <${VStack} gap=${2}>
+                          <${Text} type="supporting" size="sm">공지 사진 ${notice.images.length}장 · 누르면 크게 보여요</${Text}>
+                          <${Grid} columns=${3} gap=${2}>
+                            ${notice.images.map((src, i) => h`<${Thumbnail} key=${src} src=${src} alt=${`공지 사진 ${i + 1}`} label=${`공지 사진 ${i + 1} 크게 보기`} onClick=${() => setPhoto(i)} />`)}
+                          </${Grid}>
+                          <${Lightbox} isOpen=${photo !== null} onOpenChange=${v => { if (!v) setPhoto(null); }} hasZoom
+                            media=${notice.images.map((src, i) => ({src, alt: `${notice.title} 사진 ${i + 1}`}))}
+                            index=${photo ?? 0} onIndexChange=${setPhoto} />
+                        </${VStack}>`}
                       <${ContactBox} notice=${notice} />
                       <${Text} type="supporting" size="sm">${notice.postedAt} 게시, 제주대 공지사항 ${BOARD_NAME[notice.cat] || ''}게시판</${Text}>
                       <${Text} type="supporting" size="sm">마감·대상·혜택은 본문에서 자동으로 뽑은 내용이라 틀릴 수 있어요. 신청 전에 원문을 꼭 확인하세요.</${Text}>
