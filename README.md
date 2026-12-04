@@ -14,3 +14,7 @@
 - 바로 갱신하려면 Actions 탭 → "공지 수집" → Run workflow.
 
 수집기는 [kangworkplace/jnu-notice](https://github.com/kangworkplace/jnu-notice)의 것을 그대로 옮겼습니다.
+
+## 버전
+- **v1 (설문 버전, 2026-12-04 보존):** 사용자 설문(30명)에 쓴 화면 그대로. 주소 `…/jnu-moa/v1/`, 데이터는 보존 시점 기준으로 고정. git 태그 `v1-survey`.
+- **현재 버전:** 설문 결과를 반영해 계속 고치는 사이트 (`…/jnu-moa/`).
