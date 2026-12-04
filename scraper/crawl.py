@@ -160,7 +160,8 @@ DATE_PATTERNS = [
     # 2026. 11. 20.  / 2026-11-20 / 2026.11.20 / 2026년 11월 20일
     re.compile(r"(20\d{2})\s*[.\-/년]\s*(\d{1,2})\s*[.\-/월]\s*(\d{1,2})\s*일?"),
     # 11. 20.(목) / 11월 20일  (연도 없음)
-    re.compile(r"(?<![\d.])(\d{1,2})\s*[.월/]\s*(\d{1,2})(?!\d)\s*[.일]?"),
+    # 성적 '1.4/4.3' 처럼 뒤에 '/숫자'가 붙거나 앞에 '/'가 있으면 날짜가 아니다
+    re.compile(r"(?<![\d./])(\d{1,2})\s*[.월/]\s*(\d{1,2})(?!\d)(?!\s*/\s*\d)\s*[.일]?"),
 ]
 DEADLINE_KEYS = re.compile(r"마감|신청|접수|제출|모집\s*기간|지원\s*기간|납부\s*기간|기한|까지")
 
@@ -201,7 +202,8 @@ def guess_deadline(title: str, lines: list[str], posted: date) -> str | None:
         if DEADLINE_KEYS.search(line):
             found = find_dates(line, posted)
             # "신청기간:" 처럼 제목만 있고 날짜가 다음 줄에 오는 경우
-            if not found and i + 1 < len(all_lines):
+            # (성적 '1.4/4.3' 이 든 '신청자격' 줄은 제목 줄이 아니므로 다음 줄을 보지 않음)
+            if not found and i + 1 < len(all_lines) and not re.search(r"\d\s*[.]\s*\d+\s*/\s*\d", line):
                 found = find_dates(all_lines[i + 1], posted)
             candidates += found
     # 게시일 이후 ~ 1년 이내만 인정

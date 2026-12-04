@@ -1,0 +1,19 @@
+"""마감일 추정 점검: python3 scraper/test_deadline.py (실패하면 AssertionError)"""
+import importlib.util
+from datetime import date
+from pathlib import Path
+
+spec = importlib.util.spec_from_file_location("crawl", Path(__file__).with_name("crawl.py"))
+c = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(c)
+P = date(2026, 12, 3)
+
+# 성적 '1.4/4.3' 을 1월 4일로 읽으면 안 된다 (법학전문대학원 국가근로 공고)
+lines = ["1. 신청자격", "- 학자금 지원구간 9구간 이하 및 직전학기 성적 1.4/4.3(70점/100점) 이상인 재학생",
+         "4. 근로기간 : 2026. 12. 21.(월) ∼ 2. 19.(금)", "5. 신청기간 : 2026. 12. 3.(목) ∼ 12. 8.(화) 17:00까지"]
+assert c.guess_deadline("국가근로 장학생 추가 모집 공고", lines, P) == "2026-12-08"
+# 제목만 있는 '신청기간' 줄은 다음 줄의 날짜를 쓴다
+assert c.guess_deadline("모집", ["신청기간:", "12. 15.(화)까지"], P) == "2026-12-15"
+# 연말 게시글의 1월 마감
+assert c.guess_deadline("모집", ["접수 마감: 1월 9일"], P) == "2027-01-09"
+print("ok")
