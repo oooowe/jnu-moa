@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T23:45:34+09:00",
+ "updated_at": "2026-12-05T00:13:19+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -23,6 +23,15 @@
    "source": "뉴스미터",
    "published": "2026-12-04T19:35+09:00",
    "tags": []
+  },
+  {
+   "title": "부울경 취업 청년 최대 6000만원…“주거 지원도 늘려야”",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BRjFQYXV2Z250SVpadGlFMEg0UGdsRTlPMTFjbDRSOEV0cHpPS1laTEdIcmpfeHpmeHkzaU45YWFqUkVWcDllZGFSMEpibUpxNkxrbnpoN3A5akZ6M0pLRUNZX25nd2M?oc=5",
+   "source": "더쎈뉴스",
+   "published": "2026-12-04T18:15+09:00",
+   "tags": [
+    "지원금"
+   ]
   },
   {
    "title": "검단구 나선희 의원, 가족돌봄청년 지원 사각지대 해소 촉구…“돌봄 이후까지 살펴야”",
@@ -152,6 +161,15 @@
    ]
   },
   {
+   "title": "소니코리아, A7C2 대학생 크리에이터 30인 모집",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAybzJTOEJheHcxM0xyNjVHcll4TjZlbExpdXVCT0owOGRHa2duRC1XUXBjaURuaHo2SVFVWXNPd3RSNVNYcklGdHJLdms3NGY1SlIxc0lSbWN0SkxvbWhNNHR3cXFBVWJSQzF4ajd3aDdyQQ?oc=5",
+   "source": "스페셜타임스",
+   "published": "2026-12-03T12:35+09:00",
+   "tags": [
+    "모집"
+   ]
+  },
+  {
    "title": "2027학년도 1학기 국가장학금 1차 신청… 내년 1월 7일까지",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lSjA2RHRvTjg0N3k2aEtibVU0cjEyc1dNZlkxX2t1VlhZbk1NNTNpekpfNGFlNkRTNll5TDRKY3NKTXZkZk5hYzQ4OF9Rd2MwWjVNcXhmVENTT1RhNXJWTjJGaS1wZ0t1RzBzUWtpSTA0aG030gF0QVVfeXFMTWVKMDZEdG9OODQ3eTZoS2JtVTRyMTJzV01mWTFfa3VWWFluTU01M2l6Sl80YWU2RFM2WXlMNEpjc0pNdmRmTmFjNDg4X1F3YzBaNU1xeGZUQ1NPVGE1clZOMkZpLXBnS3VHMHNRa2lJMDRobTc?oc=5",
    "source": "포인트데일리",
@@ -187,15 +205,6 @@
    "tags": [
     "장학금",
     "지원금"
-   ]
-  },
-  {
-   "title": "소니코리아, `A7C2 대학생 크리에이터` 30인 모집",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MMlYtMjhiV3VTa3ZJejRrS0hWVGE0NzBRWGlHVklMM1BVRzVlTGw3dGNBMWExLU5FTDhNZ2pkNzYxR2xhQjRqWG5GZllXb3NRc19SMkdOajI2WTU3MU1jMDBvRVE?oc=5",
-   "source": "디지털데일리",
-   "published": "2026-12-03T10:15+09:00",
-   "tags": [
-    "모집"
    ]
   },
   {
@@ -698,15 +707,6 @@
    "source": "뉴스1",
    "published": "2026-11-29T18:09+09:00",
    "tags": []
-  },
-  {
-   "title": "한국장학재단, 2027 국가장학금 접수",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tTnB2WDNTMGJfRlNnUHBlTzNaVEQ0S1ZSa2JOcWh6eTFTOW5BY1N1UzVDV2I0WlNScXJnTGQ5ZkE3UFNRYW0tT3EwLXZRMU0tbzROV2oxaGZFdWl0TXBPek1DelpLU2szdkE?oc=5",
-   "source": "뉴스앤넷",
-   "published": "2026-11-29T14:49+09:00",
-   "tags": [
-    "장학금"
-   ]
   }
  ]
 }
