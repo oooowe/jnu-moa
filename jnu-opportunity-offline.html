@@ -103,9 +103,10 @@
       .cal-week {
         position: relative;
       }
+      /* 학사일정 막대는 옅게: 내가 담은 마감(분야 색 표)이 먼저 보이게 */
       .cal-bar, .cal-bar-sample {
-        background: var(--color-border-emphasized);
-        color: var(--color-text-primary);
+        background: color-mix(in srgb, var(--color-border-emphasized) 45%, var(--color-background-body));
+        color: var(--color-text-secondary);
         border-radius: var(--radius-inner);
         padding: 0 var(--spacing-1);
         line-height: 1.375rem;
@@ -264,6 +265,7 @@
         text-align: center;
       }
       .cal-cell-body .astryx-token * { min-width: 0; max-width: 100%; }
+      .cal-cell-body .astryx-token button > span { display: block; overflow: hidden; text-overflow: ellipsis; }
       /* PC에선 담기 알림을 아래 가운데로 (오른쪽 상세 창의 '원문 공지 열기'를 가리지 않게) */
       @media (min-width: 769px) {
         [role="region"][popover]:has([data-toast-id]) { align-items: center; }
@@ -296,6 +298,7 @@
         .save-btn, .touch-44 { min-block-size: 44px; min-inline-size: 44px; }
         #panel-list .astryx-text-input { min-block-size: 44px; }
         .mini-cell button, #panel-calendar .astryx-collapsible-trigger, #panel-list .astryx-collapsible-trigger,
+        .astryx-bottom-sheet .astryx-segmented-control-item, .astryx-bottom-sheet .astryx-multi-selector, .astryx-bottom-sheet .astryx-button,
         .astryx-toast button, dialog[aria-label="공지 상세"] button { min-block-size: 44px; }
         .astryx-toast button, dialog[aria-label="공지 상세"] button[aria-label] { min-inline-size: 44px; }
         /* 44px 날짜 칸의 아래 여백 안으로 점·줄을 끌어올림 (누르는 영역은 그대로, 점은 눌림을 막지 않게) */
@@ -710,7 +713,7 @@
         <${Text} type="supporting" size=${size} weight="medium" className=${`cat-mark cat-${CATEGORY_KEY[category] || 'none'}`}>${category}</${Text}>`;
 
       function NoticeRow({notice, onOpen, isNarrow, isUndated, isSaved, onToggleSave}) {
-        const summary = [notice.targets.length > 0 ? `대상: ${notice.targets.join(', ')}` : !filled(notice.who) && '대상: 원문 확인', filled(notice.who) && notice.who, filled(notice.benefit) && notice.benefit].filter(Boolean);
+        const summary = [notice.targets.length > 0 && `대상: ${notice.targets.join(', ')}`, filled(notice.who) && notice.who, filled(notice.benefit) && notice.benefit].filter(Boolean);
         const side = isUndated ? postedLabel(notice) : notice.category;
         const body = h`
           <${SrOnly}>${srDeadline(notice)}</${SrOnly}>
@@ -1222,8 +1225,13 @@
       // 담은 공지 마감을 한 파일로: 구글·아이폰·삼성 캘린더에서 한 번에 가져오기 (하루 전 알림 포함)
       const exportSaved = list => downloadIcs(list.filter(hasDate).map(noticeEvent), 'JNU-MOA_saved.ics');
       function ExportSavedButton({list, size = 'sm'}) {
+        const toast = useToast();
         const n = list.filter(hasDate).length;
-        return n > 0 && h`<${Button} label=${`담은 마감 ${n}건 내 캘린더로`} icon=${h`<${Icon} icon="calendar" />`} size=${size} width=${size === 'lg' ? '100%' : undefined} className="touch-44" onClick=${() => exportSaved(list)} />`;
+        const run = () => {
+          exportSaved(list);
+          toast({uniqueID: 'export', body: `캘린더 파일을 받았어요. 파일을 열면 ${n}건이 캘린더 앱에 추가되고, 마감 하루 전 오전 9시에 알려줘요.`});
+        };
+        return n > 0 && h`<${Button} label=${`담은 마감 ${n}건 캘린더 앱으로`} icon=${h`<${Icon} icon="calendar" />`} size=${size} width=${size === 'lg' ? '100%' : undefined} className="touch-44" onClick=${run} />`;
       }
       function AddToCalendar({cal, size = 'md', width, label = '내 캘린더로 보내기'}) {
         return h`
@@ -1303,7 +1311,7 @@
             <${VStack} gap=${1} className="cal-cell-body">
               ${shownSaved.map(n => h`
                 <${Token} key=${`s${n.id}`} size="sm" className=${catChip(n.category)} color=${CATEGORY_TOKEN[n.category] || 'teal'}
-                  label=${`마감 ${shortNoticeTitle(n.title)}`} description=${`${n.title} · 담은 공지, ${isoLabel(n.deadline)} 마감. 눌러서 상세 보기`}
+                  label=${shortNoticeTitle(n.title)} description=${`${n.title} · 담은 공지, ${isoLabel(n.deadline)} 마감. 눌러서 상세 보기`}
                   onClick=${() => onOpen(n)} />`)}
               ${moreSaved > 0 && h`<${Text} type="supporting" size="xsm" aria-hidden="true">${`마감 ${moreSaved}건 더`}</${Text}>`}
             </${VStack}>
@@ -1705,7 +1713,7 @@
           : visible.length === 0 ? '조건에 맞는 공지가 없어요.'
           : `${dueToday ? `오늘 마감 ${dueToday}건` : '오늘 마감은 없어요'}, 이번 주 마감 ${dueThisWeek}건.`;
         const subline = !notices || visible.length === 0 ? ''
-          : isNarrow ? `마감일 확인된 공지 ${dated}건, 원문 확인 ${undated}건`
+          : isNarrow ? `마감일 확인된 공지 ${dated}건, 마감일 미확인 ${undated}건`
           : `마감일이 확인된 공지 ${dated}건${undated ? `, 상시 모집이거나 마감일을 원문에서 확인할 공지 ${undated}건` : ''}이 있어요.`;
         const hoursOld = updatedAt ? (Date.now() - updatedAt.getTime()) / 36e5 : 0;
         const isStaleData = !window.__OFFLINE_OPP && hoursOld > STALE_WARN_HOURS;
@@ -1733,14 +1741,14 @@
             </${StackItem}>
             ${isNarrow && h`
               <${StackItem} size="static">
-                <${Button} label=${activeFilters.length ? `조건 ${activeFilters.length}` : '조건'} aria-label=${activeFilters.length ? `내 조건 바꾸기, ${activeFilters.length}개 적용 중` : '학년·분야·단과대로 좁히기'}
+                <${Button} label=${activeFilters.length ? `조건 ${activeFilters.length}` : '조건'} aria-label=${activeFilters.length ? `조건 ${activeFilters.length}개 적용 중, 바꾸기` : '조건: 학년·분야·단과대로 좁히기'}
                   icon=${h`<${Icon} icon="funnel" />`} size="lg" className="touch-44" onClick=${() => setIsSheetOpen(true)} />
               </${StackItem}>`}
             </${HStack}>
             ${isNarrow && activeFilters.length > 0 && h`<${Text} type="supporting" size="sm">지금 조건: ${activeFilters.join(', ')}</${Text}>`}
             ${filters.grade !== '전체' && h`<${Text} type="supporting" size="sm">${gradeHidden > 0
-              ? `${filters.grade}학년 대상이 아닌 공지 ${gradeHidden}건을 숨겼어요. 학년 제한이 없는 공지는 그대로 보여요.`
-              : `${filters.grade}학년만 받는 공지는 따로 없어서, 모든 학년 대상 공지가 그대로 보여요.`}</${Text}>`}
+              ? `${filters.grade}학년 대상이 아닌 공지 ${gradeHidden}건을 숨겼어요. 나머지 ${visible.filter(n => n.grades === '전체').length}건은 대상 학년이 적혀 있지 않아 그대로 보여요.`
+              : `${filters.grade}학년을 빼는 공지는 없어요. 대부분 대상 학년이 적혀 있지 않아 그대로 보여요.`}</${Text}>`}
             </${VStack}>
             ${isNarrow && h`
               <${BottomSheet} isOpen=${isSheetOpen} onOpenChange=${setIsSheetOpen} label="내 조건" height="tall">
