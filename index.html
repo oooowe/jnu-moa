@@ -277,7 +277,9 @@
       @media (pointer: coarse) {
         .save-btn, .touch-44 { min-block-size: 44px; min-inline-size: 44px; }
         #panel-list .astryx-text-input { min-block-size: 44px; }
-        .mini-cell button, #panel-calendar .astryx-collapsible-trigger { min-block-size: 44px; }
+        .mini-cell button, #panel-calendar .astryx-collapsible-trigger, #panel-list .astryx-collapsible-trigger,
+        .astryx-toast button, dialog[aria-label="공지 상세"] button { min-block-size: 44px; }
+        .astryx-toast button, dialog[aria-label="공지 상세"] button[aria-label] { min-inline-size: 44px; }
         /* 44px 날짜 칸의 아래 여백 안으로 점·줄을 끌어올림 (누르는 영역은 그대로, 점은 눌림을 막지 않게) */
         .mini-marks { margin-block-start: calc(-1 * var(--spacing-2)); pointer-events: none; }
       }
@@ -331,7 +333,7 @@
         Heading, Text, Button, Link, Token, Card, List, ListItem,
         SegmentedControl, SegmentedControlItem, MultiSelector, CheckboxInput, DropdownMenu, Collapsible,
         Drawer, DrawerHeader, BottomSheet, TabList, Tab, TextInput,
-        useCalendarDays, useGridFocus, Icon, useToast, InternationalizationProvider, Skeleton, Thumbnail, Lightbox,
+        useCalendarDays, useGridFocus, Icon, useToast, InternationalizationProvider, LayerProvider, Skeleton, Thumbnail, Lightbox,
       } from '@astryxdesign/core';
       import {neutralTheme} from '@astryxdesign/theme-neutral';
 
@@ -686,7 +688,7 @@
         <${Text} type="supporting" size=${size} weight="medium" className=${`cat-mark cat-${CATEGORY_KEY[category] || 'none'}`}>${category}</${Text}>`;
 
       function NoticeRow({notice, onOpen, isNarrow, isUndated, isSaved, onToggleSave}) {
-        const summary = [notice.targets.length > 0 && `대상: ${notice.targets.join(', ')}`, filled(notice.who) && notice.who, filled(notice.benefit) && notice.benefit].filter(Boolean);
+        const summary = [notice.targets.length > 0 ? `대상: ${notice.targets.join(', ')}` : !filled(notice.who) && '대상: 원문 확인', filled(notice.who) && notice.who, filled(notice.benefit) && notice.benefit].filter(Boolean);
         const side = isUndated ? postedLabel(notice) : notice.category;
         const body = h`
           <${SrOnly}>${srDeadline(notice)}</${SrOnly}>
@@ -798,6 +800,11 @@
                 <${Text} type="supporting" hasTabularNumbers>${count}건</${Text}>
               </${HStack}>
               ${note && h`<${Text} type="supporting" size="sm">${note}</${Text}>`}
+              ${section.name === SAVED_SECTION && h`
+                <${HStack} gap=${2} vAlign="center" wrap="wrap" paddingBlockStart=${1}>
+                  <${ExportSavedButton} list=${section.days.flatMap(d => d.items)} />
+                  <${Text} type="supporting" size="sm">파일을 열면 캘린더에 들어가고, 마감 하루 전 오전 9시에 알림이 와요.</${Text}>
+                </${HStack}>`}
             </${VStack}>
             <${Divider} />
             ${isFolded
@@ -1123,6 +1130,12 @@
         return {bars, lanes: laneEnd.length};
       }
       // 달력 칸에 쓸 짧은 이름: 앞의 'OOOO학년도' 'X학기'는 줄인다
+      // 공지 제목에서 '[부서]', '【센터】', '2026학년도 2학기' 같은 앞부분을 빼서 달력 칸에 들어갈 만큼 짧게 (부서는 괄호 안 이름만 남김)
+      const shortNoticeTitle = t => {
+        const dept = (t.match(/^\s*[\[【]([^\]】]{2,16})[\]】]/) || [])[1];
+        const core = t.replace(/^\s*(\[[^\]]*\]|【[^】]*】)\s*/g, '').replace(/^\s*(\[[^\]]*\]|【[^】]*】)\s*/, '').replace(/^\d{4}(학년도|년도?)\s*/, '').replace(/^(제?\s*[12]\s*학기|[12]학기|동계|하계)\s*/, '').replace(/^\d{4}(학년도|년도?)\s*/, '').trim();
+        return core || dept || t;
+      };
       const shortTitle = t => t.replace(/^\d{4}학년도\s*/, '').replace(/^제?\s*([12])\s*학기\s*/, '$1학기 ');
       const shortDate = iso => { const d = parseDate(iso); return `${d.getMonth() + 1}/${d.getDate()}`; };
       const partTitle = ({ev, part}) => part === 'start' ? `${ev.title} (~${shortDate(ev.end)})` : part === 'end' ? `${ev.title} 마지막 날` : ev.title;
@@ -1155,26 +1168,40 @@
         url: e.url || '',
       });
       const googleCalUrl = c => `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(c.title)}&dates=${compact(c.start)}/${compact(nextIso(c.end))}&details=${encodeURIComponent(c.details)}`;
-      function downloadIcs(c) {
+      // .ics 파일 받기: 일정 하나 또는 여러 개 (담은 공지 마감엔 하루 전 오전 9시 알림)
+      function downloadIcs(cals, name) {
+        const list = Array.isArray(cals) ? cals : [cals];
         const esc = s => String(s).replace(/([\\;,])/g, '\\$1').replace(/\n/g, '\\n');
+        const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
         const ics = [
-          'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JNU-MOA//KO', 'BEGIN:VEVENT',
-          `UID:jnu-moa-${c.uid}@jnu-moa`,
-          `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '')}`,
-          `DTSTART;VALUE=DATE:${compact(c.start)}`,
-          `DTEND;VALUE=DATE:${compact(nextIso(c.end))}`,
-          `SUMMARY:${esc(c.title)}`,
-          `DESCRIPTION:${esc(c.details)}`,
-          ...(c.url ? [`URL:${c.url}`] : []),
-          'END:VEVENT', 'END:VCALENDAR',
+          'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JNU-MOA//KO', 'X-WR-CALNAME:제대모아',
+          ...list.flatMap(c => [
+            'BEGIN:VEVENT',
+            `UID:jnu-moa-${c.uid}@jnu-moa`,
+            `DTSTAMP:${stamp}`,
+            `DTSTART;VALUE=DATE:${compact(c.start)}`,
+            `DTEND;VALUE=DATE:${compact(nextIso(c.end))}`,
+            `SUMMARY:${esc(c.title)}`,
+            `DESCRIPTION:${esc(c.details)}`,
+            ...(c.url ? [`URL:${c.url}`] : []),
+            ...(c.uid.startsWith('notice-') ? ['BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${esc(`내일 마감: ${c.title}`)}`, 'TRIGGER;RELATED=START:-PT15H', 'END:VALARM'] : []),
+            'END:VEVENT',
+          ]),
+          'END:VCALENDAR',
         ].join('\r\n');
         const a = document.createElement('a');
         a.href = URL.createObjectURL(new Blob([ics], {type: 'text/calendar'}));
-        a.download = `JNU-MOA_${c.start}.ics`;
+        a.download = name || `JNU-MOA_${list[0].start}.ics`;
         document.body.appendChild(a);
         a.click();
         a.remove();
         setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      }
+      // 담은 공지 마감을 한 파일로: 구글·아이폰·삼성 캘린더에서 한 번에 가져오기 (하루 전 알림 포함)
+      const exportSaved = list => downloadIcs(list.filter(hasDate).map(noticeEvent), 'JNU-MOA_saved.ics');
+      function ExportSavedButton({list, size = 'sm'}) {
+        const n = list.filter(hasDate).length;
+        return n > 0 && h`<${Button} label=${`담은 마감 ${n}건 내 캘린더로`} icon=${h`<${Icon} icon="calendar" />`} size=${size} className="touch-44" onClick=${() => exportSaved(list)} />`;
       }
       function AddToCalendar({cal, size = 'md', width, label = '내 캘린더로 보내기'}) {
         return h`
@@ -1254,7 +1281,7 @@
             <${VStack} gap=${1} className="cal-cell-body">
               ${shownSaved.map(n => h`
                 <${Token} key=${`s${n.id}`} size="sm" color=${CATEGORY_TOKEN[n.category] || 'teal'}
-                  label=${`마감 ${n.title}`} description=${`담은 공지, ${isoLabel(n.deadline)} 마감. 눌러서 상세 보기`}
+                  label=${`마감 ${shortNoticeTitle(n.title)}`} description=${`${n.title} · 담은 공지, ${isoLabel(n.deadline)} 마감. 눌러서 상세 보기`}
                   onClick=${() => onOpen(n)} />`)}
               ${moreSaved > 0 && h`<${Text} type="supporting" size="xsm" aria-hidden="true">${`마감 ${moreSaved}건 더`}</${Text}>`}
             </${VStack}>
@@ -1338,7 +1365,8 @@
                 <${Heading} level=${2} id="calendar-title">${title}</${Heading}>
                 <${Text} type="supporting" hasTabularNumbers aria-live="polite">일정 ${monthCount}건</${Text}>
               </${HStack}>
-              <${HStack} gap=${2}>
+              <${HStack} gap=${2} wrap="wrap">
+                <${ExportSavedButton} list=${savedDated} />
                 <${Button} label="이전 달" size="sm" className="touch-44" onClick=${() => moveMonth(-1)} />
                 <${Button} label="오늘" size="sm" className="touch-44" onClick=${goToday} />
                 <${Button} label="다음 달" size="sm" className="touch-44" onClick=${() => moveMonth(1)} />
@@ -1596,18 +1624,20 @@
         };
 
         const q = query.trim().toLowerCase();
-        const visible = useMemo(() => {
+        const {visible, gradeHidden} = useMemo(() => {
+          let hidden = 0;
           const items = (notices || []).filter(n => {
             if (n.closed || daysLeft(n) < 0 || isStale(n) || !isApplicable(n)) return false;
             if (!filters.categories.includes(n.category)) return false;
-            if (filters.grade !== '전체' && n.grades !== '전체' && !n.grades.includes(Number(filters.grade))) return false;
             // 단과대: 전체 대상 공지는 항상 보이고, 특정 단과대 공지는 고른 단과대와 겹칠 때만
             if (filters.colleges.length && n.colleges !== '전체' && !n.colleges.some(c => filters.colleges.includes(c))) return false;
             if (filters.centers.length && !filters.centers.includes(n.center.id)) return false;
-            if (q && ![n.title, n.who, n.benefit, n.author, n.category, n.center.name].join(' ').toLowerCase().includes(q)) return false;
+            if (q && ![n.title, n.who, n.benefit, n.author, n.category, n.center.name, ...n.targets].join(' ').toLowerCase().includes(q)) return false;
+            // 학년은 맨 끝에: 학년만 안 맞아서 빠지는 공지 수를 따로 센다
+            if (filters.grade !== '전체' && n.grades !== '전체' && !n.grades.includes(Number(filters.grade))) { hidden += 1; return false; }
             return true;
           });
-          return dedupe(items).sort((a, b) => daysLeft(a) - daysLeft(b) || b.postedAt.localeCompare(a.postedAt));
+          return {visible: dedupe(items).sort((a, b) => daysLeft(a) - daysLeft(b) || b.postedAt.localeCompare(a.postedAt)), gradeHidden: hidden};
         }, [notices, filters, q]);
         // 담은 공지 중 아직 마감 전인 것 — 목록·탭·달력이 모두 이 숫자를 쓴다
         const savedOpen = useMemo(() => (notices || [])
@@ -1685,6 +1715,9 @@
               </${StackItem}>`}
             </${HStack}>
             ${isNarrow && activeFilters.length > 0 && h`<${Text} type="supporting" size="sm">지금 조건: ${activeFilters.join(', ')}</${Text}>`}
+            ${filters.grade !== '전체' && h`<${Text} type="supporting" size="sm">${gradeHidden > 0
+              ? `${filters.grade}학년 대상이 아닌 공지 ${gradeHidden}건을 숨겼어요. 학년 제한이 없는 공지는 그대로 보여요.`
+              : `${filters.grade}학년만 받는 공지는 따로 없어서, 모든 학년 대상 공지가 그대로 보여요.`}</${Text}>`}
             </${VStack}>
             ${isNarrow && h`
               <${BottomSheet} isOpen=${isSheetOpen} onOpenChange=${setIsSheetOpen} label="내 조건" height="tall">
@@ -1805,7 +1838,7 @@
         '@astryx.dropdownMenu.label': '메뉴',
         '@astryx.textInput.clearLabel': '{label} 지우기',
       }};
-      createRoot(document.getElementById('root')).render(h`<${InternationalizationProvider} locale="ko" overrides=${KO}><${App} /></${InternationalizationProvider}>`);
+      createRoot(document.getElementById('root')).render(h`<${InternationalizationProvider} locale="ko" overrides=${KO}><${LayerProvider}><${App} /></${LayerProvider}></${InternationalizationProvider}>`);
     </script>
   </body>
 </html>
