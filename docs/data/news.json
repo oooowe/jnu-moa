@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T21:35:39+09:00",
+ "updated_at": "2026-12-06T05:53:39+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,25 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "재외동포청, 대한민국 청년 대상 해외 동포기업 인턴십 참여 모집 공고",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVGlPR0pIS3pEeGZqYmE4cy1PM29lM2o4bGJMVmxZMUJ3RmhoX2pTMlJyT3BqZWIwQjB2b3BhNkNaNzNlRU5ReVVvVEdjWXZFbUFFMHhkZ1NBMC1SNXJ5b215SmFZQmtpRUl2YzBHOUItWGZ6bzdQV2ctTy1hc0hIN1dWZnAtQ3dmWTNWN2pwVkloaUZQeEZuaHhJWm5kdHlqWjBtX19BQ2poRTRiaDIySmd6SC1SYkNLMHdxZkR6Vk42WnhWU3NZZTRVVmE2dlU4RkhUNi1CSTZPZVo1ZzF2bW45NGxwRUdSNUtPSE92Zw?oc=5",
+   "source": "데일리홍콩",
+   "published": "2026-12-06T05:20+09:00",
+   "tags": [
+    "모집"
+   ]
+  },
+  {
+   "title": "제7기 서귀포시 청년정책협의체 청년위원 모집 알림",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85cjNQaFBvUlRRMlFSS001azczRU1BajhHR0JZOFpOdjdKelFzZkdJRjdwZUpuWWM0Uy1fVVVIZGpBX0lRdi1XLWJOOXBfUjEtRF8wWlEzc3J5OEtRc3h5U1VKMVlZejVFdzB30gFuQVVfeXFMTk9hOFB2YmJvd05GZ1Boalc4NFZaRDJ4QkN0XzdpTWR1OTlFMzlGaC05VzgzLUwta3Jqc3Y0ZU1BMnFWbXZmaXJLZEZXd1BldFVTejhyMXMwZEZPam9ySXRsRkF6c09nMXFVX2pYcFE?oc=5",
+   "source": "제주뉴스",
+   "published": "2026-12-06T00:37+09:00",
+   "tags": [
+    "제주",
+    "모집"
+   ]
+  },
   {
    "title": "인천 검단구 나선희 의원, 가족돌봄청년 조기 발굴과 체계적 지원 촉구",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05YjFzY0N0VFF0Tl81THMtZTl0dnVwR3dLV0V1VTJGS2hTQ0VLbkpwRGtnWnRjbUZpOEw2VHBsX3JSVVBjMEpfU2t4TVE2YW1TOXRvVmMwRUw5TTdFWUVaS1hNVkFVMUxJQkE?oc=5",
@@ -88,16 +107,6 @@
    "source": "미디어생활",
    "published": "2026-12-04T13:44+09:00",
    "tags": []
-  },
-  {
-   "title": "▲ 제7기 서귀포시 청년정책협의체 청년위원 모집 알림",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GWTFvT3duQVpJLUtHQ0tqam42Y0RPYllzcFNyUFR3cDRZeFlGV1BtZlhYcTlleDAyYTJhUkxmdy1jY1owTlFWRWJnazJGVGNUOUFkMWdLQVZYSUdMdGtRN2pxbldkWkVnaVZ0dXF5WQ?oc=5",
-   "source": "제주도민일보",
-   "published": "2026-12-04T12:16+09:00",
-   "tags": [
-    "제주",
-    "모집"
-   ]
   },
   {
    "title": "청년고용, 구직수당 65만원…일자리도약장려금 확대",
@@ -209,6 +218,17 @@
    "source": "뉴스플릭스",
    "published": "2026-12-03T15:40+09:00",
    "tags": [
+    "모집"
+   ]
+  },
+  {
+   "title": "영동군민장학회, '26년 군민장학생 1,001명 선발 및 7억 4,020만 원 지원",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE84UjQzdnkzZ25tM01GMVdQTHBKdWh5dzR3Yi1zdWpUbnRmcE83V29JWG9QSmJoQTNLTnJaSkE4a1ZyLUVIazhkRA?oc=5",
+   "source": "브레이크뉴스",
+   "published": "2026-12-03T15:24+09:00",
+   "tags": [
+    "장학금",
+    "지원금",
     "모집"
    ]
   },
@@ -691,25 +711,6 @@
    "published": "2026-11-30T18:59+09:00",
    "tags": [
     "지원금"
-   ]
-  },
-  {
-   "title": "청년창업농 장학생 740명 모집…대학 등록금 전액 지원",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oODJRUTFPMUkxUDlEY0FZWXVTWVVWNlA2TnlaZHpRdUx1b2VWYy0zQjhGaFE5aG9DUEx3emZGXzI0YkhyemlnYUFIYlllcHM0NDFwTVFjckdhZzNqa1dnNnduZS0ycWxhY1Z2dFBTNNIBc0FVX3lxTE43VGpFLWJWZ2Zob19RWUZadmVVd19NVHV4NGtSQk96TWJma3hRUUNtMHRZT2czbnlKUnNIdFNzSmd4ZEdGTlExbHFsX2txaUZzdGk2Ry1Qbk5HRmVjRkxXb2p1MWJSS1NNbFNhWUpNeVFHSnM?oc=5",
-   "source": "뉴스웍스",
-   "published": "2026-11-30T18:02+09:00",
-   "tags": [
-    "장학금",
-    "모집"
-   ]
-  },
-  {
-   "title": "월파장학재단, 지역 인재 육성 앞장",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pX29XNEYydkhfNGVpR2hkem1iVVRJZXNuazdXTmRZenp6V3pCdndKeFZUTW00dDlIWmgwdG1QUXdBWWN1QllYMDhvWlJvaEtoLUpWQ1dSVGQ4NHI3aFd6RkFpaERfc1FVdkE?oc=5",
-   "source": "광주타임즈",
-   "published": "2026-11-30T17:23+09:00",
-   "tags": [
-    "장학금"
    ]
   }
  ]
