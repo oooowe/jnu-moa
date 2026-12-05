@@ -239,6 +239,9 @@
       }
       /* 화면 낭독기만 읽는 글 */
       .break-all { overflow-wrap: anywhere; }
+      /* 내 달력 목록의 분야 표: 네 분야 모두 같은 폭, 글자는 가운데 */
+      .cat-token { inline-size: 100%; justify-content: center; text-align: center; padding-inline: var(--spacing-1) !important; }
+      .cat-token * { padding-inline: 0 !important; max-inline-size: none !important; }
       /* 연주황 '마감' 표: 바탕 위 글자 대비 4.5:1 이상 */
       .astryx-token[data-color="orange"] { color: var(--moa-orange-on-tint) !important; }
       /* 큰 달력: 요일 글자를 날짜 숫자 버튼 가운데에 맞춤, 칸 안 표는 말줄임표로 */
@@ -426,7 +429,7 @@
       // 분야 색 밑줄 (색은 테마의 --moa-cat-* 에서). 감귤(곧 마감)·청록(담은 공지)과 겹치지 않는 색
       const CATEGORY_KEY = {장학: 'scholar', 국제교류: 'intl', 비교과: 'extra', 행사: 'event'};
       const CATEGORY_TOKEN = {장학: 'blue', 국제교류: 'pink', 비교과: 'green', 행사: 'yellow'}; // 달력의 '마감' 표 색 = 분야 색
-      const CATEGORY_SHORT = {장학: '장학', 국제교류: '교류', 비교과: '비교', 행사: '행사'}; // '마감' 표 자리(두 글자)에 넣는 분야 이름
+      const CATEGORY_SHORT = {장학: '장학', 국제교류: '교류', 비교과: '비교과', 행사: '행사'}; // '마감' 표 자리에 넣는 분야 이름 (국제교류만 줄임)
       const BOARD_NAME = {volunteer: '봉사', class: '수업', general: '일반', scholarship: '장학', tuition: '등록', event: '행사'};
 
       // ================================================================
@@ -1234,7 +1237,7 @@
           <${ListItem}
             align="first-line"
             onClick=${() => onOpen(n)}
-            startContent=${h`<${VStack} width=${44}><${Token} label=${CATEGORY_SHORT[n.category] || '마감'} size="sm" color=${CATEGORY_TOKEN[n.category] || 'teal'} /></${VStack}>`}
+            startContent=${h`<${VStack} width=${52}><${Token} label=${CATEGORY_SHORT[n.category] || '마감'} size="sm" className="cat-token" color=${CATEGORY_TOKEN[n.category] || 'teal'} /></${VStack}>`}
             label=${h`<${Text} weight="medium">${n.title}</${Text}>`}
             description=${h`<${Text} type="supporting" size="sm">${hasDate ? `${isoLabel(n.deadline)} 마감, ${n.category}` : `담은 공지 마감, ${n.category}`}</${Text}>`}
             endContent=${h`<${Text} size="sm" hasTabularNumbers weight=${isUrgent(n) ? 'semibold' : 'normal'} color=${isUrgent(n) ? 'urgent' : 'secondary'}>${ddayLabel(n)}</${Text}>`} />`;
