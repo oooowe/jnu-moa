@@ -1205,7 +1205,7 @@
       const exportSaved = list => downloadIcs(list.filter(hasDate).map(noticeEvent), 'JNU-MOA_saved.ics');
       function ExportSavedButton({list, size = 'sm'}) {
         const n = list.filter(hasDate).length;
-        return n > 0 && h`<${Button} label=${`담은 마감 ${n}건 내 캘린더로`} icon=${h`<${Icon} icon="calendar" />`} size=${size} className="touch-44" onClick=${() => exportSaved(list)} />`;
+        return n > 0 && h`<${Button} label=${`담은 마감 ${n}건 내 캘린더로`} icon=${h`<${Icon} icon="calendar" />`} size=${size} width=${size === 'lg' ? '100%' : undefined} className="touch-44" onClick=${() => exportSaved(list)} />`;
       }
       function AddToCalendar({cal, size = 'md', width, label = '내 캘린더로 보내기'}) {
         return h`
@@ -1369,13 +1369,14 @@
                 <${Heading} level=${2} id="calendar-title">${title}</${Heading}>
                 <${Text} type="supporting" hasTabularNumbers aria-live="polite">일정 ${monthCount}건</${Text}>
               </${HStack}>
-              <${HStack} gap=${2} wrap="wrap">
-                <${ExportSavedButton} list=${savedDated} />
-                <${Button} label="이전 달" size="sm" className="touch-44" onClick=${() => moveMonth(-1)} />
+              <${HStack} gap=${2}>
+                ${!isNarrow && h`<${ExportSavedButton} list=${savedDated} />`}
+                <${Button} label="이전 달" size="sm" className="touch-44" isIconOnly=${isNarrow} icon=${isNarrow ? h`<${Icon} icon="chevronLeft" />` : undefined} onClick=${() => moveMonth(-1)} />
                 <${Button} label="오늘" size="sm" className="touch-44" onClick=${goToday} />
-                <${Button} label="다음 달" size="sm" className="touch-44" onClick=${() => moveMonth(1)} />
+                <${Button} label="다음 달" size="sm" className="touch-44" isIconOnly=${isNarrow} icon=${isNarrow ? h`<${Icon} icon="chevronRight" />` : undefined} onClick=${() => moveMonth(1)} />
               </${HStack}>
             </${HStack}>
+            ${isNarrow && savedDated.length > 0 && h`<${VStack} width="100%"><${ExportSavedButton} list=${savedDated} size="lg" /></${VStack}>`}
             <${HStack} gap=${4} wrap="wrap" vAlign="center">
               ${!isNarrow && h`<${HStack} gap=${2} vAlign="center"><${Text} size="sm">담은 공지 마감</${Text}>${CATEGORIES.map(c => h`<${Token} key=${c} label=${c} size="sm" color=${CATEGORY_TOKEN[c]} />`)}</${HStack}>`}
               ${!isNarrow && h`
