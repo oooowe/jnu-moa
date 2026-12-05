@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T06:58:44+09:00",
+ "updated_at": "2026-12-05T21:35:39+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,20 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "인천 검단구 나선희 의원, 가족돌봄청년 조기 발굴과 체계적 지원 촉구",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05YjFzY0N0VFF0Tl81THMtZTl0dnVwR3dLV0V1VTJGS2hTQ0VLbkpwRGtnWnRjbUZpOEw2VHBsX3JSVVBjMEpfU2t4TVE2YW1TOXRvVmMwRUw5TTdFWUVaS1hNVkFVMUxJQkE?oc=5",
+   "source": "경기도민일보 미디어",
+   "published": "2026-12-05T13:06+09:00",
+   "tags": []
+  },
+  {
+   "title": "\"35살은 왜 지원 안 해줘요\"…청년 혜택에 분통 터진 이유 [김익환의 부처 핸즈업]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qWlBlSTBaVGtIamxiQXRPYlBEb2ZVQ1BqNENUUnJESWhoVlN6S2kwSnVyc19Hd28tNUQzZUc5RmZJV0N6QkpvdGcxbHB3TDl3Tk82dkc2NzhTUQ?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-05T11:14+09:00",
+   "tags": []
+  },
   {
    "title": "하동군 청년 어업인 3명 모집, 3년간 최대 3600만 원",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKQzdQWVpJeVdPOGphUU1MNUFpb0R4S2R5M1gxS1V0cENNVFdKRTFwcTNzb25XY1RBaUswQ2RIQ0ROU3oyN0d0OVY5WWd4NFNSWTRWbU94M2NzWVZmRllTY1l6X2s4WEIwSGp5S1l3?oc=5",
@@ -50,6 +64,15 @@
    "tags": []
   },
   {
+   "title": "월 274만원 버는 청년도…내년 월세 최대 20만원 지원",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ESnAwWHpvdnlDZ1dHbEpRQ2ZqeW1weU1hakdKVHV6bmxacnQ1a29XcFNNNWppSDB4UWtFV0tlRXJhVHFIOWRzREZVckZBd0dpZFZEN0VCNHVrNURLTkw1ZnZOOGJnMUMyUzZIMjVOQdIBc0FVX3lxTFB5anBjUnZ6b2V3aVdNUHJQUjcxeHZzZV8xekVnSU1tYUtTQnVNMHBXb0FwTVpQeXpkSV9xTUNaQmd6c1JHcGVybThLa25WUExGWFNLUGktZzJNYWZ5R0JTVk1kRkpidUdyUEVmR0FiNkRHNEk?oc=5",
+   "source": "시사저널",
+   "published": "2026-12-04T16:11+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
+  {
    "title": "제주 청년 MICE 서포터즈 가온누리 13기, 25건 행사 지원 마쳐",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sLUYxZWVYc09BbFJnTk5YRkxmWHVvUjhaMUhjOExGWnc5LUd2bzNfellfV3hGOE1IYW9JUkR6Mk9ETHF3enBWN0VRUDVnV3hSdmdhb2FpMWNsX2xjZXl3ZVB5SVM3YURTdWVJ?oc=5",
    "source": "한국사회복지저널",
@@ -65,6 +88,16 @@
    "source": "미디어생활",
    "published": "2026-12-04T13:44+09:00",
    "tags": []
+  },
+  {
+   "title": "▲ 제7기 서귀포시 청년정책협의체 청년위원 모집 알림",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GWTFvT3duQVpJLUtHQ0tqam42Y0RPYllzcFNyUFR3cDRZeFlGV1BtZlhYcTlleDAyYTJhUkxmdy1jY1owTlFWRWJnazJGVGNUOUFkMWdLQVZYSUdMdGtRN2pxbldkWkVnaVZ0dXF5WQ?oc=5",
+   "source": "제주도민일보",
+   "published": "2026-12-04T12:16+09:00",
+   "tags": [
+    "제주",
+    "모집"
+   ]
   },
   {
    "title": "청년고용, 구직수당 65만원…일자리도약장려금 확대",
@@ -115,6 +148,15 @@
    ]
   },
   {
+   "title": "공무원연금공단, 장학금 넘어 진로교육까지…올해 1050명 지원",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpOTBjbDZIamZCVDl4TTRSd1ZMS3lYSnJlYU9JeUVLYnJqTGtLT1hqUVlBQjBQblRwVHF1ZlNWWnpTcG5vRUJiYjdLOTlxeThlZkFCcU1YUzd4S0F5ZWdwYTJQOFZGcVJTbUdCQlVqZWVMZ9IBckFVX3lxTFBpOTBjbDZIamZCVDl4TTRSd1ZMS3lYSnJlYU9JeUVLYnJqTGtLT1hqUVlBQjBQblRwVHF1ZlNWWnpTcG5vRUJiYjdLOTlxeThlZkFCcU1YUzd4S0F5ZWdwYTJQOFZGcVJTbUdCQlVqZWVMZw?oc=5",
+   "source": "팝콘뉴스",
+   "published": "2026-12-03T18:35+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
+  {
    "title": "키움증권, 대학생 51명에 생활비 장학금 1억200만원 지원",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQejhsTklYNXpaUEc2VWNIZWZBclUxbExQazM4T3hSTnIzT3ZaTExrMEdIeXc2ZDZ3Rk5VVDJTRzFXNWJxSXpmek81SGs3cmIwd2d0MnFNbEVmWVUyUlVnUHVWaHJLaDlKMXZNTVV3TXAyYjDSAXdBVV95cUxPMkx0Z2ljTXp6UUpWVG1uVjBUbmRSN0Y5SVAtVmFSZVFQS2NydlFlLXQ3bjZxMFRNY1VOakJNOEgwbVhDR0w3WDFDSEk4eHNmS1ZyRTFybGQ1eWFBejlKVWd3MHBGZDZzUWc0LVFCZ3ZmOG90a0YzNA?oc=5",
    "source": "인사이트코리아",
@@ -149,6 +191,16 @@
    "published": "2026-12-03T16:00+09:00",
    "tags": [
     "할인"
+   ]
+  },
+  {
+   "title": "영동군민장학회, 장학생 1001명 선발",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55YXlMU3c4X2phVC00U1diR0J6UVdHVGZKNGIyR3JVenMwN2M4YXFLcUt3dFlqMlZsWi1UQjJQTWhXQUVzMTI2cjBCbmdjQmJMUURwMURvRGo1QWlWS01Jb2JvekJxaGpLR2xxVEFn?oc=5",
+   "source": "충청도민일보",
+   "published": "2026-12-03T15:42+09:00",
+   "tags": [
+    "장학금",
+    "모집"
    ]
   },
   {
@@ -251,6 +303,15 @@
    "published": "2026-12-03T09:17+09:00",
    "tags": [
     "모집"
+   ]
+  },
+  {
+   "title": "대전 대덕구 비래동 한성장로교회, 취약계층 식료품·장학금 전달",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhQl82UkhhNGszUE05ZXEzMVlpWkdnWHQtRFpRd0d1UWVza3V0NDk4YTBsak5xNGJ0OHRIMnByc0hDS19GQXE0UWN6RW9COWlq?oc=5",
+   "source": "경남포스트",
+   "published": "2026-12-03T09:14+09:00",
+   "tags": [
+    "장학금"
    ]
   },
   {
@@ -440,6 +501,17 @@
    ]
   },
   {
+   "title": "수영구장학재단, 2027년도 장학생 85명 모집…총 8천만 원 지원",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51ODM5alNOeUVMUGJnbkktT1NhdmZYVHRFZHpPYjNOTk9nbkM2a2Y5MnZSeXM2eG1rV3ZiaHIxazYzdFZXTEFpVkxqbTc1OHVTSXQwZ2s3YVFjMFV1QjZpMkJRR1F1elJP?oc=5",
+   "source": "복지TV부울경방송",
+   "published": "2026-12-02T10:43+09:00",
+   "tags": [
+    "장학금",
+    "지원금",
+    "모집"
+   ]
+  },
+  {
    "title": "AI·탄소중립·기후변화 ‘삼중전환’ 제주 일자리 흔든다…청년 채용 위축·기존 산업 재편, 노동전환 대책 시급",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pTDB1YlNyNUd6UjJfUEIwbVppTXJNcnZ4dXdRNjBSbU5yMVMtNHU2aTJnN2wtMERQbldtRHdkUDZJV2g0R2FRWFlwTEtEQVZvVmJtRkFLVU16QUdYSlczbWF1Ry14emRLWHfSAW5BVV95cUxQNmtOT3Y3RjhhLUpvZEU2TTM2T3l4aEV3WWFCUmExQ2R4SGpTUy1VbnB4TEFrNmwteUZZZEZtVm5XWDhfVThyNDEtb1J0TF9XS0hralg0YmtOcE5CTzBzM0owYTVQRmp0XzNhWXFPdw?oc=5",
    "source": "제주뉴스",
@@ -566,6 +638,25 @@
    ]
   },
   {
+   "title": "제주개발공사, 청년·신혼부부 행복주택 예비입주자 138세대 모집",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42ME80UXJNU2dxd3dyQVpBS0xRLTdWNWRXRnhfVzJfLWloek5GV01vZDZkempMakx1Mm9UYmNWVHNncXk4cXp0ek8yd21EU2NZVnNUVzBBUEJMZVJ6a1VCN2hVYWgyY1JIVk1B?oc=5",
+   "source": "제주의소리",
+   "published": "2026-12-01T10:49+09:00",
+   "tags": [
+    "제주",
+    "모집"
+   ]
+  },
+  {
+   "title": "국가장학금, 10구간에서 5구간으로... 1월 7일까지 신청하세요!",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORGxjQWIyY1RURHp5RnI4eGQtazRMWVN3YmU1ZkllRG81elhZSllXRE1jUjRfQkxKQjBscU9JODNjZThxZlVDbEhlejNZZ2lHbmdDSEFHWjlBWTEzejBhUGlnWkxpdUpYYVVyMl9TczVyVGEwZXJrZVkwajVDakhOZWdabHpZVS1yeTJ0eW5Sbzlsc21JQ3dkd3QxOFJ2MkVBNy04M2JzNTJtRzRwMXN1ZXZpLXRzRnNsTnpsMGJGc1BKZw?oc=5",
+   "source": "데일리바이트(DAILY BYTE)",
+   "published": "2026-12-01T09:37+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
+  {
    "title": "서울 양천구, 장학생 178명 선발…11월30일 장학증서 수여",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMTh1WFBia19tekg4Qld0YUVBNWUwMF9TbjF5aWtjdGtIcGdyRGczeUt2eDJGMko3X1dmR2h3WW5oS2wxX2ZvU2NmencyQk1Rd0wzQ3huZmpBX0RnY3FrZkI1ZlRrYUw5TUpWSkU3UjdmRU4zNnlIVGVSN244dkd3dnJmZVl2U09oa3Z6OVpjb2ZJNXNZSzhxUTg3MHdIZnZBamtsLUpWNy1fWFdwOWo1S3hXSDZiMHZZOU5Fa0c2MlEteDQtSHJDdFFzMVNTQnZnbEZPRUFGdFYtWnFCTk5RNWpBSGZDck5aS3RVem1n?oc=5",
    "source": "데일리안",
@@ -617,98 +708,6 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pX29XNEYydkhfNGVpR2hkem1iVVRJZXNuazdXTmRZenp6V3pCdndKeFZUTW00dDlIWmgwdG1QUXdBWWN1QllYMDhvWlJvaEtoLUpWQ1dSVGQ4NHI3aFd6RkFpaERfc1FVdkE?oc=5",
    "source": "광주타임즈",
    "published": "2026-11-30T17:23+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "하나증권, 청년 금융 아이디어 공모전…수상자 10명 채용 서류면제",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MdGxlMWJ4bmhZSEFZcG1uVks3cTAtelBFclRlTmQ5NzA4cGluVzJLWXItbEVuQTNfb3J0Njd5d0FMM1Z6QmJ4RTBwY1NwUkNvaTlIQ0FGRk1ySEJIRi1lamg1N2o?oc=5",
-   "source": "매일일보",
-   "published": "2026-11-30T17:00+09:00",
-   "tags": [
-    "모집"
-   ]
-  },
-  {
-   "title": "2027년 청년어촌정착지원 신청자 모집",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nTlQtcWpHc1VXZ2g3MnhoZFIyUDAxTkN2dzBpbkJZWGlEYUkwSUVkVTRiLXJENFk5QnBFVlpRbWp5eGdqU21QMWRLSTdISGdQMU1sT0RpZjJLRUlqY2JvXzF1aEduMnNU0gFoQVVfeXFMTWdOVC1xakdzVVdnaDcyeGhkUjJQMDFOQ3Z3MGluQllYaURhSTBJRWRVNGItckQ0WTlCcEVWWlFtanl4Z2pTbVAxZEtJN0hIZ1AxTWxPRGlmMktFSWpjYm9fMXVoR24yc1Q?oc=5",
-   "source": "남해신문",
-   "published": "2026-11-30T16:45+09:00",
-   "tags": [
-    "모집"
-   ]
-  },
-  {
-   "title": "[60초 교육정책] 내년 국가장학금 신청 시작…예비 대학생도 접수",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaaGhYNUU3TFRMR3daZ3VjUmF2WHlOYmhhZkpMZTlLSHBNcG1lSkVlMXJPZGQzWHZ4MUhaSDR1M09DZlVPRmtucHJxYjlzZzJ2SmRfQTFYNmpLLTg5?oc=5",
-   "source": "뉴스핌",
-   "published": "2026-11-30T16:43+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "[금융家 브리핑] 금융권, 기업고객 금융서비스 개선·청년 지원 확대",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJc2gxTUtCbWs3aXo1WXRmMzFVNTdmYWVseDZVOEN0cG1fUnA5OVJWT2RQT05HZG1JRlJ0RmlKWDhZTVVZWjlrN3BBN0tvY3otQ1oweDFQRlBEdnotWFlONVg2Vi0tcE9CcFA1dw?oc=5",
-   "source": "스마트비즈",
-   "published": "2026-11-30T15:58+09:00",
-   "tags": []
-  },
-  {
-   "title": "청년창업농 장학생 740명 선발…등록금 전액·장려금 250만원 지원",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5paEdXUjNJYmFHX1VtVlBjOEVQbE1rcEpFcFZvT1dxekxXWFZmWXVyQ0EzWFdSZVVYTUZNd1RMaTVTMFJxTEVLclhTUWc0dnpXdVVaaEJCVndqQVcwZjNkYmEwQndtWUVackd4V2Q2OA?oc=5",
-   "source": "기호일보",
-   "published": "2026-11-30T14:40+09:00",
-   "tags": [
-    "장학금",
-    "지원금",
-    "모집"
-   ]
-  },
-  {
-   "title": "통학은 K-패스, 귀향은 KTX 할인… 대학생 교통비 절약법은?",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kY0ptQlZla21PTGhMb3JxWWtLLWJoQ0VnVTE2c2pLN2xBcTBPLXdiWDRZYUdYVHl6NjVNSkxqZzdfWXBzWjh3R1Y1VVEzYXNuYkRYU0RtMTM0TXczeUdobGZad21XYWVzOHJoT1ZR?oc=5",
-   "source": "용인대학신문",
-   "published": "2026-11-30T13:33+09:00",
-   "tags": [
-    "할인"
-   ]
-  },
-  {
-   "title": "제주시, 제1기 청년정책협의체 청년위원 공개모집",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zdG95cC1wUEt0VVJqMkVuRHh4TlhHVGNrQkdQbWtFNEZFWFNWT0Q5SWVzb0hIRUk2VjhvOXZfcmhKSXZGZzQwRmlZUXNSYjg4S1BrZ3JyZFpERzZhVDdzRm53bEFBMWJfaFZWVlBkaw?oc=5",
-   "source": "제주도민일보",
-   "published": "2026-11-30T13:10+09:00",
-   "tags": [
-    "제주",
-    "모집"
-   ]
-  },
-  {
-   "title": "‘청년창업농 대학장학금’ 신청하세요!",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBOWUgzeXlhNk9OOE5Na0FFbUFLb211QUdGdlg2MzlhRWRVSTBDSVFicFJfcTZCX0hRMk1UNUdTc3hudXhEX2c?oc=5",
-   "source": "시사코리아",
-   "published": "2026-11-30T12:16+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "제주시 청년정책협의체 출범 준비…12월 1일부터 위원 모집",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FSmRxMEloaW5PaE1OUDNHanZPSGxpVkxueGU3NXNGSTJDTjVtUUJhMUJDM1RkbDBGaWlZMzBwM1BfWGdBUFhMQjE3Z0hOOXcwbjhmSFZLeDBlNGpBR2dUa2xweUlJT21hdGVr?oc=5",
-   "source": "BBS불교방송",
-   "published": "2026-11-30T11:21+09:00",
-   "tags": [
-    "제주",
-    "모집"
-   ]
-  },
-  {
-   "title": "농식품부, 대학생에게 창업장학금 준다",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VX25RdjhkQU9iV1U5Q2RhMEF6X2Vocmh1bElieXF1M2JvSzJnTmtPT3VhMHFDT3lvUXRadkgzT1BOcUlIcFd4UFNoV0lFbm1kRUo3R0NZSG5PZw?oc=5",
-   "source": "농민신문",
-   "published": "2026-11-30T11:00+09:00",
    "tags": [
     "장학금"
    ]
