@@ -241,6 +241,8 @@
       }
       /* 화면 낭독기만 읽는 글 */
       .break-all { overflow-wrap: anywhere; }
+      /* 분야 표: 사이드바 분야 밑줄과 같은 색을 옅게 깔고, 글자는 기본 글자색 (대비 확보) */
+      .cat-chip { background: color-mix(in srgb, var(--moa-cat) 20%, var(--color-background-body)) !important; color: var(--color-text-primary) !important; }
       /* 학년 선택: 사이드바 폭(5칸)에서 '전체'가 잘리지 않게 칸 안쪽 여백만 줄임 */
       .astryx-segmented-control-item { padding-inline: var(--spacing-1) !important; }
       /* 입력칸 테두리: 흰 바탕 대비 3:1 이상 (WCAG 1.4.11). 포커스 테두리는 디자인 시스템 것을 그대로 */
@@ -440,6 +442,8 @@
       // 분야 색 밑줄 (색은 테마의 --moa-cat-* 에서). 감귤(곧 마감)·청록(담은 공지)과 겹치지 않는 색
       const CATEGORY_KEY = {장학: 'scholar', 국제교류: 'intl', 비교과: 'extra', 행사: 'event'};
       const CATEGORY_TOKEN = {장학: 'blue', 국제교류: 'pink', 비교과: 'green', 행사: 'yellow'}; // 달력의 '마감' 표 색 = 분야 색
+      // 달력·목록의 분야 표: 사이드바 밑줄과 같은 분야 색(--moa-cat-*)으로 칠한다
+      const catChip = c => `cat-chip cat-${CATEGORY_KEY[c] || 'none'}`;
       const CATEGORY_SHORT = {장학: '장학', 국제교류: '교류', 비교과: '비교과', 행사: '행사'}; // '마감' 표 자리에 넣는 분야 이름 (국제교류만 줄임)
       const BOARD_NAME = {volunteer: '봉사', class: '수업', general: '일반', scholarship: '장학', tuition: '등록', event: '행사'};
 
@@ -1249,7 +1253,7 @@
           <${ListItem}
             align="first-line"
             onClick=${() => onOpen(n)}
-            startContent=${h`<${VStack} width=${52}><${Token} label=${CATEGORY_SHORT[n.category] || '마감'} size="sm" className="cat-token" color=${CATEGORY_TOKEN[n.category] || 'teal'} /></${VStack}>`}
+            startContent=${h`<${VStack} width=${52}><${Token} label=${CATEGORY_SHORT[n.category] || '마감'} size="sm" className=${`cat-token ${catChip(n.category)}`} color=${CATEGORY_TOKEN[n.category] || 'teal'} /></${VStack}>`}
             label=${h`<${Text} weight="medium">${n.title}</${Text}>`}
             description=${h`<${Text} type="supporting" size="sm">${hasDate ? `${isoLabel(n.deadline)} 마감, ${n.category}` : `담은 공지 마감, ${n.category}`}</${Text}>`}
             endContent=${h`<${Text} size="sm" hasTabularNumbers weight=${isUrgent(n) ? 'semibold' : 'normal'} color=${isUrgent(n) ? 'urgent' : 'secondary'}>${ddayLabel(n)}</${Text}>`} />`;
@@ -1298,7 +1302,7 @@
             </${HStack}>
             <${VStack} gap=${1} className="cal-cell-body">
               ${shownSaved.map(n => h`
-                <${Token} key=${`s${n.id}`} size="sm" color=${CATEGORY_TOKEN[n.category] || 'teal'}
+                <${Token} key=${`s${n.id}`} size="sm" className=${catChip(n.category)} color=${CATEGORY_TOKEN[n.category] || 'teal'}
                   label=${`마감 ${shortNoticeTitle(n.title)}`} description=${`${n.title} · 담은 공지, ${isoLabel(n.deadline)} 마감. 눌러서 상세 보기`}
                   onClick=${() => onOpen(n)} />`)}
               ${moreSaved > 0 && h`<${Text} type="supporting" size="xsm" aria-hidden="true">${`마감 ${moreSaved}건 더`}</${Text}>`}
@@ -1392,7 +1396,7 @@
             </${HStack}>
             ${isNarrow && savedDated.length > 0 && h`<${VStack} width="100%"><${ExportSavedButton} list=${savedDated} size="lg" /></${VStack}>`}
             <${HStack} gap=${4} wrap="wrap" vAlign="center">
-              ${!isNarrow && h`<${HStack} gap=${2} vAlign="center"><${Text} size="sm">담은 공지 마감</${Text}>${CATEGORIES.map(c => h`<${Token} key=${c} label=${c} size="sm" color=${CATEGORY_TOKEN[c]} />`)}</${HStack}>`}
+              ${!isNarrow && h`<${HStack} gap=${2} vAlign="center"><${Text} size="sm">담은 공지 마감</${Text}>${CATEGORIES.map(c => h`<${Token} key=${c} label=${c} size="sm" className=${catChip(c)} color=${CATEGORY_TOKEN[c]} />`)}</${HStack}>`}
               ${!isNarrow && h`
                 <${HStack} gap=${2} vAlign="center"><${Text} size="sm" weight="medium" className="cal-inline">종강</${Text}><${Text} size="sm">학사일정</${Text}></${HStack}>
                 <${HStack} gap=${2} vAlign="center"><${Text} size="sm" weight="medium" className="cal-bar-sample">기말시험</${Text}><${Text} size="sm">며칠 이어지는 일정</${Text}></${HStack}>
