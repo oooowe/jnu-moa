@@ -179,6 +179,8 @@ DATE_PATTERNS = [
 DEADLINE_KEYS = re.compile(r"마감|신청|접수|제출|모집\s*기간|지원\s*기간|납부\s*기간|기한|까지")
 # '신청기간·접수기간·모집기간·제출기한' 처럼 신청 기간을 직접 밝힌 줄 (있으면 이 줄의 날짜만 마감일로 본다)
 PERIOD_KEYS = re.compile(r"(신청|접수|모집|지원|제출|응모)\s*(기간|기한|마감|일정)|마감\s*(일|기한|일시)")
+# '[12.7.모집시작]'·'12. 7.(월) 접수 시작' 처럼 시작일만 적힌 날짜 (마감일 후보에서 뺀다)
+START_DATE = re.compile(r"(?:\d{4}\s*[.년]\s*)?\d{1,2}\s*[.월/]\s*\d{1,2}\s*[.일]?\s*(?:\([^)]*\))?\s*(?:모집|접수|신청)?\s*(?:시작|개시)")
 
 
 def find_dates(text: str, base: date) -> list[date]:
@@ -217,6 +219,7 @@ def guess_deadline(title: str, lines: list[str], posted: date) -> str | None:
         if "기존" in line:  # 변경 공지의 이전 일정은 제외
             continue
         if DEADLINE_KEYS.search(line):
+            line = START_DATE.sub(" ", line)
             found = find_dates(line, posted)
             # "신청기간:" 처럼 제목만 있고 날짜가 다음 줄에 오는 경우
             # (성적 '1.4/4.3' 이 든 '신청자격' 줄은 제목 줄이 아니므로 다음 줄을 보지 않음)

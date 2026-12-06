@@ -521,18 +521,33 @@
         if ((new Date(postedAt) - new Date(iso(y))) / 864e5 > 31) y += 1;
         return iso(y);
       }
+      // 수집기가 학년을 못 정했을 때(전체) 신청 대상 꼬리표의 '1~3학년'·'2학년만'을 학년으로 쓴다
+      function gradesOf(o, targets) {
+        if (o.grades !== '전체') return o.grades;
+        for (const t of targets) {
+          const m = t.match(/^([1-4])(?:~([1-4]))?학년/);
+          if (m) { const lo = +m[1], hi = +(m[2] || m[1]); return Array.from({length: hi - lo + 1}, (_, i) => lo + i); }
+        }
+        return '전체';
+      }
+      // 제목의 '[12.7.모집시작]'처럼 시작일만 적힌 날짜는 마감일이 아니다
+      const START_DATE = /(\d{1,2})\s*[.\/월]\s*(\d{1,2})\s*[.일]?\s*(?:모집|접수|신청)?\s*(?:시작|개시)/;
+      function notStartDate(title, deadline) {
+        const m = title.match(START_DATE);
+        return m && deadline && deadline.slice(5) === `${m[1].padStart(2, '0')}-${m[2].padStart(2, '0')}` ? null : deadline;
+      }
       function toNotice(n) {
         const o = n.opp;
         return {
           id: n.seq,
           category: o.category,
           title: n.title,
-          grades: o.grades,
+          grades: gradesOf(o, n.targets || []),
           colleges: collegesOf(n),
           center: centerOf(n),
           who: o.who || CHECK,
           benefit: o.benefit || CHECK,
-          deadline: titleDue(n.title, n.date) || n.deadline || (o.always ? '상시' : null),
+          deadline: titleDue(n.title, n.date) || notStartDate(n.title, n.deadline) || (o.always ? '상시' : null),
           dueFromTitle: !!titleDue(n.title, n.date) && titleDue(n.title, n.date) !== n.deadline,
           howToApply: o.how || CHECK,
           contact: o.contact || null, // 본문에 적힌 문의처 (없으면 담당 센터 번호로 안내)
@@ -584,13 +599,21 @@
       // 목록에서 빼는 공지 — 학생이 신청할 수 없는 글
       // ================================================================
       const RESULT_RE = /(선발|선정|심사|합격|최종|모집)\s*결과|결과\s*(안내|발표|공고|알림)|합격자|선정자\s*(발표|안내|공고)/;
-      const GRAD_ONLY_RE = /대학원생(을|를)?\s*(위한|대상)|대학원생만/;
+      // 대학원생만 뽑는 글 ('대학원생 복지장학생', '근로 장학생 (대학원생)'). '학부 및 대학원생'·'대학생(대학원생)'은 학부생도 되므로 남긴다
+      const GRAD_ONLY_RE = /대학원생/;
+      const GRAD_WITH_UNDERGRAD_RE = /학부|대학생|(및|·|,|\/)\s*대학원생|대학원생\s*(및|·|,|\/|포함|도)/;
+      // 교원·연구자용 연구과제 공모 (학생 공모전은 '공모전'이라 걸리지 않음)
+      const RESEARCH_RE = /해외석학|공동연구|(신규|연구)?\s*과제\s*(\d차\s*)?공모/;
+      // 신청할 것이 없는 안내·자료 글 (예: '교과목 자료', '폭력예방교육 이수 안내')
+      const NOT_OPP_RE = /교과목\s*자료|이수\s*안내/;
       const STAFF_RE = /전임교원|교원\s*(대상|모집)|교직원\s*(대상|모집)|참여\s*기업|기업\s*(대상|모집)|기관\s*(대상|모집)/;
       const STUDENT_RE = /학생|학부|재학생|휴학생/;
       const currentSemester = () => { const m = todayStart().getMonth() + 1; return m >= 2 && m <= 7 ? 1 : 2; };
       function isApplicable(n) {
         if (RESULT_RE.test(n.title) || /모집\s*마감\)|^\s*[\[(]마감[\])]/.test(n.title)) return false;
-        if (GRAD_ONLY_RE.test(n.title) && !/학부/.test(n.title)) return false;
+        if (GRAD_ONLY_RE.test(n.title) && !GRAD_WITH_UNDERGRAD_RE.test(n.title)) return false;
+        if (RESEARCH_RE.test(n.title) && !/학생|학부생/.test(n.title)) return false;
+        if (NOT_OPP_RE.test(n.title)) return false;
         const text = `${n.title} ${n.who}`;
         if (STAFF_RE.test(text) && !STUDENT_RE.test(text)) return false;
         if (n.deadline === '상시') {
@@ -1045,7 +1068,7 @@
                       ${filled(notice.who) && h`<${DetailRow} label="누가">${notice.who}</${DetailRow}>`}
                       ${filled(notice.benefit) && h`<${DetailRow} label="무엇을 받나">${notice.benefit}</${DetailRow}>`}
                       ${filled(notice.howToApply) && h`<${DetailRow} label="신청 방법">${linkify(notice.howToApply)}</${DetailRow}>`}
-                      <${DetailRow} label="대상">${[allOr(notice.grades, '모든 학년'), allOr(notice.colleges, '모든 단과대'), ...notice.targets].join(', ')}</${DetailRow}>
+                      <${DetailRow} label="대상">${[allOr(notice.grades, '모든 학년'), allOr(notice.colleges, '모든 단과대'), ...notice.targets.filter(t => notice.grades === '전체' || !/학년/.test(t))].join(', ')}</${DetailRow}>
                       ${missing.length > 0 && h`
                         <${Text} type="supporting" size="sm">${missing.join('이나 ')}이 본문에 정리돼 있지 않아요. 원문에서 확인하세요.</${Text}>`}
                       ${notice.images.length > 0 && h`
