@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T19:49:12+09:00",
+ "updated_at": "2026-12-07T04:14:00+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,22 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "청년월세지원 신청기간…언제 접수하고 무엇을 확인해야 하나",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40ZVA1b1pXdFBRQ3EtZ3l5VGRmQ0VvVldnSThCdXoyMHVrekpaa1FtblZnMXc2T01Rb2xBTU1OblhFb2tVYmVxNEZKcWFNTzN4aHlxSVBEbXVxcEZGU1c4WHhZaDFKS2NHUENV?oc=5",
+   "source": "한국사회복지저널",
+   "published": "2026-12-06T22:51+09:00",
+   "tags": []
+  },
+  {
+   "title": "롯데, 한·일 대학생 대상 디자인 공모전 개최",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sdEdXdDJWQUJqUjVzWlVUZV8xS2FPME5sdThzRTFnVnB0QUJIWkpmR28yRmEtcVRLV1plNUJyVTdEdmIzVFY1dWx0UXEzc0gxeXFyMElTS3dabG1xZ0dWZ1h1UkRtQQ?oc=5",
+   "source": "이로운넷",
+   "published": "2026-12-06T20:02+09:00",
+   "tags": [
+    "모집"
+   ]
+  },
   {
    "title": "제주 청년어촌정착지원 16일 마감…독립경영 예정자도 신청",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpSHpJak9XTm9jYjFpS0M3YTZWaVRqbUdkakwxangtU3BlT09QcXNOckpSTXVYZy1DbjltLVpVcFRpdGRVQTdDYmozcXlNLXJQbnIta1duLWZLMllNMWpaV0pfNjBIUQ?oc=5",
@@ -57,15 +73,6 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUX0hyX2ppeEwzX0Zwd2l4di1OY2VFd2hvU3JTb0ZjdjloLV9jNk5UNVBZUEpqTkFDRnRRVGRQV3VzV0oxU1dBaDBRd2pwekwtcVVWbjBWZjR3RzlTbVNhcWNaUlhBZWZTR0lKLUhmTlBQNGp5Tk1V0gF3QVVfeXFMUFRfSHJfaml4TDNfRnB3aXh2LU5jZUV3aG9TclNvRmN2OWgtX2M2TlQ1UFlQSmpOQUNGdFFUZFBXdXNXSjFTV0FoMFF3anB6TC1xVVZuMFZmNHdHOVNtU2FxY1pSWEFlZlNHSUotSGZOUFA0anlOTVU?oc=5",
    "source": "핀포인트뉴스",
    "published": "2026-12-06T14:05+09:00",
-   "tags": [
-    "모집"
-   ]
-  },
-  {
-   "title": "롯데, 한·일 대학생 대상 디자인 공모전 개최",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1QTlDSjZrSk91eF9ZMHpoTXRwUVpoRmRGQW5lcWdpM2FrUzVTcjJwRGlMckhQeXA1cnlSd3N6aVNOSGpnMHF5cWhlUzZZb0dNZlFqQTNoZ2d0MTY0WXAyYg?oc=5",
-   "source": "마이데일리",
-   "published": "2026-12-06T13:03+09:00",
    "tags": [
     "모집"
    ]
@@ -287,6 +294,15 @@
    ]
   },
   {
+   "title": "남양주시 평내동 주민자치센터 수강생·강사, 지역 인재 육성 위한 장학금 기탁",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByNk43ZkswV3lSOFIydWJYZFllLUZ6MGI4ckNZVzNfdllxT1VFSkFkRjBydlRGbWRTc19lTGQ4blE5bmRPRGxRMUdKWlhJUUhJMHlsM2Z6aWN0ODBO?oc=5",
+   "source": "피디언뉴스",
+   "published": "2026-12-03T18:07+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
+  {
    "title": "키움증권, 대학생 51명에 생활비 장학금 1억200만원 지원",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQejhsTklYNXpaUEc2VWNIZWZBclUxbExQazM4T3hSTnIzT3ZaTExrMEdIeXc2ZDZ3Rk5VVDJTRzFXNWJxSXpmek81SGs3cmIwd2d0MnFNbEVmWVUyUlVnUHVWaHJLaDlKMXZNTVV3TXAyYjDSAXdBVV95cUxPMkx0Z2ljTXp6UUpWVG1uVjBUbmRSN0Y5SVAtVmFSZVFQS2NydlFlLXQ3bjZxMFRNY1VOakJNOEgwbVhDR0w3WDFDSEk4eHNmS1ZyRTFybGQ1eWFBejlKVWd3MHBGZDZzUWc0LVFCZ3ZmOG90a0YzNA?oc=5",
    "source": "인사이트코리아",
@@ -442,6 +458,15 @@
    "published": "2026-12-03T10:05+09:00",
    "tags": [
     "할인"
+   ]
+  },
+  {
+   "title": "바르게살기운동 동두천시협의회, 동두천시 지역 인재육성을 위한 애향장학기금 기탁",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qZWcwLUdKVk5FVGhlSlZfUUxXdm9yQVprNW56Q0d4UGxyMkdST0x3X0FtdDg4VFVzbHVNYWVSdDZtSUN4MS0zSjNtcG1BSS1QMTJRT1U0SXFtZzZNV1Fzd01aSFp5Tm1Namxz?oc=5",
+   "source": "일간투데이",
+   "published": "2026-12-03T10:03+09:00",
+   "tags": [
+    "장학금"
    ]
   },
   {
@@ -676,36 +701,6 @@
    "published": "2026-12-02T11:10+09:00",
    "tags": [
     "장학금"
-   ]
-  },
-  {
-   "title": "만족도 낮고 정보 부족한 제주 이주 청년 ... 어떻게 지원해야?",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aOVM2VlRWZkxyZHA2V2Vmb0l4WWNoV2hKX0xneERCQ040bmZTSWtPaVBGWXNPOE5MX2VQSVIwenMwYm5OSXQxMG82NmNKYzhaMkFqcTBEUGlWRnRfMkNuZDBVZmVmUlVqRmFQQtIBcEFVX3lxTFBxa2kzNlhFRWhqaDJ5cjhQdXE2RGFkR3h5RG15Q2RDaU5IZURDR0JVMkFlLW9va3F0c25BOHp6d1EwSzZDRVRwSnplaVFaMFBkRU5ORTh4YlF6VTVVNnpMZDRBQlR2Y0UyMTVEa1ZEbWM?oc=5",
-   "source": "미디어제주",
-   "published": "2026-12-02T10:55+09:00",
-   "tags": [
-    "제주"
-   ]
-  },
-  {
-   "title": "수영구장학재단, 2027년도 장학생 85명 모집…총 8천만 원 지원",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51ODM5alNOeUVMUGJnbkktT1NhdmZYVHRFZHpPYjNOTk9nbkM2a2Y5MnZSeXM2eG1rV3ZiaHIxazYzdFZXTEFpVkxqbTc1OHVTSXQwZ2s3YVFjMFV1QjZpMkJRR1F1elJP?oc=5",
-   "source": "복지TV부울경방송",
-   "published": "2026-12-02T10:43+09:00",
-   "tags": [
-    "장학금",
-    "지원금",
-    "모집"
-   ]
-  },
-  {
-   "title": "AI·탄소중립·기후변화 ‘삼중전환’ 제주 일자리 흔든다…청년 채용 위축·기존 산업 재편, 노동전환 대책 시급",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pTDB1YlNyNUd6UjJfUEIwbVppTXJNcnZ4dXdRNjBSbU5yMVMtNHU2aTJnN2wtMERQbldtRHdkUDZJV2g0R2FRWFlwTEtEQVZvVmJtRkFLVU16QUdYSlczbWF1Ry14emRLWHfSAW5BVV95cUxQNmtOT3Y3RjhhLUpvZEU2TTM2T3l4aEV3WWFCUmExQ2R4SGpTUy1VbnB4TEFrNmwteUZZZEZtVm5XWDhfVThyNDEtb1J0TF9XS0hralg0YmtOcE5CTzBzM0owYTVQRmp0XzNhWXFPdw?oc=5",
-   "source": "제주뉴스",
-   "published": "2026-12-01T20:23+09:00",
-   "tags": [
-    "제주",
-    "모집"
    ]
   }
  ]
