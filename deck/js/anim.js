@@ -12,7 +12,11 @@ const easeOutQuart = (t) => 1 - Math.pow(1 - t, 4);
 // GSAP expo.inOut: 천천히 출발해 가운데서 확 빨라졌다가 끝에서 길게 감속하는 모션 그래픽 곡선(사용자 선택)
 const expoIn = (p) => (p ? Math.pow(2, 10 * (p - 1)) : 0);
 const easeExpoInOut = (p) => (p < 0.5 ? expoIn(p * 2) / 2 : 1 - expoIn((1 - p) * 2) / 2);
-const EASES = { out: ease, inout: easeInOut, sine: easeSine, outquart: easeOutQuart, expoinout: easeExpoInOut };
+// 원 도표용: 앞 절반은 2차 곡선으로 서서히 가속하고, 뒤 절반은 expo처럼 길게 감속한다
+// 두 곡선은 가운데(p=0.5)에서 값과 속도가 같아 이음매가 없다(4A = 20ln2(1-A) → A = 20ln2 / (4 + 20ln2))
+const SOFT_A = (20 * Math.LN2) / (4 + 20 * Math.LN2);
+const easeSoftExpo = (p) => (p < 0.5 ? SOFT_A * Math.pow(p / 0.5, 2) : SOFT_A + (1 - SOFT_A) * (1 - Math.pow(2, -10 * ((p - 0.5) / 0.5))) / (1 - Math.pow(2, -10)));
+const EASES = { out: ease, inout: easeInOut, sine: easeSine, outquart: easeOutQuart, expoinout: easeExpoInOut, softexpo: easeSoftExpo };
 
 function fmt(v, el) {
   const d = parseInt(el.dataset.decimals || '0', 10);
