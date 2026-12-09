@@ -35,6 +35,10 @@ export function initDemo(root, opts = {}) {
   // 전체화면에서 Esc를 브라우저가 먼저 가져가지 않도록 잠근다(Esc를 길게 누르면 전체화면이 풀린다)
   const lockEsc = () => { if (document.fullscreenElement) navigator.keyboard?.lock?.(['Escape'])?.catch?.(() => {}); };
   const unlockEsc = () => { try { navigator.keyboard?.unlock?.(); } catch {} };
+  // 전체화면으로 시연 장에 있는 동안은 Esc를 늘 잠가 두고, Esc 순서를 직접 처리한다
+  // 크게 보기 해제 → 직접 조작 해제 → 그다음 Esc에 전체화면 해제
+  const syncLock = () => { if (isOn() && document.fullscreenElement) lockEsc(); else unlockEsc(); };
+  document.addEventListener('fullscreenchange', syncLock);
   function enter() { if (!deck.interactive) deck.setInteractive(true); lockEsc(); }
   // 크게 보기: 서비스가 무대 전체(전체화면이면 화면 전체)를 채우고 바로 조작 상태가 된다
   function setMax(on) {
@@ -48,11 +52,15 @@ export function initDemo(root, opts = {}) {
     }
   }
   btnMax.addEventListener('click', (e) => { e.stopPropagation(); setMax(!root.classList.contains('max')); });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && isOn() && (deck.interactive || root.classList.contains('max'))) { e.preventDefault(); exit(); } }, true);
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || !isOn()) return;
+    e.preventDefault();
+    if (deck.interactive || root.classList.contains('max')) exit();
+    else if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+  }, true);
 
   function exit() {
     setMax(false);
-    unlockEsc();
     deck.setInteractive(false);
     deck.stage.focus({ preventScroll: true });
   }
@@ -125,6 +133,7 @@ export function initDemo(root, opts = {}) {
   const myIndex = deck.slides.indexOf(slide) + 1;
   document.addEventListener('slide:enter', (e) => {
     if (!src && (e.detail.index === myIndex || e.detail.index === myIndex - 1)) load(liveSrc);
+    if (e.detail.index === myIndex) syncLock();
   });
   document.addEventListener('slide:leave', (e) => {
     if (e.detail.el !== slide) return;

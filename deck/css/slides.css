@@ -54,7 +54,7 @@
 .need{display:grid;grid-template-columns:620px 190px 330px 1fr;align-items:center;border-top:1.5px solid var(--line);height:150px}
 .need:last-child{border-bottom:1.5px solid var(--line)}
 .n-say{font-size:44px;font-weight:600;letter-spacing:-.02em}
-.n-line{height:2px;background:var(--ink);margin-right:32px;position:relative}
+.n-line{height:2px;background:var(--ink);margin-right:64px;position:relative}
 .n-line::after{content:"";position:absolute;right:-2px;top:-6px;border:7px solid transparent;border-left:10px solid var(--ink);border-right:0}
 .n-val{font-size:72px;font-weight:800;color:var(--accent);letter-spacing:-.03em}
 .n-how{font-size:32px;color:var(--muted)}
@@ -63,6 +63,7 @@
 .s-service .head .wm{font-size:.95em}
 .funnel{position:absolute;left:96px;right:96px;top:430px;display:grid;grid-template-columns:360px 132px 340px 132px 1fr;align-items:center}
 .f-step{display:flex;flex-direction:column}
+.f-step.mid{align-items:center;text-align:center}
 .f-num{font-size:120px;font-weight:800;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
 .f-num.accent{color:var(--accent)}
 .f-label{font-size:26px;color:var(--muted);margin-top:14px}

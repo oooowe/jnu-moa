@@ -5,6 +5,9 @@ const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const runs = new WeakMap(); // slide -> {frames:Set, timers:Set}
 const ease = (t) => 1 - Math.pow(1 - t, 3);
 const easeInOut = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+// 천천히 출발해 가운데서 가장 빠르고 다시 천천히 멈춘다(정점 속도가 낮아 자연스럽다)
+const easeSine = (t) => 0.5 - Math.cos(Math.PI * t) / 2;
+const EASES = { out: ease, inout: easeInOut, sine: easeSine };
 
 function fmt(v, el) {
   const d = parseInt(el.dataset.decimals || '0', 10);
@@ -25,11 +28,13 @@ function setDonut(el, f) {
   el.style.strokeDashoffset = String(c * (1 - parseFloat(el.dataset.donut) * f));
 }
 
-function apply(slide, f) {
-  slide.querySelectorAll('[data-count]').forEach((el) => { el.textContent = fmt(parseFloat(el.dataset.count) * f, el); });
-  slide.querySelectorAll('[data-bar]').forEach((el) => setBar(el, f));
-  slide.querySelectorAll('[data-donut]').forEach((el) => setDonut(el, f));
+const ANIMATED = '[data-count],[data-bar],[data-donut]';
+function applyOne(el, f) {
+  if (el.dataset.count !== undefined) el.textContent = fmt(parseFloat(el.dataset.count) * f, el);
+  else if (el.dataset.bar !== undefined) setBar(el, f);
+  else setDonut(el, f);
 }
+function apply(slide, f) { slide.querySelectorAll(ANIMATED).forEach((el) => applyOne(el, f)); }
 
 function cancel(slide) {
   const r = runs.get(slide);
@@ -60,15 +65,23 @@ export function playSlide(slide) {
   // 장마다 data-anim-delay, data-anim-duration, data-anim-ease="inout"으로 속도를 바꿀 수 있다
   const delay = parseInt(slide.dataset.animDelay || '0', 10);
   const duration = parseInt(slide.dataset.animDuration || String(DURATION_MS), 10);
-  const curve = slide.dataset.animEase === 'inout' ? easeInOut : ease;
+  const curve = EASES[slide.dataset.animEase] || ease;
+  // 요소마다 data-at(시작 시각 ms), data-dur, data-ease로 따로 움직일 수 있다
+  const items = [...slide.querySelectorAll(ANIMATED)].map((el) => ({
+    el, at: parseInt(el.dataset.at || '0', 10), dur: parseInt(el.dataset.dur || String(duration), 10), curve: EASES[el.dataset.ease] || curve,
+  }));
   const startId = requestAnimationFrame(() => {
     r.frames.delete(startId);
     slide.classList.remove('pre');
     const t0 = performance.now() + delay;
     const tick = (now) => {
-      const t = Math.max(0, Math.min(1, (now - t0) / duration));
-      apply(slide, curve(t));
-      if (t < 1) { const id = requestAnimationFrame(tick); r.frames.add(id); }
+      let done = true;
+      for (const it of items) {
+        const t = Math.max(0, Math.min(1, (now - t0 - it.at) / it.dur));
+        applyOne(it.el, it.curve(t));
+        if (t < 1) done = false;
+      }
+      if (!done) { const id = requestAnimationFrame(tick); r.frames.add(id); }
     };
     const id = requestAnimationFrame(tick); r.frames.add(id);
   });
