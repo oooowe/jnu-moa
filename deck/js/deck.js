@@ -14,7 +14,12 @@ class Deck {
 
   init() {
     this.fit();
-    addEventListener('resize', () => this.fit());
+    const refit = () => this.fit();
+    addEventListener('resize', refit);
+    addEventListener('orientationchange', refit);
+    addEventListener('load', refit);
+    window.visualViewport?.addEventListener('resize', refit);
+    if (window.ResizeObserver) new ResizeObserver(refit).observe(document.documentElement);
     addEventListener('keydown', (e) => this.onKey(e));
     addEventListener('hashchange', () => this.goTo(this.fromHash(), { fromHash: true }));
     this.stage.addEventListener('click', (e) => this.onClick(e));
@@ -23,8 +28,17 @@ class Deck {
   }
 
   fit() {
-    const s = Math.min(innerWidth / W, innerHeight / H);
-    const x = (innerWidth - W * s) / 2, y = (innerHeight - H * s) / 2;
+    // innerWidth는 휴대폰 브라우저가 화면을 축소하면 커지므로 실제 화면 크기인 clientWidth를 먼저 쓴다
+    const vw = document.documentElement.clientWidth || innerWidth;
+    const vh = document.documentElement.clientHeight || innerHeight;
+    // 카카오톡 같은 안드로이드 인앱 브라우저는 처음에 화면 크기를 0으로 알려 줄 때가 있다
+    // 그대로 맞추면 무대가 0배가 되어 하얀 화면만 남으므로, 크기가 잡힐 때까지 다시 잰다
+    if (!vw || !vh) {
+      if (!this.refitId) this.refitId = requestAnimationFrame(() => { this.refitId = 0; this.fit(); });
+      return;
+    }
+    const s = Math.min(vw / W, vh / H);
+    const x = (vw - W * s) / 2, y = (vh - H * s) / 2;
     this.scale = s;
     this.stage.style.transform = `translate(${x}px, ${y}px) scale(${s})`;
   }

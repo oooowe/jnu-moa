@@ -4,8 +4,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>제대모아 발표 HRA 20기 2조</title>
+<script>
+/* 발표 화면이 4초 안에 시작하지 못하면 하얀 화면 대신 첫 장과 원인을 보여 준다 */
+(function () {
+  var errs = [];
+  addEventListener('error', function (e) { errs.push(e.message || (e.target && (e.target.src || e.target.href)) || 'load error'); }, true);
+  addEventListener('unhandledrejection', function (e) { errs.push(String(e.reason)); });
+  setTimeout(function () {
+    if (window.deck && window.deck.ready) return;
+    var de = document.documentElement, st = document.querySelector('.stage');
+    de.className += ' deck-failed';
+    var vw = de.clientWidth || innerWidth || screen.width, vh = de.clientHeight || innerHeight || screen.height;
+    var s = Math.min(vw / 1920, vh / 1080);
+    if (st) st.style.transform = 'translate(' + (vw - 1920 * s) / 2 + 'px,' + (vh - 1080 * s) / 2 + 'px) scale(' + s + ')';
+    var d = document.createElement('p');
+    d.className = 'deck-fallback';
+    d.textContent = '발표 화면을 시작하지 못했습니다. ' + (errs.join(' | ') || '원인 미상') + ' / ' + vw + 'x' + vh + ' / ' + navigator.userAgent;
+    document.body.appendChild(d);
+  }, 4000);
+})();
+</script>
 <link rel="preload" href="assets/font/Pretendard-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/deck.css?v=39c19d44">
+<link rel="stylesheet" href="css/deck.css?v=5cb8b686">
 <link rel="stylesheet" href="css/slides.css?v=f0b3b5ee">
 <script type="importmap">{"imports": {"./js/anim.js": "./js/anim.js?v=84da32d8", "./js/demo.js": "./js/demo.js?v=a5542c85"}}</script>
 </head>
@@ -111,6 +131,6 @@
   <p class="cover-team">HRA 20기 2조</p>
 </section>
 </main>
-<script type="module" src="js/deck.js?v=2f42f387"></script>
+<script type="module" src="js/deck.js?v=4039ce15"></script>
 </body>
 </html>
