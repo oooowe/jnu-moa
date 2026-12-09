@@ -7,7 +7,9 @@ const ease = (t) => 1 - Math.pow(1 - t, 3);
 const easeInOut = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
 // 천천히 출발해 가운데서 가장 빠르고 다시 천천히 멈춘다(정점 속도가 낮아 자연스럽다)
 const easeSine = (t) => 0.5 - Math.cos(Math.PI * t) / 2;
-const EASES = { out: ease, inout: easeInOut, sine: easeSine };
+// easeOutQuart: 확 치고 나갔다가 끝에서 길게 감속하는 대표적인 ease-out 곡선
+const easeOutQuart = (t) => 1 - Math.pow(1 - t, 4);
+const EASES = { out: ease, inout: easeInOut, sine: easeSine, outquart: easeOutQuart };
 
 function fmt(v, el) {
   const d = parseInt(el.dataset.decimals || '0', 10);

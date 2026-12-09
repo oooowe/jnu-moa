@@ -121,9 +121,20 @@ export function initDemo(root, opts = {}) {
   }
 
   btnOffline.addEventListener('click', () => load(src === offlineSrc ? liveSrc : offlineSrc));
+  // 휴대폰처럼 스크롤 막대를 숨긴다(목록과 내 달력을 오갈 때 막대가 바뀌며 흔들리던 것도 사라진다)
+  function phoneStyle() {
+    let doc; try { doc = frame.contentDocument; } catch { return; }
+    if (!doc || !doc.head) return;
+    let s = doc.getElementById('deck-phone');
+    if (root.classList.contains('mobile')) {
+      if (!s) { s = doc.createElement('style'); s.id = 'deck-phone'; s.textContent = 'html{scrollbar-width:none}html::-webkit-scrollbar,body::-webkit-scrollbar{display:none}'; doc.head.appendChild(s); }
+    } else if (s) s.remove();
+  }
+  frame.addEventListener('load', phoneStyle);
   btnMobile.addEventListener('click', () => {
     const on = !root.classList.contains('mobile');
     root.classList.toggle('mobile', on);
+    phoneStyle();
     btnMobile.setAttribute('aria-pressed', String(on));
     btnMobile.textContent = on ? 'PC로 보기' : '모바일로 보기';
   });
