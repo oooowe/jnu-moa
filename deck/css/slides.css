@@ -51,17 +51,17 @@
 /* 4 누구의 무엇을 */
 .who-sub{position:absolute;left:96px;top:310px;font-size:32px;color:var(--muted)}
 .needs{position:absolute;left:96px;right:96px;top:460px;display:flex;flex-direction:column}
-.need{display:grid;grid-template-columns:530px 150px 260px 1fr;align-items:center;border-top:1.5px solid var(--line);height:150px}
+.need{display:grid;grid-template-columns:620px 190px 330px 1fr;align-items:center;border-top:1.5px solid var(--line);height:150px}
 .need:last-child{border-bottom:1.5px solid var(--line)}
-.n-say{font-size:38px;font-weight:600}
+.n-say{font-size:44px;font-weight:600;letter-spacing:-.02em}
 .n-line{height:2px;background:var(--ink);margin-right:32px;position:relative}
 .n-line::after{content:"";position:absolute;right:-2px;top:-6px;border:7px solid transparent;border-left:10px solid var(--ink);border-right:0}
-.n-val{font-size:60px;font-weight:800;color:var(--accent);letter-spacing:-.03em}
-.n-how{font-size:28px;color:var(--muted)}
+.n-val{font-size:72px;font-weight:800;color:var(--accent);letter-spacing:-.03em}
+.n-how{font-size:32px;color:var(--muted)}
 
 /* 5 제대모아 */
 .s-service .head .wm{font-size:.95em}
-.funnel{position:absolute;left:96px;right:96px;top:430px;display:grid;grid-template-columns:auto 132px auto 132px 1fr;align-items:center}
+.funnel{position:absolute;left:96px;right:96px;top:430px;display:grid;grid-template-columns:360px 132px 340px 132px 1fr;align-items:center}
 .f-step{display:flex;flex-direction:column}
 .f-num{font-size:120px;font-weight:800;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
 .f-num.accent{color:var(--accent)}
@@ -113,6 +113,8 @@ body[data-interactive="on"] .demo-tip .tip-off{display:none}
 .demo-max:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .demo.max{left:0;top:0;width:1920px;height:1080px;border-radius:0;z-index:10;box-shadow:none}
 .s-demo .edge-btn{z-index:20;top:10%;bottom:10%}
+.demo.mobile{background:#E8E9E5}
+.demo.mobile .demo-frame{width:390px;height:calc(100% - 64px);margin:32px auto;border-radius:36px;background:#fff;box-shadow:0 0 0 10px var(--ink),0 30px 60px -20px rgba(35,37,39,.5)}
 @media (prefers-reduced-motion: reduce){.demo,.edge-btn{transition:none}.pre .demo{transform:none;opacity:1}}
 
 /* 7 결과 */

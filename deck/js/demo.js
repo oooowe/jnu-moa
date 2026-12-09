@@ -10,6 +10,7 @@ export function initDemo(root, opts = {}) {
   const btnOffline = slide.querySelector('.demo-offline');
   const btnV1 = slide.querySelector('.demo-v1');
   const btnMax = root.querySelector('.demo-max');
+  const btnMobile = slide.querySelector('.demo-mobile');
   const edges = { prev: slide.querySelector('.edge-prev'), next: slide.querySelector('.edge-next') };
   const liveSrc = opts.liveSrc ?? root.dataset.live;
   const offlineSrc = opts.offlineSrc ?? root.dataset.offline;
@@ -31,23 +32,27 @@ export function initDemo(root, opts = {}) {
     if (next !== offlineSrc) timer = setTimeout(() => { if (!loaded && src === next) hint.hidden = false; }, timeoutMs());
   }
 
-  function enter() { if (!deck.interactive) deck.setInteractive(true); }
+  // 전체화면에서 Esc를 브라우저가 먼저 가져가지 않도록 잠근다(Esc를 길게 누르면 전체화면이 풀린다)
+  const lockEsc = () => { if (document.fullscreenElement) navigator.keyboard?.lock?.(['Escape'])?.catch?.(() => {}); };
+  const unlockEsc = () => { try { navigator.keyboard?.unlock?.(); } catch {} };
+  function enter() { if (!deck.interactive) deck.setInteractive(true); lockEsc(); }
   // 크게 보기: 서비스가 무대 전체(전체화면이면 화면 전체)를 채우고 바로 조작 상태가 된다
   function setMax(on) {
     root.classList.toggle('max', on);
     btnMax.setAttribute('aria-pressed', String(on));
     btnMax.setAttribute('aria-label', on ? '서비스 화면 원래 크기로' : '서비스 화면 크게 보기');
     if (on) {
-      if (!document.fullscreenElement) document.documentElement.requestFullscreen?.().catch(() => {});
+      if (!document.fullscreenElement) document.documentElement.requestFullscreen?.().then(lockEsc).catch(() => {});
       enter();
       frame.focus();
     }
   }
   btnMax.addEventListener('click', (e) => { e.stopPropagation(); setMax(!root.classList.contains('max')); });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && root.classList.contains('max')) setMax(false); }, true);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && isOn() && (deck.interactive || root.classList.contains('max'))) { e.preventDefault(); exit(); } }, true);
 
   function exit() {
     setMax(false);
+    unlockEsc();
     deck.setInteractive(false);
     deck.stage.focus({ preventScroll: true });
   }
@@ -108,6 +113,12 @@ export function initDemo(root, opts = {}) {
   }
 
   btnOffline.addEventListener('click', () => load(src === offlineSrc ? liveSrc : offlineSrc));
+  btnMobile.addEventListener('click', () => {
+    const on = !root.classList.contains('mobile');
+    root.classList.toggle('mobile', on);
+    btnMobile.setAttribute('aria-pressed', String(on));
+    btnMobile.textContent = on ? 'PC로 보기' : '모바일로 보기';
+  });
   btnV1.addEventListener('click', () => load(src === v1Src ? liveSrc : v1Src));
 
   // 서비스가 처음 뜨는 데 몇 초 걸리므로 바로 앞 장(5번)에서 미리 불러 둔다
@@ -119,6 +130,7 @@ export function initDemo(root, opts = {}) {
     if (e.detail.el !== slide) return;
     clearTimeout(hideTimer); hideTimer = 0; show('prev', false); show('next', false);
     setMax(false);
+    unlockEsc();
   });
 
   return {
