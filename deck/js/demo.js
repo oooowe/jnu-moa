@@ -9,6 +9,7 @@ export function initDemo(root, opts = {}) {
   const hint = slide.querySelector('.demo-hint');
   const btnOffline = slide.querySelector('.demo-offline');
   const btnV1 = slide.querySelector('.demo-v1');
+  const btnMax = root.querySelector('.demo-max');
   const edges = { prev: slide.querySelector('.edge-prev'), next: slide.querySelector('.edge-next') };
   const liveSrc = opts.liveSrc ?? root.dataset.live;
   const offlineSrc = opts.offlineSrc ?? root.dataset.offline;
@@ -31,7 +32,22 @@ export function initDemo(root, opts = {}) {
   }
 
   function enter() { if (!deck.interactive) deck.setInteractive(true); }
+  // 크게 보기: 서비스가 무대 전체(전체화면이면 화면 전체)를 채우고 바로 조작 상태가 된다
+  function setMax(on) {
+    root.classList.toggle('max', on);
+    btnMax.setAttribute('aria-pressed', String(on));
+    btnMax.setAttribute('aria-label', on ? '서비스 화면 원래 크기로' : '서비스 화면 크게 보기');
+    if (on) {
+      if (!document.fullscreenElement) document.documentElement.requestFullscreen?.().catch(() => {});
+      enter();
+      frame.focus();
+    }
+  }
+  btnMax.addEventListener('click', (e) => { e.stopPropagation(); setMax(!root.classList.contains('max')); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && root.classList.contains('max')) setMax(false); }, true);
+
   function exit() {
+    setMax(false);
     deck.setInteractive(false);
     deck.stage.focus({ preventScroll: true });
   }
@@ -50,7 +66,8 @@ export function initDemo(root, opts = {}) {
     }, true);
     doc.addEventListener('mousemove', (e) => {
       const r = frame.getBoundingClientRect();
-      edgeAt(r.left + e.clientX * (r.width / frame.offsetWidth));
+      const k = r.width / frame.offsetWidth;
+      edgeAt(r.left + e.clientX * k, r.top + e.clientY * k);
     }, { passive: true });
   }
 
@@ -68,11 +85,12 @@ export function initDemo(root, opts = {}) {
 
   // 가장자리 화살표
   function show(which, on) { edges[which].classList.toggle('on', on); }
-  function edgeAt(clientX) {
+  function edgeAt(clientX, clientY) {
     if (!isOn()) return;
     const r = deck.stage.getBoundingClientRect();
-    const fx = (clientX - r.left) / r.width;
-    const side = fx < EDGE ? 'prev' : fx > 1 - EDGE ? 'next' : null;
+    const fx = (clientX - r.left) / r.width, fy = (clientY - r.top) / r.height;
+    // 위아래 10%는 비워 둔다(크게 보기 버튼과 겹치지 않게)
+    const side = fy < 0.1 || fy > 0.9 ? null : fx < EDGE ? 'prev' : fx > 1 - EDGE ? 'next' : null;
     if (side) {
       clearTimeout(hideTimer); hideTimer = 0;
       show(side, true); show(side === 'prev' ? 'next' : 'prev', false);
@@ -80,7 +98,7 @@ export function initDemo(root, opts = {}) {
       hideTimer = setTimeout(() => { show('prev', false); show('next', false); hideTimer = 0; }, HIDE_MS);
     }
   }
-  addEventListener('mousemove', (e) => edgeAt(e.clientX), { passive: true });
+  addEventListener('mousemove', (e) => edgeAt(e.clientX, e.clientY), { passive: true });
   for (const [which, btn] of Object.entries(edges)) {
     btn.addEventListener('click', (e) => {
       e.stopPropagation();
@@ -100,6 +118,7 @@ export function initDemo(root, opts = {}) {
   document.addEventListener('slide:leave', (e) => {
     if (e.detail.el !== slide) return;
     clearTimeout(hideTimer); hideTimer = 0; show('prev', false); show('next', false);
+    setMax(false);
   });
 
   return {
