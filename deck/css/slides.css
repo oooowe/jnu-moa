@@ -69,6 +69,9 @@
 .f-label{font-size:26px;color:var(--muted);margin-top:14px}
 .f-arrow{height:2px;background:var(--faint);margin:0 28px;align-self:start;margin-top:58px;position:relative}
 /* 화살표 중심 = 숫자 잉크 중심(위에서 0.49em, 120px 기준 59px) */
+/* 가로로도 앞뒤 숫자(그래프) 사이 빈칸의 정가운데에 놓는다(1,034와 663 사이, 663과 분야 이름 사이 실측) */
+.funnel>.f-arrow:nth-of-type(1){translate:12.5px 0}
+.funnel>.f-arrow:nth-of-type(2){translate:-29.5px 0}
 .f-arrow::after{content:"";position:absolute;right:-2px;top:-6px;border:7px solid transparent;border-left:10px solid var(--faint);border-right:0}
 .f-cats{display:flex;flex-direction:column;gap:22px;align-self:center}
 .cat{display:grid;grid-template-columns:130px 1fr 90px;align-items:center;gap:20px}
@@ -127,7 +130,7 @@ body[data-interactive="on"] .demo-tip .tip-off{display:none}
 .r-all{font-size:34px;font-weight:800;line-height:1.4;margin-top:56px;border-top:3px solid var(--ink);padding-top:24px}
 .vchart{position:absolute;left:700px;right:96px;top:380px;height:540px;display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
 .vgroup{display:flex;flex-direction:column;align-items:stretch;height:100%}
-.vbars{display:flex;gap:22px;flex:1;align-items:flex-end}
+.vbars{display:flex;gap:22px;flex:1;align-items:flex-end;justify-content:center}
 .vbar{display:flex;flex-direction:column;align-items:center;width:110px;height:100%}
 .v-num{font-size:34px;font-weight:800;font-variant-numeric:tabular-nums;margin-bottom:10px}
 .v-track{flex:1;width:72px;display:flex;align-items:flex-end;background:var(--surface2);border-radius:6px 6px 0 0}
