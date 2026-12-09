@@ -168,8 +168,6 @@ body[data-interactive="on"] .demo-tip .tip-off{display:none}
 .tag-layer{position:absolute;inset:0;pointer-events:none}
 .tl-before{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
 .tl-after{clip-path:inset(0 0 0 var(--pos))}
-/* 선이 끝에 있어도 손잡이가 반쯤 잘리지 않게 안쪽으로 붙인다 */
-.handle::after{transform:translateX(var(--knob,0px))}
 .c-target img{top:50%;transform:translateY(-50%)}
 
 /* 9 남은 과제 */

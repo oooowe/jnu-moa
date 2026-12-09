@@ -105,11 +105,6 @@ export function initCompare(root) {
   const set = (v) => {
     p = Math.max(0, Math.min(100, Math.round(v * 10) / 10));
     root.style.setProperty('--pos', p + '%');
-    // 끝에 가린 쪽의 이름표는 숨기고, 손잡이는 틀 안쪽으로 붙여 잘리지 않게 한다
-    root.classList.toggle('at-right', p >= 99.5);
-    root.classList.toggle('at-left', p <= 0.5);
-    const w = root.offsetWidth, x = (p / 100) * w, r = 28;
-    root.style.setProperty('--knob', (w ? Math.min(Math.max(x, r), w - r) - x : 0) + 'px');
   };
   const get = () => p;
   const fromX = (clientX) => { const r = root.getBoundingClientRect(); return ((clientX - r.left) / r.width) * 100; };
