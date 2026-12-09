@@ -157,12 +157,14 @@ body[data-interactive="on"] .demo-tip .tip-off{display:none}
 .expand-hit{position:absolute;left:0;right:0;top:69%;bottom:0;border:0;padding:0;background:transparent;cursor:pointer}
 .expand-hit:hover{background:rgba(11,110,116,.06)}
 .expand-hit:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
-.handle{position:absolute;top:0;bottom:0;left:var(--pos);width:4px;margin-left:-2px;background:var(--accent)}
+.handle{position:absolute;z-index:2;top:0;bottom:0;left:var(--pos);width:4px;margin-left:-2px;background:var(--accent)}
 .handle::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 6px #fff}
 .tag{position:absolute;bottom:18px;font-size:20px;font-weight:700;padding:8px 14px;border-radius:8px;background:rgba(35,37,39,.85);color:#fff}
 .t-before{left:18px}.t-after{right:18px;background:var(--accent)}
-.compare .tag{transition:opacity .2s ease}
-.compare.at-right .t-after,.compare.at-left .t-before{opacity:0}
+/* 이름표도 이미지와 똑같이 선에서 잘린다: 설문 당시는 선 왼쪽, 개선 후는 선 오른쪽에만 보인다 */
+.tag-layer{position:absolute;inset:0;pointer-events:none}
+.tl-before{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.tl-after{clip-path:inset(0 0 0 var(--pos))}
 /* 선이 끝에 있어도 손잡이가 반쯤 잘리지 않게 안쪽으로 붙인다 */
 .handle::after{transform:translateX(var(--knob,0px))}
 .c-target img{top:50%;transform:translateY(-50%)}
