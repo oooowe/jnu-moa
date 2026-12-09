@@ -9,7 +9,10 @@ const easeInOut = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) 
 const easeSine = (t) => 0.5 - Math.cos(Math.PI * t) / 2;
 // easeOutQuart: 확 치고 나갔다가 끝에서 길게 감속하는 대표적인 ease-out 곡선
 const easeOutQuart = (t) => 1 - Math.pow(1 - t, 4);
-const EASES = { out: ease, inout: easeInOut, sine: easeSine, outquart: easeOutQuart };
+// GSAP expo.inOut: 천천히 출발해 가운데서 확 빨라졌다가 끝에서 길게 감속하는 모션 그래픽 곡선(사용자 선택)
+const expoIn = (p) => (p ? Math.pow(2, 10 * (p - 1)) : 0);
+const easeExpoInOut = (p) => (p < 0.5 ? expoIn(p * 2) / 2 : 1 - expoIn((1 - p) * 2) / 2);
+const EASES = { out: ease, inout: easeInOut, sine: easeSine, outquart: easeOutQuart, expoinout: easeExpoInOut };
 
 function fmt(v, el) {
   const d = parseInt(el.dataset.decimals || '0', 10);
