@@ -1,6 +1,4 @@
-// 6번 장 라이브 시연: 지연 로딩, 시연 모드, 오프라인 대체, 가장자리 화살표
-const EDGE = 0.06;      // 무대 좌우 6%가 가장자리 감지 영역
-const HIDE_MS = 1500;   // 가장자리를 벗어난 뒤 화살표가 숨기까지
+// 6번 장 라이브 시연: 지연 로딩, 시연 모드, 오프라인 대체, 크게 보기, 모바일 보기
 
 export function initDemo(root, opts = {}) {
   const deck = opts.deck || window.deck;
@@ -11,12 +9,11 @@ export function initDemo(root, opts = {}) {
   const btnV1 = slide.querySelector('.demo-v1');
   const btnMax = root.querySelector('.demo-max');
   const btnMobile = slide.querySelector('.demo-mobile');
-  const edges = { prev: slide.querySelector('.edge-prev'), next: slide.querySelector('.edge-next') };
   const liveSrc = opts.liveSrc ?? root.dataset.live;
   const offlineSrc = opts.offlineSrc ?? root.dataset.offline;
   const v1Src = root.dataset.v1;
   const timeoutMs = () => opts.timeoutMs ?? (Number(root.dataset.timeout) || 8000);
-  let src = null, loaded = false, timer = 0, hideTimer = 0;
+  let src = null, loaded = false, timer = 0;
 
   const isOn = () => slide.classList.contains('is-active');
 
@@ -77,11 +74,6 @@ export function initDemo(root, opts = {}) {
       else if (e.key === 'PageDown') { e.preventDefault(); exit(); deck.next(); }
       else if (e.key === 'PageUp') { e.preventDefault(); exit(); deck.prev(); }
     }, true);
-    doc.addEventListener('mousemove', (e) => {
-      const r = frame.getBoundingClientRect();
-      const k = r.width / frame.offsetWidth;
-      edgeAt(r.left + e.clientX * k, r.top + e.clientY * k);
-    }, { passive: true });
   }
 
   frame.addEventListener('load', () => {
@@ -93,32 +85,8 @@ export function initDemo(root, opts = {}) {
   addEventListener('blur', () => setTimeout(() => { if (isOn() && document.activeElement === frame) enter(); }));
   // 프레임 밖을 누르면 슬라이드로 복귀
   document.addEventListener('pointerdown', (e) => {
-    if (deck.interactive && isOn() && !root.contains(e.target) && !e.target.closest('.edge-btn')) exit();
+    if (deck.interactive && isOn() && !root.contains(e.target)) exit();
   }, true);
-
-  // 가장자리 화살표
-  function show(which, on) { edges[which].classList.toggle('on', on); }
-  function edgeAt(clientX, clientY) {
-    if (!isOn()) return;
-    const r = deck.stage.getBoundingClientRect();
-    const fx = (clientX - r.left) / r.width, fy = (clientY - r.top) / r.height;
-    // 위아래 10%는 비워 둔다(크게 보기 버튼과 겹치지 않게)
-    const side = fy < 0.1 || fy > 0.9 ? null : fx < EDGE ? 'prev' : fx > 1 - EDGE ? 'next' : null;
-    if (side) {
-      clearTimeout(hideTimer); hideTimer = 0;
-      show(side, true); show(side === 'prev' ? 'next' : 'prev', false);
-    } else if (!hideTimer && (edges.prev.classList.contains('on') || edges.next.classList.contains('on'))) {
-      hideTimer = setTimeout(() => { show('prev', false); show('next', false); hideTimer = 0; }, HIDE_MS);
-    }
-  }
-  addEventListener('mousemove', (e) => edgeAt(e.clientX, e.clientY), { passive: true });
-  for (const [which, btn] of Object.entries(edges)) {
-    btn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      btn.blur();
-      if (which === 'next') deck.next(); else deck.prev();
-    });
-  }
 
   btnOffline.addEventListener('click', () => load(src === offlineSrc ? liveSrc : offlineSrc));
   // 휴대폰처럼 스크롤 막대를 숨긴다(목록과 내 달력을 오갈 때 막대가 바뀌며 흔들리던 것도 사라진다)
@@ -148,7 +116,6 @@ export function initDemo(root, opts = {}) {
   });
   document.addEventListener('slide:leave', (e) => {
     if (e.detail.el !== slide) return;
-    clearTimeout(hideTimer); hideTimer = 0; show('prev', false); show('next', false);
     setMax(false);
     unlockEsc();
   });

@@ -102,7 +102,15 @@ export function install(root = document) {
 // 8번 장 전후 비교 슬라이더
 export function initCompare(root) {
   let p = 50;
-  const set = (v) => { p = Math.max(0, Math.min(100, Math.round(v * 10) / 10)); root.style.setProperty('--pos', p + '%'); };
+  const set = (v) => {
+    p = Math.max(0, Math.min(100, Math.round(v * 10) / 10));
+    root.style.setProperty('--pos', p + '%');
+    // 끝에 가린 쪽의 이름표는 숨기고, 손잡이는 틀 안쪽으로 붙여 잘리지 않게 한다
+    root.classList.toggle('at-right', p >= 99.5);
+    root.classList.toggle('at-left', p <= 0.5);
+    const w = root.offsetWidth, x = (p / 100) * w, r = 28;
+    root.style.setProperty('--knob', (w ? Math.min(Math.max(x, r), w - r) - x : 0) + 'px');
+  };
   const get = () => p;
   const fromX = (clientX) => { const r = root.getBoundingClientRect(); return ((clientX - r.left) / r.width) * 100; };
   let dragging = false;
@@ -123,12 +131,16 @@ export function initCompare(root) {
     root.classList.toggle('open', open);
     hit.setAttribute('aria-expanded', String(open));
   });
-  set(50);
-  return { set, get };
+  set(100); // 처음엔 선이 오른쪽 끝: 설문 당시 화면만 보인다
+  return { set, get, reset: () => { set(100); if (hit) { root.classList.remove('open'); hit.setAttribute('aria-expanded', 'false'); } } };
 }
 
 export function installCompare(root = document) {
   root.querySelectorAll('[data-compare]').forEach((el) => { el.__compare = initCompare(el); });
+  // 8번 장에 다시 들어오면 모든 비교를 오른쪽 끝(설문 당시)에서 다시 시작한다
+  document.addEventListener('slide:enter', (e) => {
+    e.detail.el.querySelectorAll('[data-compare]').forEach((el) => el.__compare?.reset());
+  });
   root.querySelectorAll('.s-fix .tab').forEach((tab) => tab.addEventListener('click', () => {
     const k = tab.dataset.tab, slide = tab.closest('.slide');
     slide.querySelectorAll('.tab').forEach((t) => t.classList.toggle('on', t === tab));
