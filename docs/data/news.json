@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T06:21:31+09:00",
+ "updated_at": "2026-12-12T20:28:53+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -50,6 +50,15 @@
    ]
   },
   {
+   "title": "청년재단, ‘토크케이션 제주’ 개최… 지역 청년의 지속가능한 성장 지원 모색",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SRVdkUEdVdjdBUHktd2dHbmJHSndnQWhOa3AwRnRwaHVrcnZKcEZPblRETEcyVk5wSVZncUJkTjlmMFZJN0s2RC1zcGczdHUzd0Vlcmc3V1VmY3AyNDJGeFRCNTI1cG5IS0NLS0Y2RQ?oc=5",
+   "source": "서울신문",
+   "published": "2026-12-11T15:55+09:00",
+   "tags": [
+    "제주"
+   ]
+  },
+  {
    "title": "시험비 냈는데 지원금 못 받나…성남 청년 올패스 예산 삭감에 취준생 불안",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uVXVuVDVFaDY2UHBOT1dTYjl3dWhtWURBaFk0YzRidS14UXhnOVV5MF9ydzdIZmtWdDM3ZGVaZ01NMjEzM3o0NWVKdmNKQl9VeDRCeTc1SFR6dEdIaVJVaVRwODNfWXpCLThQWmpIWDjSAXRBVV95cUxORTZEMnY3eWd1ZF9MbVRVNFU1T2pwOHRaZnp2MDFZZ0M0WldHY2JjeEltSldVYTF6YmtaQUtOMjNpYWhkMThpSmliOU4wY1V5UlotV3d1RGJkbm1sbDNrSEFGdndsc0NOM1Z2ZVVUcTA4ZjQ3OA?oc=5",
    "source": "주간한국",
@@ -58,6 +67,22 @@
     "지원금",
     "할인"
    ]
+  },
+  {
+   "title": "청년재단, ‘토크케이션 제주’ 정책 간담회 개최...지역 청년 성장 지원방안 모색",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DdjQ0bHBmVWl3VU5mYzh0UkRrZ2w5d0tKelNKQWo1Mzc3WWplT2tZNTBvSEJPeThGNDZWa1dLd051N2p2M2Y4NC1IN2VkOVZkclZyeU9hNUkxSERNUzc3M0hPSkszdHBCX01qY1RYdHFldTFOYXFPM0tn?oc=5",
+   "source": "로이슈",
+   "published": "2026-12-11T15:30+09:00",
+   "tags": [
+    "제주"
+   ]
+  },
+  {
+   "title": "지역 청년 61.5% “수도권에 살아야 기회 많아”…정착 넘어 성장 지원해야",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93Z0VrSFdfZFZ2UTRRWXdiX1RMbzNMbXVXd3ByVE16STJPRVpURVZhUHVrbGhuaXEyRzcwV25tNDdmdEZ1RXVDdHVBV2hwbzZGTVE?oc=5",
+   "source": "더나은미래",
+   "published": "2026-12-11T15:10+09:00",
+   "tags": []
   },
   {
    "title": "성남 청년 1만명 취업지원 끊길 위기…신상진 시장 ‘예산 전액 삭감’ 반발",
@@ -118,12 +143,31 @@
    ]
   },
   {
+   "title": "정부, 내년 초·중·고 창업교육 동아리 1000개 지원 창업장학금 신설…대학생 ‘창업 휴학’ 법제화 추진",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwanNyWnBxMk9xQ1NNcHZEMURRWnRKV1MtazhpaXF1aGpzYXAyaTYxc0ZycENlTjE3U1lGWDRSTVNqOVRCcVV5dWs4SlhaaEtnV05ib00wNUlFbHZVaFo1dmlYbDY4dGZQMVHSAW5BVV95cUxPOEEtdHFLem5zejdlekFxeW9qZm9Rd1dFQTdVZWljTEJ4Nlp0OXo1OWFOOE5JeEhCVXNJQWdIOUFGSm1zdTg1TVY1a05GX3oxUmIwckxrVHN5Z2hFVFhVRDRqOEs2Rm1fcU5xQWFFQQ?oc=5",
+   "source": "제주뉴스",
+   "published": "2026-12-11T10:02+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
+  {
    "title": "KB증권, DC형 자산관리수수료 내리고 청년기업 할인 신설",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3R25naWloZXZvQ2IzU3hiSm45dEVVc2oxOG5ydUVpUVVSYWhEYnFqb1N2T2VKZUh5ZlBoUjZfblZWZmd0OWc1WUgxSQ?oc=5",
    "source": "재경일보",
    "published": "2026-12-11T09:36+09:00",
    "tags": [
     "할인"
+   ]
+  },
+  {
+   "title": "제주청년센터,「2026년 청년생애로드맵」참여자 모집",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iTTlrbERLNWVZRnJZSHd0bHgyMXNKOGl1dW9PYWZFQkJtbzhJMUxrS3JHSGJyZVhIcGh0VmY1aHFjcjlFalJ5U1NZZWFfQ19RdG1BaVpnV3BuQ0FYdlY4MFNYdWxsNHJubVMydg?oc=5",
+   "source": "일간제주",
+   "published": "2026-12-11T09:30+09:00",
+   "tags": [
+    "제주",
+    "모집"
    ]
   },
   {
@@ -660,50 +704,6 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yWi1TNk1nU0dKS2lmNmo3cDJDZGY1NE9aOVR2MjdPWVZadDVIWlk0dC02WkI4SWNpWGV2aFBQOU02SDFiZW10NnpuSHlqcmplZjk0SUp4d2ZONFNsenFfVHZDZ2dWNnYw?oc=5",
    "source": "데일리팝",
    "published": "2026-12-08T13:15+09:00",
-   "tags": [
-    "장학금",
-    "모집"
-   ]
-  },
-  {
-   "title": "﻿쿠팡풀필먼트서비스, 청년 인재 육성 확대… ‘캠퍼스크루’·‘물류리더 START’ 동시 모집",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqT3RHa2tuWXpEcnNNT2daRGkxZWl6ZFJ1Z1JneWVVdXdma2sxY3d0WmJuSHZmR3lzY1dGcmJSbnJZdGVjMFJFaGNtN2k3YmhybDRyb0ZRdHRJb21iRlJMR29IcDB6TkNfTE9qSkVTaw?oc=5",
-   "source": "비즈니스리포트",
-   "published": "2026-12-08T12:02+09:00",
-   "tags": [
-    "모집"
-   ]
-  },
-  {
-   "title": "첨단산업 인재 양성·일자리 밖 청년 지원…교육부, 4000억 투입",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fVFlPMkNWbkxzT01zTUl1STVaT01uSVdhRFd6TDM4TWhOQVMwX1VrUW82bFA3X3FGb3p4WHVVcWFsTm9qQ3ppb2ZPblV4VkZKb0VwY2t2NlhEM29yWWY1VNIBeEFVX3lxTE9RbU12aXFJb2pNWmktdDRWY1c0eWZ4QUxaSFY2aUhuNFBZaTJpUGhvRVRtRjVxVXVmaGN4VTF1ZTJEcHVoRTA5NEVyd1NjMGd3Z3lXVDg2QU0yTUpDMEFjQzRFeVVHWUhvcFktNkNjbl8wem1SQkp4RA?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-08T12:00+09:00",
-   "tags": []
-  },
-  {
-   "title": "금강공업, 금샘문화재단과 과천시 발달장애인 교육비·대학생 장학금 지원",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4azFRX3JaZkU3ZWk1LUlkWWxlbl9XZ2dRZmZ6WDE0MzJ0X19wblVOczBtdWotUUhqOGNkdGVfRHdTU29MUC1RaTNWTkVYWkNkZmVBaElB?oc=5",
-   "source": "매일경제",
-   "published": "2026-12-08T10:40+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "제주의 수많은 청년 지원사업, 그런데 안정적 정착 위한 지원은?",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnQmk0aGVHXy02THpzUzhzaENfaVlxQWo2MlpvOVRraXpSTlhlRHdXNUFSSm1QRnBJY2RVUW9Rd283c2IxMC1hc19oTVl0VG1zZ1BEcDc5Q1NjcGdfSkxrc1k0Y3o1eV9mcTV6MtIBcEFVX3lxTE9mZmZUMzNPM280Zkxsc3VpQ0dfSGlnWXNBTjFnWXIyZ2xScEd5SHBRRzFSZmViUUNSUi1NMFMtMTVuMmx2OVVtNDhta3VIRFJfS183NXJJTk9meEp3S1Z2NXRucW1VSV9IbGZ4Rml0UTU?oc=5",
-   "source": "미디어제주",
-   "published": "2026-12-08T09:36+09:00",
-   "tags": [
-    "제주"
-   ]
-  },
-  {
-   "title": "신한장학재단, 2027학년도 신규 장학생 180명 모집…긴급지원제도 신설",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wR2pvRXdiaVZLMnN3MXA3Vy1XZmlLNVN4a3A1eWVJV1lyNEdUdlhsQ3hxM05LdGM2RlUzN0VnWXhtbVV3MktvM2NIQTk1djJsNTFNVUdhcWRzVkFQVjRzdDNVakNTZVJ5OVFONXltRQ?oc=5",
-   "source": "이코노뉴스",
-   "published": "2026-12-08T09:17+09:00",
    "tags": [
     "장학금",
     "모집"
