@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T20:28:53+09:00",
+ "updated_at": "2026-12-13T12:16:08+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,13 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "[저널25방송 팩트체크2] 보령시 대학생 기숙사비 지원, 조례상 근거 마련하고 예산은 미편성… 통폐합 실효성 따져야",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2ZUp4VVJJYzVDWFJDZzJKSUpadHlGSDdLeDlqUU5yZVVEVlYxRy14M1FObTlqS2ViY21xbFVnZUJVclhfNm8tWFYxMVpNTHVyLWhpZXctODQyTHZrQWVlYmhSblM0RzBPclp2UQ?oc=5",
+   "source": "저널25방송",
+   "published": "2026-12-13T07:55+09:00",
+   "tags": []
+  },
   {
    "title": "[대학생 필수앱] AI비서 ACAmate 주요기능 TIP ⑤ 놓치기 쉬운 장학금·청년정책 매일 모아 보기",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51VGNla3l5UnE1VjQ5cjZUR2NYclowVjctMnI3WVBWT1JQRlRyMlZUQXZkV2ZYN0s0dUE3TXhYNVd5alNRek4yTGprZldWVjRBazJPV2gxX0dQVTlfQ0RubXhZUThoUWkwY3R1Wg?oc=5",
@@ -48,6 +55,13 @@
    "tags": [
     "할인"
    ]
+  },
+  {
+   "title": "경기도, 청년공간 우수 프로그램 확산…31개 시군 청년활동 지원 강화",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yb1Fvb2hTLWdvZnVNbTB3Zmd6eXQ2b2ZETW9KQzIxQjBnM2RJbjc2STRVYVRFeU1rNEY3VEo3bkE5SDUwT3loejRUVk1UTDI0eTB4RW13UzluakRYYmUzZjIwN090dkRnOVRRSjJxaw?oc=5",
+   "source": "뉴스파이어",
+   "published": "2026-12-11T16:03+09:00",
+   "tags": []
   },
   {
    "title": "청년재단, ‘토크케이션 제주’ 개최… 지역 청년의 지속가능한 성장 지원 모색",
@@ -689,25 +703,6 @@
    "source": "일간투데이",
    "published": "2026-12-08T13:35+09:00",
    "tags": []
-  },
-  {
-   "title": "[정부지원사업] 보령시, 청년어촌정착지원사업 대상자 모집… 2026년 12월 21일까지 접수",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qMkc2UGlmd1poMTk0SEppeVVvU1NFWkxqWTdKcFE2Y0M5NTlOaTVaVHVZZG5QMGNIbEItVkZCYUt1Z3lFc2xMekVEWVdyLTg4a19FX2h1aVRwU0lfOWZ6akNXaXFYUmhjV2JZanhNeGFmWC1xS1E?oc=5",
-   "source": "CEO Economy",
-   "published": "2026-12-08T13:20+09:00",
-   "tags": [
-    "모집"
-   ]
-  },
-  {
-   "title": "신한장학재단, 장학생 신규 모집...긴급지원제도 신설해 안전망 강화",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yWi1TNk1nU0dKS2lmNmo3cDJDZGY1NE9aOVR2MjdPWVZadDVIWlk0dC02WkI4SWNpWGV2aFBQOU02SDFiZW10NnpuSHlqcmplZjk0SUp4d2ZONFNsenFfVHZDZ2dWNnYw?oc=5",
-   "source": "데일리팝",
-   "published": "2026-12-08T13:15+09:00",
-   "tags": [
-    "장학금",
-    "모집"
-   ]
   }
  ]
 }
