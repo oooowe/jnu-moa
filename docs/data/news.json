@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T20:14:21+09:00",
+ "updated_at": "2026-12-19T06:05:09+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,41 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "경기도기숙사, 사회적경제기업과 청년 취업·진로 지원 협력",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42cEtXeG9sMUNiTXFkUG5kZWdXbV9FWUY2ZTJTbDFuN2JtVUVUcTUtdmM4cVZiOVg3R3hKUFlycV9VOU5kZkp0bGZKYjkzWm9VV3NmdkJnZ2F4YmMwYWlxdFJoaWNaV0IxOFhlcNIBcEFVX3lxTE9rMVVMVDBYelVhQUY0Y2JCQU1pUlZoUDBqamVYcDFDd19DbHFaTzRQQ0JnUGpCTDRldzA5ek1FbFpyQ3BqTzNvNlpYenhDbF9GOWVvdk56eWttSXlnVngzUDBEdjhMOFVfUzV4RFpzaVQ?oc=5",
+   "source": "내외뉴스통신",
+   "published": "2026-12-18T20:59+09:00",
+   "tags": []
+  },
+  {
+   "title": "농협은행, 대학생봉사단 N돌핀 15기 모집…내년 1월 3일까지 지원",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RbVhaZ1dNT1ZzWGZXQ2MzTWctRnVRM2pnMWQtVVVMc0hMYjRjcE9KNkVyRTFQMm1UakFrTFhkWXpwRklNWkZ4amd0OTMwb3ZFVlR3aTBrSGdJTmgxUUpKb3ZiUzAtSFVtUUE?oc=5",
+   "source": "비즈월드",
+   "published": "2026-12-18T20:58+09:00",
+   "tags": [
+    "모집"
+   ]
+  },
+  {
+   "title": "건설노동자와 자녀의 학업 지원…건설근로자공제회, 장학금 직접 지급으로 전환",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3bVYyNHJEbk5qWnlDVVhaRFdzTFhYZnpuNXpTZ3ZiZjZ5ekRUbU9EdFY0bmRheXZ6YWVKR19uaENPc3l5dS16OGNVUExaM1hRTElpSXp30gFWQVVfeXFMUHdtVjI0ckRuTmpaeUNVWFpEV3NMWFhmem41elNndmJmNnl6RFRtT0R0VjRuZGF5dnphZUpHX25oQ09zeXl1LXo4Y1VQTFozWFFMSWlJenc?oc=5",
+   "source": "피앤피뉴스",
+   "published": "2026-12-18T16:23+09:00",
+   "tags": [
+    "장학금",
+    "지원금"
+   ]
+  },
+  {
+   "title": "서울우유, 고객센터 자녀 장학금 지원",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xeURQRnB6X1BOUnNSTjd4emJZejZRbElSc01HV2I5cmhhdkhLaUFjdjNheU0wRlpKM1lUM2ZGTDNMaTh3S3JVNFN0TlZpSjRVRGFudzZITzZka1czeDNMYnpLMkFyY0pz?oc=5",
+   "source": "농축유통신문",
+   "published": "2026-12-18T16:22+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
   {
    "title": "서울우유, 대리점 자녀 장학금 지원…4년간 2억 전달",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IUEs1YnhBME1xUUJ2aEJZRFhmU2NLNC1XMlY0ZXhnRVpEVVRFTlhRZ1FFZ05uMjc1dkdpb1o2RmJoRENwV193M1lxZk1VU0tVa0EtWHc2MXhOZF9Nd1lwSE5kYkpvcGhXRmRhb1R2WdIBc0FVX3lxTE54M3pRdW1wSUJzRzdSZkd0OTRoV2NBMjFJRjJPeXdvUWpxZlpJWmg1SUJMRGQtSExtbDRwZFRjVnFpdVdwaGpubHhValBJWDIwN2d2SWtOZlo2T0J5ZTdhT0FEdlNjWlhFYUZ6UE5HUHNDcFU?oc=5",
@@ -85,6 +120,22 @@
    "published": "2026-12-18T09:20+09:00",
    "tags": [
     "장학금"
+   ]
+  },
+  {
+   "title": "서울 관악구, ‘으뜸관악 청년통장’ 7년간 780명 지원",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAweGxELWkzZHZiM2VSeFg2VWJjYUc2aTFLMkpaVjFMRmNoOGpOYWFsU0JiZ0wxeVlkbUw5ZFhIdVhhak9hUm5tbU5sT1NsQjFqVFRzR2dkeHMxSm5XMGI4NThaYUp1ekd4clhB?oc=5",
+   "source": "BBS불교방송",
+   "published": "2026-12-18T08:54+09:00",
+   "tags": []
+  },
+  {
+   "title": "청년내일저축계좌 신청·모집 관련 주민센터 현장방문 및 담당자 격려",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrcFRLZFZHOGNMNG14WEdrWGtaZjRNQ3RVSms1QlMxV215RHRzLXZZOEZsaXJvUHpsbnNNUm5HZ3l2THphYVhPVE0yeHRQZXg4TThoUmhvR25LSC1xNTBxRzY1VDR5a083UHJpcDFoT0RPMV8weHNUT01kdw?oc=5",
+   "source": "서울Pn",
+   "published": "2026-12-18T06:35+09:00",
+   "tags": [
+    "모집"
    ]
   },
   {
@@ -209,9 +260,9 @@
   },
   {
    "title": "청년내일재단, 지역 취업 장려 '희망인재장학금' 신설",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxMXZlQl94Nm9ydXBhOHBhaWNmdE9wcVVnUFBaZVY4YTUxQWhUbjI3dkVESDlEanFxZHVTcWc1RHlPeTB1M3ZaS2ZBQXlITnlxb3BSVkRSRmZmRmJRT3dfMnRkTzdmaEtJM1I1M0I4TGltV0JRV0NxZ9IBeEFVX3lxTFAxMXZlQl94Nm9ydXBhOHBhaWNmdE9wcVVnUFBaZVY4YTUxQWhUbjI3dkVESDlEanFxZHVTcWc1RHlPeTB1M3ZaS2ZBQXlITnlxb3BSVkRSRmZmRmJRT3dfMnRkTzdmaEtJM1I1M0I4TGltV0JRV0NxZw?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-17T15:46+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10ZzFlUHZSY1hoTmNxT1lZZGY0RFlKVl9ETzlESWlZbnp1MzhmY2Z4dXFqTUgtVXdla19qZ1NKNVg2V25wXzRJODRoYjQ4RERxMTNWOEpKUWhMZw?oc=5",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-17T15:48+09:00",
    "tags": [
     "장학금"
    ]
@@ -678,60 +729,6 @@
    "published": "2026-12-16T11:15+09:00",
    "tags": [
     "할인"
-   ]
-  },
-  {
-   "title": "쓰레기 주우면 동네 가게서 할인…대전 청년들의 이색 제안",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBeE14anBIdUs3X1F3UlNwQWpqVzdHekxyOTUyQ0NieTFWS3BaazRjTlcyUm4tMVZFdDloWWloQ2g1X1FORXpXYUxKcklLXzBXNjc2S282QTRmbnVtd3h3Q3NwRmN3cmNVZFBlclhtclVHUQ?oc=5",
-   "source": "투데이충남",
-   "published": "2026-12-16T11:00+09:00",
-   "tags": [
-    "할인"
-   ]
-  },
-  {
-   "title": "교보생명, 체육꿈나무 14명에 장학금 지원… 내일의 국가대표 꿈 키운다",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XUkdma0prVmI3Y1JTZlY0THVIRjV6WXh5ckl5VXNIeXJCTVlta2xHMWRSdGNCdjRhSlpxbE5Ea0xidlFlaURVS3o0V09FR1RwT0d1eE03VHJabjFsUmNDQVlWYVVzRV9uMFhR0gFvQVVfeXFMT1ZTTlpXamY1MVc1SzZpMWdJeF9iNEhjTGtoTTdyTFF6UklxWm90WTFMQ1lSWTVIeXNLNi1uTWxuLVNoVFNsZmJlRHdSV1FkR1NrNUxMdmUxRkNuRVpKNUc5NWpkbFEteFl0ZWxnb2w4?oc=5",
-   "source": "한국보험신문",
-   "published": "2026-12-16T10:56+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "[영천 24시] 영천시장학회, 내년 장학생 937명 선발…10억6320만원 지원",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TZG9ZNTBYdGVPcHhHTHdGNVl6dk9mMm5OOVBtVFFXSTFPNEtYMlk2a1ZObll2MDFMOUktTi03OFhiTnBfcFIwNmZ5aDlLWmFxYTk1Vi1teHZpaDJiRWhiVVEzbXNIN0FqVjdpWHRPc9IBc0FVX3lxTE8xVjFtWHByblVTc3hLamJzYjRNb1FTUUttQVB2ZkxSWjlaVWZnMU9EUGw1ZVhJaVVPTXlwT0lQbUZPRXEwZmU4U1JPaG5CMTV3T0taX21aS3kxZTJBM09wTGZiWHJ1NTFnUzUtY2tYOWdPOU0?oc=5",
-   "source": "시사저널",
-   "published": "2026-12-16T10:34+09:00",
-   "tags": [
-    "장학금",
-    "지원금",
-    "모집"
-   ]
-  },
-  {
-   "title": "「청년 생애 첫 연금보험료 지원」 “사전신청 10만 명” 돌파! 청년 ‧ 부모 관심 뜨거워",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5wMWdnTzBxcjQ1V2I1bTF3bTdfWFRxMVhYaTFjcVMtNzVzTHJHRE5jeE5XTnZaS01STnhrODlOdy1KNkZhSEFCclZR?oc=5",
-   "source": "얼리어답터뉴스",
-   "published": "2026-12-16T10:27+09:00",
-   "tags": []
-  },
-  {
-   "title": "NH농협은행, 대학생 봉사활동에 채용 혜택까지..대학생봉사단 'N돌핀' 15기 모집",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50RDFGMGhxRnhSVWQtUGVyQTZYd01hNHpwNkdHcC12RnVudVdwTEtLempXTEtlMnhzNVBjcjlVbldpQjVueTZSWDA3NHJxbHVRZkE?oc=5",
-   "source": "한국정경신문",
-   "published": "2026-12-16T10:12+09:00",
-   "tags": [
-    "모집"
-   ]
-  },
-  {
-   "title": "농협은행, 대학생봉사단 'N돌핀' 15기 모집",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OcElPdG1SanRMV2lDV2U0cUtUaXpyZTY3bmZJMGNBUGFGbEJTb2d3X1c3RWQ1S1M5ZUk0VjRkRkpmTGMwbU5FanRnVFlrckhHa29sVmdaajVwa09xVTVSY0Zwc21RdUQ2?oc=5",
-   "source": "뉴스포스트",
-   "published": "2026-12-16T10:07+09:00",
-   "tags": [
-    "모집"
    ]
   }
  ]
