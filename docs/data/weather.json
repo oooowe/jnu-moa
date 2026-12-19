@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-19T06:05+09:00",
+ "updated_at": "2026-12-19T09:23+09:00",
  "place": "제주 아라캠퍼스",
  "source": "MET Norway",
  "current": {
-  "temp": 5.0,
-  "wind": 7.1,
-  "humidity": 61,
+  "temp": 4.9,
+  "wind": 8.4,
+  "humidity": 74,
   "code": "cloudy",
   "icon": "☁️",
   "desc": "흐림"
@@ -43,13 +43,13 @@
   },
   {
    "date": "2026-12-22",
-   "min": 2,
+   "min": 3,
    "max": 6,
    "rain_mm": 0.0,
-   "wind_max": 1.7,
-   "code": "cloudy",
-   "icon": "☁️",
-   "desc": "흐림"
+   "wind_max": 2.0,
+   "code": "partlycloudy_day",
+   "icon": "⛅",
+   "desc": "구름 조금"
   }
  ],
  "alerts": [
