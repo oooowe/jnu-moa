@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T11:19:31+09:00",
+ "updated_at": "2026-12-20T17:42:39+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,40 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "지역 대학생 국가근로장학사업 첫발",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZWXJIX0dNRzJCWWZPcng3SnN3VmxmLWZGbVB3WnRJS2RiRFl3WS1Mbl9XQ0gzODZycEhCVmdDbE1neHNqelFEcElrWmdYVjk4MlVjTEN5amFHMUhaYk14aGRtWXRDVXAyTnZ6Qw?oc=5",
+   "source": "안산뉴스",
+   "published": "2026-12-20T17:15+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
+  {
+   "title": "한국마사회, 대학생과 함께 겨울방학 아동돌봄 지원 나서",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sUEdNdDd5Tkd5aFk3RmxaWGFsUi1fRHRQSEdfZUktX0dad0tpLURXVXJ0aFdYWTJuVFRUU0xvdzEtb0J5VzB5cW9DRUJUWGd0NnI1QUtEUTRGMXM?oc=5",
+   "source": "경기일보",
+   "published": "2026-12-20T17:13+09:00",
+   "tags": []
+  },
+  {
+   "title": "건설근로자공제회, 건설노동자·자녀 대학생 150명 장학금 수여식 진행",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiemVoaE1QMWhoNm1tejR5YkwxSkQ2cWJxQzdVU09KSl9OVlhqUFhOU3RaeUlRUVpPQjRxWWFrT1dYd25xUmxZUG5jWmVQUXcyTW1XTF84N1B1R1pWRjVVV09UZUxwNGstN25kSw?oc=5",
+   "source": "베이비뉴스",
+   "published": "2026-12-20T13:33+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
+  {
+   "title": "김포시의회 박재영 의원, 청년 취업장려금 최대 300만 원 지원계획 검증…중도 퇴사 관리기준 확인",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ycDlpSDdNbGxGT2lkRWdZb3lhMUQ5RW51WUJxc3NqUGlYbEhKRF9zWkRQd1MzS090N0xtZ1NaVXpTMlhvRUk4Y2dYVzZxR1hydFVPQVZNa1pYSG5kZ3gw?oc=5",
+   "source": "자치의정브리핑",
+   "published": "2026-12-20T00:16+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
   {
    "title": "셋째 이상 대학생은 등록금 전액을 지원받는다는데 9구간이면 얼마나 받나요?",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1sWnRzcWJOTmt1SmI2SDhIdFM3cEwtODk1TUpFNklabG5PVk1lUDk0aWVWTzhUc2NRNVJvbF84NUNlSjVnSVdvNUFn?oc=5",
@@ -231,6 +265,13 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAweGxELWkzZHZiM2VSeFg2VWJjYUc2aTFLMkpaVjFMRmNoOGpOYWFsU0JiZ0wxeVlkbUw5ZFhIdVhhak9hUm5tbU5sT1NsQjFqVFRzR2dkeHMxSm5XMGI4NThaYUp1ekd4clhB?oc=5",
    "source": "BBS불교방송",
    "published": "2026-12-18T08:54+09:00",
+   "tags": []
+  },
+  {
+   "title": "시흥 청소년·청년동아리 643개 지원 ‘누적 참여 6만5천명’",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05WGN1aGxVMjN3V08tNDNvQTZBQlowZkdwTjJlaDRIQXlJeEhDbWxSdnNFSm1kMUNvcUctYS1vVzI2TGlBRExxcTl0OEtuUEpFc09QeDFKZG1fMGQ2Y0V3d2JIOFFWR2M?oc=5",
+   "source": "시흥저널",
+   "published": "2026-12-18T07:54+09:00",
    "tags": []
   },
   {
@@ -679,51 +720,6 @@
    "tags": [
     "모집"
    ]
-  },
-  {
-   "title": "영천시장학회, 내년 장학생 937명 선발…10억6320만원 지원",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1czFONkdRZlZQQ0RnNjhGcmJKZU1qZnlrT00zUVZWeTFURHdqT3BJNE1tT1hWWVZ2cTdZZ1ZyVVBya3p0eE52ZnZYbXRob0ZoRV92VmxPZFBZZ1FyZWdpcEhJaUcxN1QxRG5kdUNMdDU?oc=5",
-   "source": "신아일보",
-   "published": "2026-12-16T15:16+09:00",
-   "tags": [
-    "장학금",
-    "지원금",
-    "모집"
-   ]
-  },
-  {
-   "title": "NH농협은행, 대학생봉사단 N돌핀 15기 모집… 전국 126명 선발",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FUXZyZ3JXeVFKTDREMFlsVmllYmdFcFppX3JHTzhaVm41SlFjVm80WExQTG9xMGZrcm1QaEh4QmIweUVqQ0JMMjVvZWtWZnNKWEUyQ0NqbV85V3pjVXMyTi0yUWRsb3ZmTnBUQlJB?oc=5",
-   "source": "S저널",
-   "published": "2026-12-16T15:04+09:00",
-   "tags": [
-    "모집"
-   ]
-  },
-  {
-   "title": "기후동행패스 혜택 확대…따릉이 월 3000원·제대군인 청년 할인 [서울쿡뷰]",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRenotdlRkQU85TVE1SmdxemlGcjhYY04zaW1FLVYyRk9wa2NZYzNKaDhnR0JCVEd2R2RfVEg3WmFvM1dSeEVfaThVYl9oelJzTXZjc2Etcm5DX19Ody1xMXFPdw?oc=5",
-   "source": "쿠키뉴스",
-   "published": "2026-12-16T14:46+09:00",
-   "tags": [
-    "할인"
-   ]
-  },
-  {
-   "title": "기후동행패스로 따릉이 한 달 3000원·제대군인 청년 할인 혜택",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PTlJkaExMZjh1dTNNTDBJY2ZuZVRrUXRLLWJHakliTjNHSUZUYm0zUW40TEpDNXpmakpSSTV2dzhrUnROX25tcGY1c3ZSdF9aVktUdjVrS2xCSnZtWVFUZmw4bjJLLUdXLWUwNC1B?oc=5",
-   "source": "아시아투데이",
-   "published": "2026-12-16T14:43+09:00",
-   "tags": [
-    "할인"
-   ]
-  },
-  {
-   "title": "청년 첫 국민연금 지원 사전신청 10만명 돌파",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CWVhmdHh2SXhjVXJEYzY0NGNTbTBPQkZTSUFKeEdQZnVXUWhMeWtlQnByVDRBTzJZdXpfazRpaHpELWI3ZUVsOXIzN3dxSFV6R3R0akt1bENQcHNWQnZwS2pnMzhiZFNxVFE?oc=5",
-   "source": "뉴스앤넷",
-   "published": "2026-12-16T14:36+09:00",
-   "tags": []
   }
  ]
 }
