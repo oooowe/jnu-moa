@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T17:42:39+09:00",
+ "updated_at": "2026-12-21T00:12:25+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,61 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "2026년 귀속 연말정산 달라진 4대 혜택…주말부부 월세 각각 공제·대학생 알바도 등록금 공제",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuOExtWEhHZVhVdnhmOVZnZzE3MVdwVk9qcE1NRFNHdHM0QU1yMTVtbmNDSWtSV3o4OU1uWDRBaUxBWFJ3ODZuVWNGNUY0R0lYcVQ4SEl3Mll3NUZpRkprMmhrckNFNzZO?oc=5",
+   "source": "CBC뉴스",
+   "published": "2026-12-20T22:19+09:00",
+   "tags": []
+  },
+  {
+   "title": "[한입신문 장학브리핑] 12월 넷째 주 ⑤ 대학 기숙사와 주거비 지원.. 중앙대 21일부터 한양대 1월 4일부터 접수, 창업기숙사 22일 마감",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3dzY3dkx3RGxrX0hNemhYMlF3NzlzbVp4OEVfU1Y5bDc3R0FhTXFuMVVMS2lxY1A1RFB3MC1WNVZsWEdsSlQ1OHFhSWxfbGNlc3dKeDM2U3R0V01qczBSck5INmtyVTlzTHc?oc=5",
+   "source": "한입신문",
+   "published": "2026-12-20T21:33+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
+  {
+   "title": "[한입신문 장학브리핑] 12월 넷째 주 ④ 국가장학금과 국가근로 1차 신청 1월 7일 마감.. 취업 후 상환 학자금대출 채무자신고 12월 31일까지",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xbzlFVzcwX1NLWGozYTFBd0VCZ2NqWEU0Rnlfek42V29ZOUdzT2FpUzY5RnRaT1RGbFB4MG9rQkswcGNWN1p2SUg0RW5wendyQ0FRWjVHaGZEbDRDZHRSeks2amxaTWMtRVE?oc=5",
+   "source": "한입신문",
+   "published": "2026-12-20T20:54+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
+  {
+   "title": "[한입신문 장학브리핑] 12월 넷째 주 ③ 대학생 멘토와 근로장학생 모집.. 성균관대 편입시험 근로, 한양대 국가근로 21일 마감",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvM3A1U3RjVGV5WFpVd1dRa0hWRm9KYUM4WVpXT09zSVFJVGl6TExGcnhFanNkOWVMZk9WNExUbDhkTGl3bHJaX2x1UDVxTkU1REptb1JXVU92MzNpZFZobTBzU09Pc1U4d0E?oc=5",
+   "source": "한입신문",
+   "published": "2026-12-20T20:34+09:00",
+   "tags": [
+    "장학금",
+    "모집"
+   ]
+  },
+  {
+   "title": "[한입신문 장학브리핑] 12월 넷째 주 ② 교외장학금과 대학원 장학금.. 용운 학부 장학생 21일부터 모집, 외국인 유학생 TGL 24일 마감",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lZ29oaFNBVk50aUJHQXRnTU9uZHRuREZ2bFRMTWNWVXF0RzBVNGhmOWEtdWw1UTR5RWNvNnV2ZkFreno4SjlDUk93NU9ZVHlmM3JPRkRuNGxXSm5SYUNTQnBIckRDQXFrakE?oc=5",
+   "source": "한입신문",
+   "published": "2026-12-20T19:58+09:00",
+   "tags": [
+    "장학금",
+    "모집"
+   ]
+  },
+  {
+   "title": "[한입신문 장학브리핑] 12월 넷째 주 ① 대학별 장학금 신청과 추천 일정.. 한국외대 해외연수비 1000만 원 지원",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkTVlpZzEtXzJBd3Blc0VCN040bW16d0ZwbHRBYkotWGtDOWItRkQ5Q19hS29qRDhtV3BpeVJ0NXhYa2N0a1JrWGhWbXlCNmVLSHVXeDdZTW1DTHktWVFhSHhHQjhKZUo5b3c?oc=5",
+   "source": "한입신문",
+   "published": "2026-12-20T19:18+09:00",
+   "tags": [
+    "장학금",
+    "지원금"
+   ]
+  },
   {
    "title": "지역 대학생 국가근로장학사업 첫발",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZWXJIX0dNRzJCWWZPcng3SnN3VmxmLWZGbVB3WnRJS2RiRFl3WS1Mbl9XQ0gzODZycEhCVmdDbE1neHNqelFEcElrWmdYVjk4MlVjTEN5amFHMUhaYk14aGRtWXRDVXAyTnZ6Qw?oc=5",
@@ -661,62 +716,6 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VYWt4S3psUEd0NEh6NTRVR3pKSGdZNVVMdUFjUUhIZkcyek8zYkQtaHREZUpkLVdqNzNoUE55ckVBeWdNSXdiWjhVd0paMWotTDZlR0tEZ0hrbTdNMGs1eHNkRUNlVGxhQ3d3?oc=5",
    "source": "BBS불교방송",
    "published": "2026-12-16T16:23+09:00",
-   "tags": [
-    "모집"
-   ]
-  },
-  {
-   "title": "제주대, 청년 마음건강 지원 앱 개발…내년 초 출시 목표",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KU2ZDSjFfVG9iVlphMmx1d21SZEY0SDZReWM5cGRqOHptc1lBZzc4MHM2d3lWVVp6OHkyMFJTOG9sWWh3Q3ZtNnRiZ1djaHI0bVl4a0VLdG13aC1UY0xOSmVydEZYY1E?oc=5",
-   "source": "제민일보",
-   "published": "2026-12-16T15:50+09:00",
-   "tags": [
-    "제주"
-   ]
-  },
-  {
-   "title": "[서울] 기후동행패스, 따릉이 정기권·제대군인 청년 할인",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54QkhTRFBRREl5ZkZLOHBQeXpOMWVwdlJQQWR0NVo1bkxQRXVtUHlER0c0RlFTMVlNZ05VYTZnY01vMDNpRkJDWEJiT3pRWnJPMkpZa3ZLTWFCczBMSHc?oc=5",
-   "source": "YTN",
-   "published": "2026-12-16T15:46+09:00",
-   "tags": [
-    "할인"
-   ]
-  },
-  {
-   "title": "경주시장학회, 지역 인재 614명에 장학금 10억 5,050만 원 지급",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxZnU2RWd0LVRDa25OWnpCVHdPUU9VbUFINWFFeDN2N3gtazBvR09TZ0tMa19GZWF0UzRfV05fSXUtTnp3SEJUenpsRC1BRVhOWlE?oc=5",
-   "source": "다경뉴스",
-   "published": "2026-12-16T15:39+09:00",
-   "tags": [
-    "장학금",
-    "지원금"
-   ]
-  },
-  {
-   "title": "기후동행패스 이용자, 따릉이 30일 정기권 3000원에 산다고? 제대군인 청년 할인도 확대 🚲",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NOWVkQ1BzYThNeWNzR1hRZUJkV3ZNbWhSNVIwdkYzcDk0YTY4TVpTUjl2dm5pVXVJUkZyb0FNR2xMa1FzVktiVVFjdXp5WWQyMFFn?oc=5",
-   "source": "뉴닉",
-   "published": "2026-12-16T15:35+09:00",
-   "tags": [
-    "할인"
-   ]
-  },
-  {
-   "title": "영천시장학회, 내년 장학금 10억 6천만 원 지원",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUZqVDl4U01OSHBMNGwyZXJSbGRkVkh2RGFLM2FfeFpVN1Vud21FdkRMNXZCaFUxUzFyTEVrRktrOUk0ZGxtWHpYR1RjcDlsLWp3U1ZjSC1IdFhZZElIaTZ5VTBac1MtZ1d6OV9iUEd3TnpWOGtoV3N3U1pLZzZ5UQ?oc=5",
-   "source": "Tbc.co.kr",
-   "published": "2026-12-16T15:21+09:00",
-   "tags": [
-    "장학금",
-    "지원금"
-   ]
-  },
-  {
-   "title": "NH농협은행, 대학생봉사단 'N돌핀' 모집…126명 선발",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE55akhYVnM3YU54Z2pSV2R4Y0JnNW1JcU5pb3NpZGtKeVFmeXB0Z043ejNBcHJ0XzB3Zi13N2RjOFdmbGRVS2ZYc0ZuclV0RW1GbGctSUxoRjE2ekVYMFlGSWxPalplUTNxMC1sTGZ6RjdrVkdUOGhoYtIBeEFVX3lxTE55akhYVnM3YU54Z2pSV2R4Y0JnNW1JcU5pb3NpZGtKeVFmeXB0Z043ejNBcHJ0XzB3Zi13N2RjOFdmbGRVS2ZYc0ZuclV0RW1GbGctSUxoRjE2ekVYMFlGSWxPalplUTNxMC1sTGZ6RjdrVkdUOGhoYg?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-16T15:20+09:00",
    "tags": [
     "모집"
    ]
