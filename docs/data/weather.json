@@ -1,56 +1,58 @@
 {
- "updated_at": "2026-12-21T17:46+09:00",
+ "updated_at": "2026-12-22T03:51+09:00",
  "place": "제주 아라캠퍼스",
  "source": "MET Norway",
  "current": {
-  "temp": 5.1,
-  "wind": 7.7,
-  "humidity": 63,
+  "temp": 2.6,
+  "wind": 2.8,
+  "humidity": 71,
   "code": "partlycloudy_night",
   "icon": "⛅",
   "desc": "구름 조금"
  },
  "daily": [
   {
-   "date": "2026-12-21",
-   "min": 4,
-   "max": 5,
-   "rain_mm": 0.0,
-   "wind_max": 7.7,
-   "code": "partlycloudy_night",
-   "icon": "⛅",
-   "desc": "구름 조금"
-  },
-  {
    "date": "2026-12-22",
-   "min": 1,
+   "min": 2,
    "max": 9,
    "rain_mm": 0.0,
-   "wind_max": 3.5,
+   "wind_max": 4.6,
    "code": "cloudy",
    "icon": "☁️",
    "desc": "흐림"
   },
   {
    "date": "2026-12-23",
-   "min": 4,
+   "min": 3,
    "max": 12,
    "rain_mm": 0.0,
-   "wind_max": 6.7,
-   "code": "partlycloudy_night",
-   "icon": "⛅",
-   "desc": "구름 조금"
+   "wind_max": 6.6,
+   "code": "fog",
+   "icon": "🌫️",
+   "desc": "안개"
   },
   {
    "date": "2026-12-24",
-   "min": 4,
+   "min": 5,
    "max": 10,
    "rain_mm": 0.7,
-   "wind_max": 4.4,
-   "code": "partlycloudy_night",
-   "icon": "⛅",
-   "desc": "구름 조금"
+   "wind_max": 5.5,
+   "code": "fog",
+   "icon": "🌫️",
+   "desc": "안개"
+  },
+  {
+   "date": "2026-12-25",
+   "min": 2,
+   "max": 6,
+   "rain_mm": 8.4,
+   "wind_max": 8.9,
+   "code": "lightrain",
+   "icon": "🌦️",
+   "desc": "약한 비"
   }
  ],
- "alerts": []
+ "alerts": [
+  "🧣 많이 추워요, 따뜻하게"
+ ]
 }
