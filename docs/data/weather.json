@@ -1,42 +1,32 @@
 {
- "updated_at": "2026-12-23T17:42+09:00",
+ "updated_at": "2026-12-24T01:30+09:00",
  "place": "제주 아라캠퍼스",
  "source": "MET Norway",
  "current": {
-  "temp": 9.9,
-  "wind": 4.1,
+  "temp": 8.3,
+  "wind": 2.9,
   "humidity": 90,
-  "code": "cloudy",
-  "icon": "☁️",
-  "desc": "흐림"
+  "code": "lightrain",
+  "icon": "🌦️",
+  "desc": "약한 비"
  },
  "daily": [
-  {
-   "date": "2026-12-23",
-   "min": 8,
-   "max": 10,
-   "rain_mm": 0.1,
-   "wind_max": 4.5,
-   "code": "fog",
-   "icon": "🌫️",
-   "desc": "안개"
-  },
   {
    "date": "2026-12-24",
    "min": 8,
    "max": 11,
-   "rain_mm": 8.1,
-   "wind_max": 9.2,
-   "code": "heavyrain",
-   "icon": "🌧️",
-   "desc": "강한 비"
+   "rain_mm": 2.6,
+   "wind_max": 8.3,
+   "code": "lightrain",
+   "icon": "🌦️",
+   "desc": "약한 비"
   },
   {
    "date": "2026-12-25",
    "min": 2,
-   "max": 11,
-   "rain_mm": 18.7,
-   "wind_max": 14.6,
+   "max": 10,
+   "rain_mm": 21.6,
+   "wind_max": 14.9,
    "code": "lightrainshowers_day",
    "icon": "🌦️",
    "desc": "약한 소나기"
@@ -45,14 +35,24 @@
    "date": "2026-12-26",
    "min": -1,
    "max": 2,
-   "rain_mm": 14.5,
-   "wind_max": 13.5,
+   "rain_mm": 14.7,
+   "wind_max": 14.0,
    "code": "snowshowers_night",
+   "icon": "🌨️",
+   "desc": "눈 소나기"
+  },
+  {
+   "date": "2026-12-27",
+   "min": 0,
+   "max": 2,
+   "rain_mm": 7.3,
+   "wind_max": 8.4,
+   "code": "lightsnowshowers_day",
    "icon": "🌨️",
    "desc": "눈 소나기"
   }
  ],
  "alerts": [
-  "🌂 약한 비 가능성, 접이식 우산 추천"
+  "☔ 우산 챙기세요 (예상 강수 2.6mm)"
  ]
 }
