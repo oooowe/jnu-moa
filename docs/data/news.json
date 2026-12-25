@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T17:54:23+09:00",
+ "updated_at": "2026-12-26T01:29:01+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -15,6 +15,15 @@
    "published": "2026-12-25T13:39+09:00",
    "tags": [
     "지원금"
+   ]
+  },
+  {
+   "title": "코코 고프, HBCU 테니스 선수 2명에 장학금 1만 7천 달러 지원",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fckVvVFc1dXZHUm1UNUQzSFZlNTRucFBkbHc5UHBMMTNEOGRoRFZkM29RRVUtQmVfTlFLLXhqbTR5ZWlDaUVWUzM3QQ?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-25T12:26+09:00",
+   "tags": [
+    "장학금"
    ]
   },
   {
@@ -401,6 +410,16 @@
    ]
   },
   {
+   "title": "영주 ㈜창조조경개발, 영주시 휴천1동에 장학금 200만원 기탁",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlcXV1WXJlS3pZLUJqemtTeGxtUEszSnZQYmU3NU9rUHlOanFVQjZMbzFrcG4xVXJCRGlfeTZnanVFS09ZeWhFN2JldmNMS0YwNjdTemV0T0I?oc=5",
+   "source": "경북신문",
+   "published": "2026-12-23T12:39+09:00",
+   "tags": [
+    "장학금",
+    "지원금"
+   ]
+  },
+  {
    "title": "하나증권, 서울시 미취업 청년 130명 건강검진 지원",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEWnpOd2pmbEpzaklnOTY1THFIZG9URFhwRzdJX0tERmtpTUNQVjNsODYzeUlOdHUyS2M3UXVJRmdWUjh2LUdMd1V4d2hxQlFWTEhXbTJ4aV9Pd0FPaEY4S2VoMnY?oc=5",
    "source": "인더뉴스",
@@ -449,6 +468,16 @@
    "published": "2026-12-23T11:11+09:00",
    "tags": [
     "모집"
+   ]
+  },
+  {
+   "title": "대전 동구, 차세대 인재 40명에 장학증서 수여… 1인당 100만원 지원",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ndERsLXVsdHh3d1dvcDZQelJaZUVFQUVDQTRRSm4yOTZQWmR3a0FRRjk2c3U0eTdqSXpHajJrcDE1RnNMOGhKTGV1NU1RdEh3RFkxWFhWWGxDa1Fp?oc=5",
+   "source": "피디언뉴스",
+   "published": "2026-12-23T11:10+09:00",
+   "tags": [
+    "장학금",
+    "지원금"
    ]
   },
   {
@@ -683,34 +712,6 @@
    "published": "2026-12-22T14:14+09:00",
    "tags": [
     "지원금"
-   ]
-  },
-  {
-   "title": "쿠팡, 순직·공상 소방공무원 자녀에 장학금 1억 5000만 원 지원",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XOGdtcmxuWXpBdzIzYUFYSU5CT29mcXYta1FYWFg2dFJUTTFVVWthMTFQV3JHV0EzSnlIUmw3ZFBsdmF0cXFRbGRyVVVmRkc5b0I1QnB1NnB0R2pycGRCZ2E4N205ZDdiUlpV?oc=5",
-   "source": "테크홀릭",
-   "published": "2026-12-22T13:30+09:00",
-   "tags": [
-    "장학금",
-    "지원금"
-   ]
-  },
-  {
-   "title": "[뉴스] 국가장학금 지원 구간 ‘10→5단계’로 개편, 우정장학도 개편 진행 중",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtX19qVUZMOGlVSEVoZFF2RXhmV2dHUXFiUUtMYXJVZ2twMFFQZWNUeUFqdGY3b0ttN0hXeXFNUk5yWFp6Q0VPeGlQSkttSVZpM0ZUdlRRREtRQzhFNnNISWkzT3Y5LWI4VjNJT3hDRFlWN3N5UFE?oc=5",
-   "source": "경희대학교 미디어센터",
-   "published": "2026-12-22T12:44+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "NH농협은행, 연 2% 파킹통장 출시…우리금융·제주은행 청년 자립 지원",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Ka2hjZThzNV8wemhwQzlwXy1VRlJlNTQ3R0Q1Z3FmQVNfMzFzNkYwUUh5b0NtTTBZMUVyQ3NPaXhKT3JOWmlNajlMcHJaM1NtU0oweTRkRnU5eTFmWFBQT9IBb0FVX3lxTE9IVC1FN2ZNb3g0eE1mR1I4eHJtdmtpLVE2bWJDTHczSXE0MGloVVZoOWROYmk2WVhyYkRMWVRad2M4TVBrWGZoZDdqN2ktcW1LbTBDcE5MZXA0cWNUQlNSUk1USTBXbE1iaXBCVm1CSQ?oc=5",
-   "source": "토요경제",
-   "published": "2026-12-22T11:04+09:00",
-   "tags": [
-    "제주"
    ]
   }
  ]
