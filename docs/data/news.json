@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T17:32:16+09:00",
+ "updated_at": "2026-12-27T00:14:04+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,52 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "제주 청년, 세계 외교 현장으로…재외공관 파견 참여자 모집",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xdy1vR2V5UGsyR2plWkVaME5jcEx6aDgydGFtb0RpM2hsTUdPSXYza3lqcmR1YmpHMVlDYmVUUFMwUmFQanl2WUtwT19yYzhRMjdPR1o0WFVMT0FfTHpEOXNtVC12MjVt?oc=5",
+   "source": "제주환경일보",
+   "published": "2026-12-27T00:00+09:00",
+   "tags": [
+    "제주",
+    "모집"
+   ]
+  },
+  {
+   "title": "과천시의회, 제주 정책현장 3곳 방문… 청년일자리 지원 모델 모색",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tUXc1ZXFUSEtYUDFYdENzMVhwNUM5T1UwOHpnWEpNRmZIenBPSnF2OGRqcVZkM3JnSThNT2JqVWJESXpQcDYzcGhLZ1ZMUWU1Q2pUY2VLd0U3UjI2V3pZUzNGTmlUalJiMHc?oc=5",
+   "source": "천지일보",
+   "published": "2026-12-26T21:46+09:00",
+   "tags": [
+    "제주"
+   ]
+  },
+  {
+   "title": "중소기업 청년 소득세 감면 신청 방법, 연 200만원 한도와 경정청구 절차",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCNGdkdXZjaTA5b1Mzc0Z3WnZRb0RGSkFpck90dzZwUXlESnIxTWtMOXViWEItSEs0WUdWNjFUX1RoTWpWQ1dPazRlUi1xM3FRYnk5V1NXdjB4VXpnaXhWQkNkMm1VVnRoLVJV?oc=5",
+   "source": "https://www.diarypoint.com/",
+   "published": "2026-12-26T19:00+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
+  {
+   "title": "2026 청년창업지원금 신청자격 조건 및 나이 총정리",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6aGc2cEZ4ZnA2TU1fV1AxSGJPS0JxamFDM3QzRjZIT19WTDRSNDMybHJYdTd6dlhjSEU2LVc5TDY2STExS0hDSVo4WQ?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-26T18:44+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
+  {
+   "title": "서울시 청년 AI 성장권 신청: 청년 50만 명에게 고성능 AI 이용권 1년간 무료로 지원해요 🤖",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZnRVWF9YTlpoSS1IbDVzQ0ZlRXBSR1RjUE14bkZhR3M0QVRsV19VSjBDUUhXUHlnUVZRcUpvYm84WGZIUkdCVmg4aHRETXBlWkg3dHZB?oc=5",
+   "source": "뉴닉",
+   "published": "2026-12-26T15:00+09:00",
+   "tags": [
+    "할인"
+   ]
+  },
   {
    "title": "청년농 지원받아 대마 156주 재배한 2명, 징역형",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03NWZUQkJqdHZYZl9ya2ZYNE0tNnlqN0x0Q0xWdzV5RXg1cjdaTTh1ZFBVZDljQkdXNDZFOUpwSW9iQ1NVNHc0WUJnMA?oc=5",
@@ -249,6 +295,15 @@
    "source": "퍼블릭뉴스통신",
    "published": "2026-12-23T18:06+09:00",
    "tags": []
+  },
+  {
+   "title": "초록우산·퍼시스그룹, 자립준비청년 54명에 ‘첫 가구’…주거환경 개선에 1억원 지원",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94VDFtRlNNek9sVXhkYlRJZ0ppdVdGSGFSV093NnZsVzQ4M1RKQ2xHRUl4akU1eWRRbmpkSmQ0dWFwVnhKeExXQUw2OFpyZ1RiZ1J2NjRkckNEOUxyWjNDS0VkZ0J5Tnhx?oc=5",
+   "source": "한국NGO신문",
+   "published": "2026-12-23T17:44+09:00",
+   "tags": [
+    "지원금"
+   ]
   },
   {
    "title": "쿠팡, 독립유공자 후손 50명에 장학근 총 1억 원 지원",
@@ -642,64 +697,6 @@
    "published": "2026-12-22T23:02+09:00",
    "tags": [
     "지원금"
-   ]
-  },
-  {
-   "title": "[청소년뉴스] 삼양그룹 수당재단, 가족돌봄청소년 지원 장학금 4억 5,000만원으로 확대 外",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45TnRqdi1DbnVJZkpDME5fLXdodW9FWHZDbTNVbF81TVQ5dEpPWGZ4X0JJNG5yLTVfQUw0S1lIMmNCS2gtVk9nVnJKTWtPV0l1UkVMZU9Rd1JxUF9kVDc0M2Y4QXozZ3NtalJTag?oc=5",
-   "source": "베이비뉴스",
-   "published": "2026-12-22T22:27+09:00",
-   "tags": [
-    "장학금",
-    "지원금"
-   ]
-  },
-  {
-   "title": "‘수료 장학금 100만원’ 제주 콘텐츠 AI 부트캠프 교육생 모집",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QVlQwdF9oQ0VZbDktOG1YcHI3TUtzMlF4Zjd4OFVWNE9qSjZuRHQ2MERtcWVCVU1EVldrNG15YjlkQ1lXVVJiT0hDU2c5RVVHNjg3VllRRGZ3bUttcThud3hEbjhhSDRuNDZ6Zg?oc=5",
-   "source": "일간제주",
-   "published": "2026-12-22T19:27+09:00",
-   "tags": [
-    "제주",
-    "장학금",
-    "지원금",
-    "모집"
-   ]
-  },
-  {
-   "title": "제주 고립·은둔 청년 지원사업 성인지적 접근 제안",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCRXFVRHByM0t0ZGpqdzZHZGdaY2hhbEI1SjBrd2ZzczFWR2k0VlNHbHJSTi1fVFFEcHVCeGxJUHV6RnQzZ2tkWEUtZzhhYWE4U01jcUU0WnNmdXdDaWJpd1M3RzZ0SWh3QVZwMA?oc=5",
-   "source": "제주매일",
-   "published": "2026-12-22T18:09+09:00",
-   "tags": [
-    "제주"
-   ]
-  },
-  {
-   "title": "[주목 e-인재육성] Since 1939, 한국 민간 장학 87년사…‘인재보국’에서 ‘지역·ESG 상생’으로",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YRG5OR0t0dDUwUzhhTVVPdlJGZ1AxZmt6LXMzdFZmcERGcy1XS2xaZnduMVgwN25TSEplU3d6Y0xSYndtTmM2RDR3SGVsNUJXakVjcmJ2MDJvUW15dWllYW1BbWVWMEpzaHBMbDVR?oc=5",
-   "source": "이코노미톡뉴스",
-   "published": "2026-12-22T17:56+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "제주여성가족연구원, 고립‧은둔 청년 지원사업 현황 성인지적 지원방안",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvaC1ublFyMzBRdURmYWRTb1I2bFphZGZqcGMxRjhNUk1kVGt5SjF2aDNIRG43dEktdHpuLUVVeFRPaVc1ZTV3QTNDRldiWE1MNWRQMm9vOXhMdG0waDY4eVNzZDA2V2RX?oc=5",
-   "source": "제주환경일보",
-   "published": "2026-12-22T17:28+09:00",
-   "tags": [
-    "제주"
-   ]
-  },
-  {
-   "title": "챗GPT 학생 할인: 2026년 합법적으로 저렴하게 이용하는 방법",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Yc2RKUm80bWxUYkplTjNYNi1yUzlJYzRRZDkxSG5lZXZIVkxnQlhwOEg1dXB2THBNbllpMndSdTdSVnVPaDFudHZrNGdmZDVjVDZWc01OV2tyUXpLZ3Y3NjVVZEQ0Zw?oc=5",
-   "source": "GamsGo",
-   "published": "2026-12-22T17:00+09:00",
-   "tags": [
-    "할인"
    ]
   }
  ]
