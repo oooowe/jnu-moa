@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T01:29:01+09:00",
+ "updated_at": "2026-12-26T10:42:20+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,13 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "청년농 지원받아 대마 156주 재배한 2명, 징역형",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03NWZUQkJqdHZYZl9ya2ZYNE0tNnlqN0x0Q0xWdzV5RXg1cjdaTTh1ZFBVZDljQkdXNDZFOUpwSW9iQ1NVNHc0WUJnMA?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-25T15:10+09:00",
+   "tags": []
+  },
   {
    "title": "정부 지원금 받아 지하벙커에서 대마 재배한 '청년농업인'",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qYmZab1Q2Z29CbGpMVkkxNmY1emhWMHpvMzM4UUh1YjlsZm1VY1A0TG03cDBmdVhsUEJvUnBSU2V2dVVCNUdSdl9BVWxUaXZob0JfSWcxamltVGljVkRqTHdR?oc=5",
@@ -107,6 +114,15 @@
    ]
   },
   {
+   "title": "무림SP, 우수 패키지 디자인한 대학생에 장학금 전달",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WNko0SGFFbUVaNVJBZGpoMWxqMTc2REl6NktfMVRPY0VzYmNnZVFHZ0JaOFVmZnhzNy1JS2hzZTZnaTBkeFRtS1EtNkJMdWdMTFVndTFB?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-24T15:16+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
+  {
    "title": "도로공사·고속도로장학재단, 장학금 8억5600만원 전달",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02RU1lczFCQkgyb0dOcGlhSTNVM05CbWVmaUY4XzFUdWVNZFBoNTJKRXIwOFJWOC14RVJIWmpXS1F1bmE3ZFpQN3FvVTF6ckYtZWlPUnhIYWtsZw?oc=5",
    "source": "파이낸셜뉴스",
@@ -134,6 +150,13 @@
    "tags": [
     "장학금"
    ]
+  },
+  {
+   "title": "퍼시스그룹, 자립준비청년 홀로서기 지원 공로로 서울시장 표창",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBaHFTZDJ0X24wNUNNdVNZWUlqUlR0TFZsR3JEM0F4Y0hiblFYbkpLaGdDZHJMY09RMG9wTDcyM3VPUXN1RW5mblVMQ0FyaDJ4Z0tPQ2s3SnVpU1R3bFo1dHY0UHg4UHFJanVj0gFvQVVfeXFMT3gyMXc1alRRTXZGaml5cDU0UzJRcTc2T05kMTN0VjlFUHhrRlJtZkZ0U19LWmtSQzRSNC1pczBIdlpueEFGVGtLNzV1ZTNXNXp6RjQ2U2VVUjlVbHFBWnk5UmJWUWoyQ3Z3bEQ2VXpz?oc=5",
+   "source": "연합투데이",
+   "published": "2026-12-24T12:01+09:00",
+   "tags": []
   },
   {
    "title": "백곡장학회, 장학생 12명에 총 850만 원 장학금 지원",
@@ -524,6 +547,13 @@
    "tags": []
   },
   {
+   "title": "남양유업, 가족돌봄청년 30명에 겨울나기 물품 지원",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQeHRDZXFySHVUT0QyRnlNbHVhbFg2aUFPeVE1TXVlcnZFT2hWU1NMSnp0dGZfT1RPV05Ub0JuUi05ZU54VWVuR0kwXzM2SHVOXzlPRE00dE5xSTNTNkE0YXllWW84NE0wdFFMLV9Rb204QnFERFZwLWNTVjJiS2dQbHJwWFlRWUVleTZWS0dkT29odHQwLVZmYm5KUjh1TC1XbDc2eVJDbGt5YmF2UnBhdGRCeG43aWdoYjRRUHNvMllsNTRLbHRoX2VKbU9vVGtuUldId0I5QVlwUlBRODkyMl81YUVMYzcwVW44Z3Q0dkxiZWVhTXJZTHF0WUlpb19wY016M2s0N29kaHFNNFo4QTdLa0pJVTNS?oc=5",
+   "source": "데일리안",
+   "published": "2026-12-23T09:06+09:00",
+   "tags": []
+  },
+  {
    "title": "한투운용 대학생 서포터즈 2기, 활동 마무리...우수 활동자 상금·서류전형 면제 혜택",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02UXd4M254OU9va0tqZGFBOWdSa0VBSUcwV3dKbUtXM0t4ck5ONTRnWFdsamFzTnpPU3JfZzg3Tmc4SzdWVnBtSXZpemU1S09feGJRNkN0WjhYSUtpRDlqR0Uwb1BMZkNNd2fSAW5BVV95cUxNYmFrMFg4eEo5N1pQZVBYRzZYQlIxS05seXk5ODhuWWN4VmV0T3NQcy1yaW1lTnF5cDhpd3YwVXNSZFlLRDcyVVY1ZWZ2alN2MXFXUTRfSW41OUEtajFoX1h6Y1JBT3RVVi1ERjU0UQ?oc=5",
    "source": "파이낸셜투데이",
@@ -676,42 +706,6 @@
    "published": "2026-12-22T15:08+09:00",
    "tags": [
     "장학금"
-   ]
-  },
-  {
-   "title": "공주 고교·대학생 85명에 ‘장학금 1억 원’…하루 새 기탁금도 1220만 원",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDUGZucmxaQUF0RktiMUNYelVhSWNxOUFXVGp1NlJaN3Z5ODVPNDNoZnJtMl9FdE12MFlVYWcxSXZTR3dGRnp2N1lRTkRreGtJWW9KZGlacGhmOHNvNmVrZmpTdG4zcklF?oc=5",
-   "source": "녹색경제신문",
-   "published": "2026-12-22T14:46+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "[은행·카드] KB금융, 오픈AI와 협력 논의…하나금융티아이 AI 통합 플랫폼 개발·KB국민카드 마카오 여행 혜택·제주은행 청년 실무교육",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9obEF3MUhmc2VVU1ZvYXFnWGRkVjBCYzF1eHR1a3RoQ1ZWSmFYUjJ4V2RtZTFVVE43MmxPMmVPUGZDaFl5WFowUmx3bm9JX1A0RkRlZ0ZtSDdhSFdhX3Q5cDdMdURwb3dyWHlWQW94TFZNZw?oc=5",
-   "source": "웹이코노미",
-   "published": "2026-12-22T14:38+09:00",
-   "tags": [
-    "제주"
-   ]
-  },
-  {
-   "title": "속초 청소년 꿈·도전 응원⋯귀뚜라미문화재단, 장학금 1억원 쾌척",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1icTI5dEtHLUlkekwyYi1MaTJLLU5LQ0ZoT18xdC1UbUNNX2V0ZHRtSlg2LXRyblJVWkVkUHF1UTBRc3VxX0NjSmVoMWhmYU1VcTZVeC1ScDB4aEE?oc=5",
-   "source": "강원일보",
-   "published": "2026-12-22T14:16+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "월 230만원 받고 ‘첫 경력’ 쌓는다…대학생 6만명 현장실습 지원",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTZnVKUk5ubVRDUnh0bnViSThEVEhZRllyMkloWEZrTkV3YnJSbHRaSnhUczdTSUxONGFnbWhfQ0EyTkc5Q0FDQTl6SWNNazlLRUhPRktwaWpRdw?oc=5",
-   "source": "농민신문",
-   "published": "2026-12-22T14:14+09:00",
-   "tags": [
-    "지원금"
    ]
   }
  ]
