@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T01:56:10+09:00",
+ "updated_at": "2026-12-28T10:38:24+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,13 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "대학생 첫경력 프로젝트 월 230만 원 안팎…신청 대상·방법은?",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42czNCZzN5Nl9wMkFDN2tuaEhGU04wWURCZGVTR2FDTTQwM0NSaHBhNkVoNEFEN3pnRDFxUjAyUzExd1hpcm5LSkNSdkxFNjRaZGxHRWxZWFNRVkVTc09WdzdTamZSSUHSAWtBVV95cUxNMWVWNXluUndwLXlRc2FFUFB3cjBnaHpYNW94US1XalROT0pkeHVRaFhDR08yVjBhaTRFYm5fOTdtQlh0U0tWUFZTWXZFc0xtSDNtNkVJdFNmS2lqRHZUNVBDWWJsNldweEZrdw?oc=5",
+   "source": "창원특례신문",
+   "published": "2026-12-28T06:25+09:00",
+   "tags": []
+  },
   {
    "title": "경기도, 2027년 청년·복지·교통 지원 확대…로컬푸드 할인도 추진",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LU0JlbUNwcUdQeFJqVHRZdEg0UkppLTRlcjlTOFRMNGpsalVMR21QOUpWTVBkU0xOMlppazQtUXdNempBNFlvSDg5dW1YU3Q4Q3NVOVR5WkprS0M4dXo2V0l5Zw?oc=5",
@@ -119,6 +126,17 @@
    "published": "2026-12-27T10:36+09:00",
    "tags": [
     "지원금"
+   ]
+  },
+  {
+   "title": "구미시장학교육재단, 13개 부문 장학생 443명 선발…장학금 5억 5,900만원 지원",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2ZkFDWkhfVFAzRVB3UTdoRFVJTXl0NkhKSm5EV1pxbXMxRzlyY2VpckxnVy1tX2hZelI2NzFaTjBGZGxvQTZqZi13MEs0TmJ0?oc=5",
+   "source": "뉴스미터",
+   "published": "2026-12-27T07:50+09:00",
+   "tags": [
+    "장학금",
+    "지원금",
+    "모집"
    ]
   },
   {
@@ -260,6 +278,13 @@
    "tags": [
     "장학금"
    ]
+  },
+  {
+   "title": "강원도 ‘청년 재가 중증장애인을 위한 자산형성지원 사업’ 살펴보기",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UX0V1UEYydmV3emY0TnRjNU5hWmI3N082dGdnRERxS3ZOVlduVi1DeUhvQXo4UF9iaVBKOHUzUWNiNkNJRUVrcTRQUjBvUVlURndXUWhqNzRMcDlETmtXbzZJaU5RMkpGTnlEeHpn0gFyQVVfeXFMT2FWWjBBcGdQODd5bXdXcDdtd3pIVWNrekx2OHd0U3ZhZVlDT3NqNFVrWTJHaTVxZzY0UEJIQU5jMDJvUDhhd0lOSU5KRnNGekpaUVdqOWtWV2xpdGZsaWo0aFlLTmpOYzVpcGppQ1hqUFJ3?oc=5",
+   "source": "에이블뉴스",
+   "published": "2026-12-24T17:44+09:00",
+   "tags": []
   },
   {
    "title": "재외동포청, 국내 체류 동포 청년 호텔서비스 취업교육 모집…2027년 1월 3일까지 접수",
@@ -518,6 +543,13 @@
    "tags": []
   },
   {
+   "title": "청년정착 지원 위한 맞춤형 주거지원정책 눈길",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iZ3F0TXo1anI2RU4zZ19RWFRaLXFRaEd3YXVZdlVsc3FuOG04UlJTQ0NxZkZnaFB2SDhKNmZHZWdzTTJrazRpekFvNFFOQU5ybFB3NzZmYWxQS1VtTFdOZ05JWWZwZWp10gFsQVVfeXFMTU9EY3llLVl2TEVVVXlHSzluY1dTUGJsaWc5NUNxZ2lRNk5LYXpnRFpyUk5LNkIzcTEzeW1FdlpMN0c1Uk1OSUxGMUVVbU5IVW0xNjlMOVY3RDdPdnFMdW5tRkpVRDVKem0tT01Q?oc=5",
+   "source": "광양만신문",
+   "published": "2026-12-23T17:00+09:00",
+   "tags": []
+  },
+  {
    "title": "“지원금 더준다” 청년미래적금 뭐길래",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zNEdmQmh3TlJ1WFAwRURneEpqSlNTOGhUMDZfeXZqLWhIeU9ScEt2Q1JtdFN4UWM0QTBYTGZiejJ3Q3dYNklDWFhGOUN2enZIczloMDJEYnByMVJ1XzVFQzcwSWQxaWMydS1FMQ?oc=5",
    "source": "한경매거진",
@@ -677,45 +709,6 @@
    "published": "2026-12-23T14:09+09:00",
    "tags": [
     "모집"
-   ]
-  },
-  {
-   "title": "청년월세 지원 월 소득 274만원까지 확대, 내년 상반기 모집…월급 250만원 사회초년생도 월 20만원 받는다",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13QVpLamhFaEsyR1ZmQl9xUGhBM18weW5TaHRVMGVtdzhsUGFGc3llaXRVb2l2Z3U5TUp1WjhmMUwyLUo5aHdHZGlabTFFYTVEOGhOVE1JU0V3RmYzSW45Z2drb0JJOEdDbC15QWJmOUNpNms?oc=5",
-   "source": "경제시그널",
-   "published": "2026-12-23T14:00+09:00",
-   "tags": [
-    "지원금",
-    "모집"
-   ]
-  },
-  {
-   "title": "쿠팡, 독립유공자 후손 50명 학업 지원…광복회와 장학사업 추진",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yVV9td3JOeDlybVdRVUk3X0wycXg2MnBBcUpTN1NaaWdZTVVqcXV1SjlwZy1fX1hKQV9zdDdvLUtjd28xdVB0al9GMmg1Sk9fdDZ0WEIwcGNnT0ZjRGw0cEhXRTA?oc=5",
-   "source": "열린뉴스통신",
-   "published": "2026-12-23T13:58+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "과천농협 “학생 응원 뜻깊어”…장학기금 5천만원",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qQ292WkR5Y3RZZmlZZ0FzYVl5SmpIRWJTLWJqcHpFTGZEMUdpLWVibWZ2b2FMNDlhREE1bXpCN3pSbzJZb0xVUUxFTQ?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-23T13:48+09:00",
-   "tags": [
-    "장학금",
-    "지원금"
-   ]
-  },
-  {
-   "title": "영주 ㈜창조조경개발, 영주시 휴천1동에 장학금 200만원 기탁",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlcXV1WXJlS3pZLUJqemtTeGxtUEszSnZQYmU3NU9rUHlOanFVQjZMbzFrcG4xVXJCRGlfeTZnanVFS09ZeWhFN2JldmNMS0YwNjdTemV0T0I?oc=5",
-   "source": "경북신문",
-   "published": "2026-12-23T12:39+09:00",
-   "tags": [
-    "장학금",
-    "지원금"
    ]
   }
  ]
