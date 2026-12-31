@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T01:29:25+09:00",
+ "updated_at": "2026-12-31T12:01:05+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,38 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "올해부터 청년농 부부에 각각 영농정착지원금 지급",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ibmRwQWZHZEFJSmlua0pSSk9wOFZrZGZrdFFfVVZLbDFZamdtRmhzZFNKMXpxMVFpb19hSHV4dUdqbXdWNGRjNTNfNW1kRDE1Q1pPR3lsT0lGX1F6TFFfZ1ZMc2oyMTNTd245Uw?oc=5",
+   "source": "농업인신문",
+   "published": "2026-12-31T10:20+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
+  {
+   "title": "새해 지방 국립대 1학년 등록금 ‘0원’…대학생 ‘경력 쌓기’ 지원도",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQajFGV3gyREVSSzFwM1BzZTU4cDdNNFdZRnA4clRYblR3bU03dTBoOWxkUUk1TXI0UVVGTHMzdDRqTXhCUUpQRWRNU0w2R1E4REd4VDE2Q3BadXdNaEttOTF4YnF6a25CQU53WFdQdlZJZ0tYQldjZzFvT3BoZUdvNg?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-31T10:00+09:00",
+   "tags": []
+  },
+  {
+   "title": "2027년 새해부터 고성 대학생 3·4학년 등록금 전액 지원!",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81bS1meFlpcFAtMzRSeXNUVlhMcDM2ejhaQWxsVFNWaTFCYWl5WEpLeXhfbXBpMmZHRjV5eUg4WWhiLVpHLWZiRzRlYjdNUC0wX2UwTi1POTdvcjZNa2hHZVQ0eUd3TmUw?oc=5",
+   "source": "고성미래신문",
+   "published": "2026-12-31T09:46+09:00",
+   "tags": []
+  },
+  {
+   "title": "부천, 2027년부터 생활지원 확 바뀐다 … 혼인지원금 100만 원·청년 주거지원 확대",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SNXZqaHhNRXd0Q3V5R3N1QjVOUDViWnpjZUEybzc2MkhjVTgxVm92cWMtcEFremg5ekEtYVNNVUhOajBtWUxxc2RFS3o2eFMxX1MtRTcwRm5HMU9nRTlvVmYwZ0NRbFlRb3c?oc=5",
+   "source": "부천포커스",
+   "published": "2026-12-31T08:02+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
   {
    "title": "경남 고성군, 내년부터 대학생 등록금 전액 지원···3·4학년 우선 시행 후 2028년 전 학년 확대",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQM2FPYzVEN2FPSC1PeVk4UnBtN3owZ1R5S04tNWxXU0xiYi1OWDdjWmY0c0hqY3hiX3JsTVpjTmtWZWR1djEzanRWNVozMmxDang2Rg?oc=5",
@@ -62,6 +94,23 @@
    "published": "2026-12-30T17:00+09:00",
    "tags": [
     "장학금"
+   ]
+  },
+  {
+   "title": "고성군 대학생 등록금 새해부터 전액 지원",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VVFhPWjV6T2tzNE5ITy1hZXVKUno1ZFFXcDV2aFRkZEtjT2dVU25Qa0tLY1lURWhTSEVlc29ISjFyQUpLczhrQkEzdGc3UmdWWXFManduTFBmLTlPdVNFQkFBeWh4OUYwb05qbDNB?oc=5",
+   "source": "폴리뉴스 Polinews",
+   "published": "2026-12-30T16:36+09:00",
+   "tags": []
+  },
+  {
+   "title": "IBK저축은행, 지역 대학생 꿈 응원…'행복장학금' 500만원 전달",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEd1J2TTcwcVp0ZEZnMTR0WEQ5RUR5TFBFZ2NfcHdpdlpXNTh3UlF1UmJpVkxwRGNkVVROalJvYmU0V2tlTHdyTXM3T1UwT2lERGpSVnhET1gtVlhXMWJ2VWRFbDg?oc=5",
+   "source": "매일일보",
+   "published": "2026-12-30T14:51+09:00",
+   "tags": [
+    "장학금",
+    "지원금"
    ]
   },
   {
@@ -641,60 +690,6 @@
    "tags": [
     "장학금",
     "모집"
-   ]
-  },
-  {
-   "title": "iM뱅크, '2027년 iM대학생홍보대사' 모집",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sQzV0Zmd5d19GYXV0Sy1BenlkeDgxWW1sTXZ3X3IwZTBQNGhDTHp4M3FIbUN0dTJzYkpfa0QxS2NWb2Y0MW03dVU3Sm8zXzQzdjhCRF9iUzk1Sk5NUWNDdF9jNGtYRVZwZ0o0eGRJQWE2R3Jl?oc=5",
-   "source": "아시아뉴스통신",
-   "published": "2026-12-28T15:34+09:00",
-   "tags": [
-    "모집"
-   ]
-  },
-  {
-   "title": "청년농 부부 정착지원금 각각 월 110만원 받는다",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTNFVPd3Q2UGhDQno0YklsN3Z1R283UGpwMENMNWFQZExXSDYzTlVXQm5IOXNNUy1UeFJLQXljWU9Hb1FWb3JSMlVFYw?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-28T15:26+09:00",
-   "tags": [
-    "지원금"
-   ]
-  },
-  {
-   "title": "미래에셋박현주재단, 대학생 해외교환 장학금 최대 850만원 지원…누적 8441명",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uRlhpQmtDS1Nyb2FueVBlVFhfWTNDQzNfb1ROZW1jeXRsc01MdU9tUkVkS2tGTkFTQVpqRGhaZlc2cWYxMGVxVWRubklZYlJ2alliRDY4WWJSN3JKVEk0WUF2dXlmdw?oc=5",
-   "source": "열린뉴스통신",
-   "published": "2026-12-28T15:25+09:00",
-   "tags": [
-    "장학금",
-    "지원금"
-   ]
-  },
-  {
-   "title": "구미시장학교육재단, 443명에 5억 5,900만원 지원",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmUXZobEVPcVJic0NCUEtuTEZWYVVlZlFadkd4c0ZjOXprNmN3WDlpdTNqZEs5MldlQS1BVm80ZEtQellzREczOS1kMVpad1BwVURFVnhvVWI5eHFCVnhYS1Y5VkxnSUFvUWNqb0JXNkhNX2RyaHRqd1A5NVJ6ODQ?oc=5",
-   "source": "경북문화신문",
-   "published": "2026-12-28T15:18+09:00",
-   "tags": [
-    "장학금",
-    "지원금"
-   ]
-  },
-  {
-   "title": "청년농 질적 성장 돕는다… 예비농 교육 신설·부부 별도 지원",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XblNqbnJrazFyMFlCQmtvZXoxbTNIYVdyUFJuOWNzX21wdnhSc1d2SmVIakZxRkFtNzdsQ0N4eF9RQnJ4NktSR01wdzVnd0t5VFJrcC1Rd0Vrdkt3WTlONTl5Y2xVUVRCNk9XVWlma9IBc0FVX3lxTE9BcmZWMTdBaWV0R2dGMXhUNTN0dTRLcy1pUmRlbXB1VWVIb3FuV01aY1YwTzNpdEZrWFF3N3NJR01BdzFkbmhpZEQ2TFZmZU5MZU43SlA1QjkwMEtRY3dvODlmVTBXcV9WSUNrNGxCZ1RRUGc?oc=5",
-   "source": "대전일보",
-   "published": "2026-12-28T15:17+09:00",
-   "tags": []
-  },
-  {
-   "title": "독립 영농 부부 청년농, 2027년부터 각각 지원금·융자",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15YnBRbGJ6T0kyZzdkbnBmcHliQk5OZlk0ZW81Z19ZVTZveEV2X0V5TEJ5RzF3b1hKQmRDVkJwNjZlbE40OHYxR0Exaw?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-28T14:59+09:00",
-   "tags": [
-    "지원금"
    ]
   }
  ]
