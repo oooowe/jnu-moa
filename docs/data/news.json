@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T19:37:34+09:00",
+ "updated_at": "2027-01-01T03:12:11+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -9,12 +9,37 @@
  ],
  "items": [
   {
+   "title": "[27년 달라지는 경제제도③] 월세 세액공제 한도 1400만원…청년 전세보증금 최대 2억4000만원 지원",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44dFlLRXh2aWxBWTZid0hmM3NQQWs2SkYxdmJpZEdvVnNfMExPVXhpVHJjUVQwZmVENFBwNzJobThaMUthVFNJZXJ6eGU3S3JXc3Q1THI5Vy03UDRhUVloOUlsTms?oc=5",
+   "source": "인더뉴스",
+   "published": "2027-01-01T00:03+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
+  {
    "title": "홍유표 대전 서구 일자리청년과장, 고유가 피해지원금 집행 공로 대통령표창",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YVnpSclBVQjRVempNY3VzTDNBLVNfd3VXemF3RmZVMHhHcU85UlQzcEg5OFJZZDlZNGVMend3eTd1dkZ0OGR3X1N3RHQtZGJFTGpoa2xQWTRNS0VWZHM1YzNrQWZXcURpVHRocg?oc=5",
    "source": "뉴스인뉴스",
    "published": "2026-12-31T18:15+09:00",
    "tags": [
     "지원금"
+   ]
+  },
+  {
+   "title": "새해부터 청년·서민 지원 확 바뀐다…달라지는 정책 350건 공개",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE10ckE0Y08tdGxXZDZaM25Dc1dlVWZaSjhaNTJsakJ1YjRTTWgwbDYtOVFGN0FtOG4tSkRr?oc=5",
+   "source": "식약일보",
+   "published": "2026-12-31T14:19+09:00",
+   "tags": []
+  },
+  {
+   "title": "[정부지원사업] 고용노동부, 청년 AI 첫 일자리 경력지원 참여기업 모집… 1월 21일까지 신청",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HMWlxandZZ1libDIxWjZuMm9IbHgtbFdWTGRwLVdIMWhKYVg1bjVLS0NEZGZBR3g3QUFOR0xqczNPdTZsem5hTXlKTzBiSWY3R0xsb0dmRkRVX0JBVTFiLWNRTEUwektNZThWWkdmaUx4Z3otclE?oc=5",
+   "source": "CEO Economy",
+   "published": "2026-12-31T13:24+09:00",
+   "tags": [
+    "모집"
    ]
   },
   {
@@ -66,12 +91,28 @@
    ]
   },
   {
+   "title": "[광양시의회] 이기연 의장, 산업 전환·청년 정착 지원 ‘시민 중심 의정활동’",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxUEtWNF81VnpOdUp1dDNMT1lldVMtX2czNVdMU3BTY1lxSjc4dFo3WlBVVVJvMlF6eUgyLUdrU3pJajVLUnlJVm9tWWVOWER1NzZXZGs0WVU4ZllSZVVZcl8wZmJiaXMxYnkycXIxX1FHN2_SAXdBVV95cUxQSTN3a00ydTV5QjBKRDJDVi03WEJ2ZEhBYUN2R0VRLWswWC0xOXlLcW1pbjJPNnpndGJvUEYySzBmUVBFRmwxSGZDelhYZ2YwTWNiTGFyTGNPbU91MDIxN1BUcjdSWVpwaXVnUTJFV2pFeXhRcW40VQ?oc=5",
+   "source": "뉴스프리존",
+   "published": "2026-12-31T08:25+09:00",
+   "tags": []
+  },
+  {
    "title": "부천, 2027년부터 생활지원 확 바뀐다 … 혼인지원금 100만 원·청년 주거지원 확대",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SNXZqaHhNRXd0Q3V5R3N1QjVOUDViWnpjZUEybzc2MkhjVTgxVm92cWMtcEFremg5ekEtYVNNVUhOajBtWUxxc2RFS3o2eFMxX1MtRTcwRm5HMU9nRTlvVmYwZ0NRbFlRb3c?oc=5",
    "source": "부천포커스",
    "published": "2026-12-31T08:02+09:00",
    "tags": [
     "지원금"
+   ]
+  },
+  {
+   "title": "폭스바겐코리아, '골프 GTI' 탄생 50주년 기념 대학생 AI 영상 광고 공모전 개최",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NQzhIeVRpVFZqSzZzLTFjTVRHVFZ6NEdJeW9pZzllRmN0UXhZcGZPcThpX1BoSTc2UVVtYmhuYkFYX053Z1B5UGkzdjhKb21HUG8xVFJSRDlDSGk2TEE?oc=5",
+   "source": "다나와 자동차",
+   "published": "2026-12-31T03:37+09:00",
+   "tags": [
+    "모집"
    ]
   },
   {
@@ -645,51 +686,6 @@
    "source": "국토일보",
    "published": "2026-12-28T16:50+09:00",
    "tags": []
-  },
-  {
-   "title": "부부 청년농 각자 지원금 받는다…창농 준비기간도 2년으로",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MQlBQNzlaTVc1QmdOWi1mREpRQktDRkswRWFnQnNhSGRMM1pvUTR2bXlSRllCdjZxaTZFbS1BaFpoMlpGRnJQbjBEN0NMaE5rd1NLRksxWFBFVVU?oc=5",
-   "source": "경기일보",
-   "published": "2026-12-28T16:43+09:00",
-   "tags": [
-    "지원금"
-   ]
-  },
-  {
-   "title": "2027년 국가장학금 무엇이 달라질까요?",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xUmlVLWhyVTlRWkhXSEdva1pFaHB6SmZ0RThOb3pDRUFVTW84S2pyTW9zSlIyUlJKMlZONW1rSzhpekhwT0xz?oc=5",
-   "source": "판다랭크",
-   "published": "2026-12-28T16:25+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "청년농 부부에 최대 10억 저리대출…부모 땅 빌려 농사지어도 정착지원금 지급",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ndGd6NExQSXNaeDZIT1hTVGVCYmF1bXlhMXpWSTJqZlFEZEs2d2p0VkxLY2tURkI4Z25WY3ExN1FBbjZuR2djUzBvdVQtYS1Wc0lLQ3Q4LUlJQdIBX0FVX3lxTE5XSHJBYlM0OTZHTzFqRjNPSjVlMXNSd05fTDVqbG1MQ3FndndROFR6VS1GVG12R3d3T1FjaVpuNVVkVHlEYTBoMzRqNkZ4dUFCN09kUzFrVTdoX3VrUGEw?oc=5",
-   "source": "경향신문",
-   "published": "2026-12-28T16:21+09:00",
-   "tags": [
-    "지원금"
-   ]
-  },
-  {
-   "title": "iM뱅크, 2027년 대학생 홍보대사 70명 모집",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93UkJ0YWFRa0UwaHVBYzhsSDZ2TkpLSUVBUWNBdlRHNDJQRkYyWWpCWFNOZU1PT0pIRDc5VG95V1VaNHl2ZFNkTm90T0FqQjhQbV9BZ2FTdDJMUTRpcmtYTndIZ3MyTG830gFrQVVfeXFMTm9Ud1UybTVFNzBqQ25Rb0NuNTBtTEdDN1JWazBaZzdVYWZPbzloRlVocDVob0p4NU1wT3JiMnlOdEtSeC1BYlkyajZaTVVVdjczcnVnVHlmQVN3cXc0dWtDcFhCbDJOanVXRnc?oc=5",
-   "source": "현대경제신문",
-   "published": "2026-12-28T16:15+09:00",
-   "tags": [
-    "모집"
-   ]
-  },
-  {
-   "title": "금강공업, 20년 넘게 대학생 장학금…과천 장애 청년에 교육비",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZQ3dpWkw3SnBVRWdxdF9WcEE4Y0FlaVJnYTN6VUFya1VIWXJ5M01pY0IwUFR6WFEyOXlQZ3lqMEVrT09TMkM3aDJwTjZhTko1OUJrcnJzeTZ5dw?oc=5",
-   "source": "한국경제",
-   "published": "2026-12-28T16:11+09:00",
-   "tags": [
-    "장학금"
-   ]
   }
  ]
 }
