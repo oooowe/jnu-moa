@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T03:12:11+09:00",
+ "updated_at": "2027-01-01T15:37:53+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,57 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "다글로, 대학생 서포터즈 2기 모집",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jSlV6d3R0cEtwQVVJUGNaRGpqd0JnS0JURHF5TkNrZU1TV2JORS1rY1JjX0IwOFppZ2RQV25oQkw5LTVhT011Wjg0MWxGS1gyNmtWMVNEWEltSGp0?oc=5",
+   "source": "www.culturegb.com",
+   "published": "2027-01-01T14:14+09:00",
+   "tags": [
+    "모집"
+   ]
+  },
+  {
+   "title": "2027년 청년이라면 놓치지 말아야 할 지원제도 10선…취업부터 내 집 마련까지",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TMFlZNDJ0ckhkYlFUQlNKOG55Q2hEcFM1YVdPZmpJYUJFSE4wOEVfQ1lkSW1qS2F1bV9tMHFSQVVUV3dieTdxUkUybVlUZGpUZnM2TkFvbUJlczhpaXpYbDJ2Vm94bUVNVXZieTBBaw?oc=5",
+   "source": "강릉뉴스",
+   "published": "2027-01-01T13:00+09:00",
+   "tags": []
+  },
+  {
+   "title": "지역사랑상품권 국비 지원 2배…청년 생애최초 주택 취득세 감면 확대",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBORk0yWEhsYjZ4Smt3bHZWRGZBQWE5aHo3SGFkVUJEdW5CQWVkY2lYSXItdWNQOWxIUjFEVl9SWVF4NGllSlpKSTl0R0Q3cTRSYXNhWTgzR25jZw?oc=5",
+   "source": "세계비즈",
+   "published": "2027-01-01T12:46+09:00",
+   "tags": []
+  },
+  {
+   "title": "고흥군교육발전위원회, 지역 대학생 629명에 장학금 8억 8822만 원 지원",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pMm4zODBPckZMNXJtalRyY1dPNGVveTVtSHZqclN2XzlTY1JwZ2x5eHV5TVI0WldfdHhFbWRqVFNYM25WbG1vRjN0QmxiSlJFQno4WUVxUXRHNmZ1Q0VBNjRzeDFHWFRlcmxzdg?oc=5",
+   "source": "베이비뉴스",
+   "published": "2027-01-01T12:45+09:00",
+   "tags": [
+    "장학금",
+    "지원금"
+   ]
+  },
+  {
+   "title": "2027년 청년 취업지원금 최대 1,800만원…나도 받을 수 있을까",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yT2ViNFZKOVU3Y3E5LXlpbEhfdWtsbDBkWm0wWWRPcmpyOHU3aTVtV2VKS2hkWGVJR2ZiRTFuaUZhWnlVVGxGSE9aTHo2MnBjd1VEb1YwSFFtUnJETkpfSUhLYlNLQVFTdkNvTWswcw?oc=5",
+   "source": "강릉뉴스",
+   "published": "2027-01-01T12:45+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
+  {
+   "title": "청년 첫 집 취득세 300만원 감면…정부 혜택 자동신청 확대",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0WDZoMkdnX3NIZ1YxVmtKemE5VnJjZk9PMTVIdldyNFZwZEVfV2d4aUZEaVBZaWZIX1JwN3d1cUh3TzdhaS1lV0RmRV9QS2s3ZGpfZUpzVVE4LVRpdTh2a1ZjRFJWOV8xUEHSAW9BVV95cUxQR1NXanA1UkpDM2EySjNQNVRzbU12OTdKNGt6OWU3Ujl2TmZERTlYNS16enpXWVFuVVk5VWthVGJwcXhHellCNWNCdW5WNW1ab1ZfWmM0amFnQXlhUzlic3FLN01Ea1FydTYyc3pRUWc?oc=5",
+   "source": "머니투데이",
+   "published": "2027-01-01T12:00+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
   {
    "title": "[27년 달라지는 경제제도③] 월세 세액공제 한도 1400만원…청년 전세보증금 최대 2억4000만원 지원",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44dFlLRXh2aWxBWTZid0hmM3NQQWs2SkYxdmJpZEdvVnNfMExPVXhpVHJjUVQwZmVENFBwNzJobThaMUthVFNJZXJ6eGU3S3JXc3Q1THI5Vy03UDRhUVloOUlsTms?oc=5",
@@ -23,6 +74,16 @@
    "source": "뉴스인뉴스",
    "published": "2026-12-31T18:15+09:00",
    "tags": [
+    "지원금"
+   ]
+  },
+  {
+   "title": "고흥군교육발전위원회, 대학생 629명에 장학금 8억8822만원",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82NHNWLU4tU0lTVlBna1FKU2JXSzJIUWZnbzlXbjduVXR6TDJLSUlYZG5jWEUzdW9VbFBkMWJ4VG81dGNJbjU3X0x4ZnQ2UUdJblVyLXhjamt3T1ZsUThqbVl4Nlc1d2hscTEyUmV0a1gwUlE?oc=5",
+   "source": "핀포인트뉴스",
+   "published": "2026-12-31T18:00+09:00",
+   "tags": [
+    "장학금",
     "지원금"
    ]
   },
@@ -104,6 +165,15 @@
    "published": "2026-12-31T08:02+09:00",
    "tags": [
     "지원금"
+   ]
+  },
+  {
+   "title": "새내기 대학생 주목!…2027학년도 1학기 국가장학금 1차 신청하세요",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOGkzbGQyNTRTSHdGMlZGZG01bkZzc2VtNlZQR3lneTctSXo2MDY5TnJMbV9LbnY0SXFDMGRjNFZiZWhKMVZHR3hfTU8zM1BjUmhISE9sSHVneFIyWFAzR09JV0N6MXItajZ2U0pOYkliWWRaUExaVFRMUzlwT2I1bVk4TUZ0T28zRkQ3YmpTMFYxMWNVUHRPal9R?oc=5",
+   "source": "대한민국 정책브리핑",
+   "published": "2026-12-31T07:31+09:00",
+   "tags": [
+    "장학금"
    ]
   },
   {
@@ -617,74 +687,6 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zWEo3eUxidF9rM0Iwd2Nnak9ZcENrZkxmN2QtTE5ZRHBtSnFPTmJXZnN3R0hOUEI4UEhqR3NkQlVVVXNEMHF1bVlhRmtVSUtoTjhvdnBNNVVXdHNyQWtYVmNTRW1pVGFSQUE?oc=5",
    "source": "이즈보험",
    "published": "2026-12-28T17:46+09:00",
-   "tags": []
-  },
-  {
-   "title": "청년농 부부 대출한도 5억→ 10억… 정착지원금도 각각 지급",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NazJyZDU3NXlBaEJmYkZwMFMtR05iUHVOU1VRTnhJUkJ6YUJwclZLazd4X0xyUVByX0V3Y3ItbWd2NFIxVkl4cXVlZW9fNUdFTHVNM2FjT0huSXFUaHRXVmFkWUU2NkFhZFJSU0hB?oc=5",
-   "source": "아시아투데이",
-   "published": "2026-12-28T17:37+09:00",
-   "tags": [
-    "지원금"
-   ]
-  },
-  {
-   "title": "강릉 상생포럼, 미래인재 육성 장학금 1천만 원 기탁",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YNFNON0NBRVBDb09aOWZob2x3ZWIyQjJHSmdQcUlvdjFQQ204clFHRXE4NXNUS04yYXQxeVhqaWZ5Z1VUcEZ3TS1wd0I3UUFyS0lRNzU3OWI2cC1XSGQwUnFpVjVOTGxwLXc?oc=5",
-   "source": "강릉넷TV",
-   "published": "2026-12-28T17:34+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "iM뱅크, 대학생홍보대사 70명 모집...홍보·금융교육 2개 분야",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXbkF3eVlVRmNBSUNFUm9oQUdQSUI1YXdxYnppLTFJd2xtQUJyOG41Y0IzcHhhcDR1U2sxcXcyZTg3YV9tVzBnMDNFNGNXX2loWXZubEFVcnBvNTl2SVRJeXg0QmxteF9BVHRmS2xR?oc=5",
-   "source": "국제뉴스",
-   "published": "2026-12-28T17:29+09:00",
-   "tags": [
-    "모집"
-   ]
-  },
-  {
-   "title": "청년농 지원 문턱 낮춘다…부부 각각 지원하고 부모 농지 임차도 인정",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FUTRoQ29DZ2FrdkFGbUhKb3lHQlVON3Nxa1REa3VOMXNfZG5qR0F0UzE4XzJ1WGNMLUpGX0lkOXRCZkRIWmdBWTBEaldXTkV3TDdwX182Tjc4UWpQMlREN2Yta0VvVWl3dl9kT2ZHcw?oc=5",
-   "source": "기호일보",
-   "published": "2026-12-28T17:21+09:00",
-   "tags": []
-  },
-  {
-   "title": "iM뱅크, '2027년 iM대학생홍보대사' 70명 모집",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40Q1VVdlAxd1hSclVlOHJDRUo3bnBYS2F1WUdoM2FOcE9aenNKNXBiOG5aOU1wYk43eHg2T3U3TkRKZFprUXc5MURzZWF5VGI1OXVZZmNpTFFnRERw?oc=5",
-   "source": "뉴스핌",
-   "published": "2026-12-28T17:17+09:00",
-   "tags": [
-    "모집"
-   ]
-  },
-  {
-   "title": "청년농 부부 3년간 최대 7200만원 지원…금리 1.5% 대출 한도 10억",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RcmduSnBETGN4YTdFdGI4ZWw0VU5GVkI1bFBTdHZySVJpTWVWOWlMNXdCNFZpMVlNT3BHUHA4Q0lvQzlQWHhHQ3F6V1FVb1AzTnRsYlQtQTNsVkE5NjdIMEloYw?oc=5",
-   "source": "쿠키뉴스",
-   "published": "2026-12-28T17:14+09:00",
-   "tags": [
-    "지원금"
-   ]
-  },
-  {
-   "title": "캠퍼스파트너, 중·고등학생·대학생 대상 학교별 할인 서비스 운영",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tdlRCbEpXV3Nub2Q4Z09jVUFZZ2MwVFFKNjJoQmFlYlE3UDZ5T0tQMVhUbVVxWEtTNjlzcWZCeTRaSmVFRFl1MFFNN19zQXI0anNSRWtXSjdPaU1ZT1U2TjlWMjdYLTlv?oc=5",
-   "source": "공감신문",
-   "published": "2026-12-28T17:02+09:00",
-   "tags": [
-    "할인"
-   ]
-  },
-  {
-   "title": "한국승강기안전공단, 지역공부방 봉사활동 참여 대학생 지원… 지역 인재 양성 지속 확대한다",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLXzNmZ2pfclBweEVfYm1QZTJOMy13YUFiWC1yTUdpaGRJbHdfN3gyZFc2YkZxZGxvWFBYczB5RV9FckFrc2lKUHFPbmt6ZE5TMmh0N3JCUk5wa3A1T2N6RE1YZXY?oc=5",
-   "source": "국토일보",
-   "published": "2026-12-28T16:50+09:00",
    "tags": []
   }
  ]
