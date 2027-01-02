@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T07:11:28+09:00",
+ "updated_at": "2027-01-02T19:11:35+09:00",
  "queries": [
   "대학생 혜택",
   "대학생 장학금 신청",
@@ -8,6 +8,70 @@
   "청년 할인 혜택"
  ],
  "items": [
+  {
+   "title": "[놓치면 손해] 강원도 청년월세 지원, 35~39세도 받는다…최대 480만원",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RNExuYWdVeHJRd0pvMnhpZTk5bGE0aEo4Uzhvc21qSXJyWlotRlBibUhLT3pPT0FoVTlKSHlweC1rOGV0YVFtbk9KRXFsM292RndMLTdDb1p3SW5aNXotQUYwOThFMFNVR0JJaXFGcw?oc=5",
+   "source": "강릉뉴스",
+   "published": "2027-01-02T17:48+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
+  {
+   "title": "[놓치면 손해] 2027 국가장학금 1차 신청 1월 7일 마감…놓치면 어떻게 되나",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PNlhhd0ZzdnduYmkza3hNTEhVMVpZQXNkalphSmhmVkVyQWt5SkJQa3ZIY01Qby1CRS1ZLU05U2cwWmFwdTBFYk9lNWNHRFRhUV9ONjFsdGJMX3V0V0YxV0lmbmpYUXNrbFdTbmhPRQ?oc=5",
+   "source": "강릉뉴스",
+   "published": "2027-01-02T16:28+09:00",
+   "tags": [
+    "장학금"
+   ]
+  },
+  {
+   "title": "청년 취득세 감면 확대…정부 지원금도 자동신청",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6eHhScjBfQkwxN3RaRDQ1cG9aaG9tbHJHaHpRMXJ0VmJGbWRlTG5Xc1lDZGt3VmxwUVk5LXJhRUxpMFBKUXBUdWJadlhzQ1Fyd1lpa3hjTjRjNnM?oc=5",
+   "source": "더시사법률",
+   "published": "2027-01-02T13:00+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
+  {
+   "title": "청년일자리도약장려금 누가 얼마 받나… 지방 최대 1,800만원과 신청 조건",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16dkpMdE1MdHB4T2JpUlRkYkc0c2VLUFlJSDBsS2JMcUFoX1A4WlJhLTBJdmVZWGMtSDFTRk45Ym5aeGoyakFMRWNqQzZaYXhqWkppWlpsS0ljWW5hdmNvbE8yOTZXajl1Tk9n?oc=5",
+   "source": "https://www.diarypoint.com/",
+   "published": "2027-01-02T12:41+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
+  {
+   "title": "혼인신고만 해도 100만원…청년 월세 稅혜택 최대 88만원 늘어 [Pick코노미]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfNHZfZWxDQnM3RU0teF9SRzFuUUY4MUJwb2YwaTlINkVMNVE1X1lIRzc0Tm5maFhoQldIODBKZDZ3RDNxbzJPbWpMZDhPWlJjTGfSAVNBVV95cUxNOHg5MmR2SXVBUHZMa1BUcThVVUhvUkN0YVo3UG45alNtLTFKQllxSllYTHZBc3Iza2xjdHBIWS04cFpSWTE0OUZ2T0RsUWdoV3hGMA?oc=5",
+   "source": "서울경제",
+   "published": "2027-01-02T08:00+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
+  {
+   "title": "[사고] 2027 월드코리안장학생 모집… 7월 만주독립운동사적지 탐방",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iZ2lyRjZUVGRja2owV1Yyem93Rk0xb0x4SDVtTExRTTlKRklfQk5TczZYM3cwTzVsdjFNYVp1dFdzdjV0SVZiZ0FiLW1HUWlKTkpaRzgxaDd6eEF0UHEtV1Vqb2JqMGYwcUdLcm9B?oc=5",
+   "source": "월드코리안뉴스",
+   "published": "2027-01-02T07:14+09:00",
+   "tags": [
+    "장학금",
+    "모집"
+   ]
+  },
+  {
+   "title": "도약장려금은 수도권 청년에게도 지급, AI 첫 일자리 지원금은 회사 몫",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CdVNCME5HTzlyaTYxczFxX3ZjdGJKQ3lHOXpFbWlHeUdOMHF3WFlsS3ZYZ0xXbTQ0YlJ6b0EyR2xndWZSZHh6UkVzUjl6X29pOVRGaTlNZTRmVG91V09CdEpSVEkyOUswZ3ViUdIBb0FVX3lxTE5NdGVMWnZ3WEdKZjR1M3lKZnc5ZE9GLXQ2N3BhZmNHV3BZdUdsQTgxc1E5MkxrOTVTb2pWWmp3d3k4djJINm5GdnE0TklYenJOYndOZmc3Q0t3ZnhxM2prRFNpdVRhRDJvdmp0SnNkZw?oc=5",
+   "source": "사례뉴스",
+   "published": "2027-01-01T21:54+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
   {
    "title": "[신년사] 육동한 춘천시장, 청년 첫 일자리·창업 지원 약속",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBINTF1NnE0XzJsQlU2akpyVkUxRVRXNGd0Wl9CWENuTGtqcGVOUjRVZ1BjSXMzWEJ6ZzAzN0dKREwwU2xwR2trUTRKR0NyOW9Ka3hHNHR5Tkh5VVMtclRIQXZtZkpuck1uaGNR?oc=5",
@@ -42,6 +106,13 @@
    "tags": [
     "모집"
    ]
+  },
+  {
+   "title": "[2027 청년지] 교육 · 문화 · 생활 지원 확대… AI도 지원",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zY2ZmTXg4UHp2V0k4a0FleGQ1X1RmNVd2dGM2VGE5NTdHN0NxQ2xqa3p5b19sd2k4RkdZR0U0WE1NZEhiZlgwSlNmUE05d1RNaXhVOXNvTmFsXzNKRVJkTW45Mkdkd9IBakFVX3lxTE1Mcl9UVjFFREJnUWZ2c0xQZ1RSQ2xXdmRmMUF2cDNYZGVxNTdyZFd0RFJheGt2dFUtMjR5N3o2SzJzTGxUekZTQUxPeUtvYTg2WjRQY29hemQ2OTJnRk5MWDhTOE5SeGxmMmc?oc=5",
+   "source": "파인드비",
+   "published": "2027-01-01T13:46+09:00",
+   "tags": []
   },
   {
    "title": "2027년 청년이라면 놓치지 말아야 할 지원제도 10선…취업부터 내 집 마련까지",
@@ -130,6 +201,26 @@
    "tags": [
     "장학금",
     "지원금"
+   ]
+  },
+  {
+   "title": "화성시청년지원센터, 1월 12일까지 무료 심리검사·상담 ‘인사이드미’ 참여자 130명 모집",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1CYVY4VzF3VnNTcWJXS0F3bU5WTGpMRUxnZEFwVzMtc0s4YWR0cjhLeUdUYTRaYzVNdnZsNUFTaUxhRmNhamFfWGNLMnZDcHV1?oc=5",
+   "source": "뉴스미터",
+   "published": "2026-12-31T17:55+09:00",
+   "tags": [
+    "할인",
+    "모집"
+   ]
+  },
+  {
+   "title": "제주시, 1월 27일까지 일반형·청년창업형 후계농업경영인 모집",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTVnFVTlNUNlI5Tjd6SzhncjdwYTA2ZE5JMlU4S1RwSlJJN2M1aFBQQlVqSktqc3lrWXFQRDhUN0NkcEs2VFJySTBTcTlKR3RD?oc=5",
+   "source": "뉴스미터",
+   "published": "2026-12-31T17:49+09:00",
+   "tags": [
+    "제주",
+    "모집"
    ]
   },
   {
@@ -585,6 +676,15 @@
    "tags": []
   },
   {
+   "title": "노동부, 청년 1000명 'AI 첫 경력' 지원…인건비 월 최대 225만원",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SWnpKNkJ0R2hZUjdIeUhsYjFuZC10c0dFWDBGSW5WU1dzV3MwLXNCMHM5RlJ3SWtLUmpGbm94eUFUOEtvVldYaVFqdDdPQQ?oc=5",
+   "source": "전자신문",
+   "published": "2026-12-29T14:14+09:00",
+   "tags": [
+    "지원금"
+   ]
+  },
+  {
    "title": "2027 청년문화예술패스 신청 대상 및 지원금 정리",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrd0NMU0JqZGNhLTFBX2NKOWxzY01vZ1RBXzJVbVBlOWM3a3ZYNzlmd3R2Q1hWMkNzc19tYXNmdEpxQW5UdWN4LTc5VU5GaUtKU2ZjajJiTGhNQ0ZIM3RRWGNMWEt6b1dxUzl1MHc4cjYxQQ?oc=5",
    "source": "톱스타뉴스",
@@ -599,103 +699,6 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXN01OZXpVTHZid3Y5TVZfM3RZOWdoWmRCLU9SVWdqemhjRHpJd2pTTEoxSl9vV2RFTFNXbHV4dkN0MDNfaC13a28wRzUydjdHUmtFVEJrbFB3Q182cld4MS1CWHlUT3pDdkd0LVNhaE1aZw?oc=5",
    "source": "월간친환경",
    "published": "2026-12-29T12:54+09:00",
-   "tags": []
-  },
-  {
-   "title": "국가장학금 1차 신청 내년 1월 7일 마감···신입생도 신청해야",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iUmc5b1lxNjRJTlpNZUZYaThXQzk4SzBSYTZfYVFjZkhtWjU5SFZuUV9ORkJGbUZyVVREel9KYjVIYno0NmFSbE1VQXdaaUJTX0YzdkVXRGk?oc=5",
-   "source": "경북신문",
-   "published": "2026-12-29T12:52+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "예비 대학생·학부모 필독! 2027 1학기 국가장학금 신청 가이드 & 12월 31일 23시 30분 연말정산 마감 체크",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCTHFNMC0zNllIYWpwSzJxbmJDVW51Q0RyYlZIR0xYMk9rQ18tRzZuWHJ6RkF1MU1nWVpGNlpORWIxQkdJWW92TDhWYXRwSkRXSm5Ta3Z3?oc=5",
-   "source": "고향사랑기부제 위기브",
-   "published": "2026-12-29T11:39+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "내달 7일까지 국가장학금 1차 신청…지방 국립대 신입생도 필수",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCSU91Z1EwU2VWWGdldEg2LTJaTlJ6VDRqdlE5RS1lMFNVb2JlNUtaeEZvRlcxNXExbUFlbkV1bjIwbktIaGp0cDE2aUNEMHNQRFpQTHliY093SktzV1dWdtIBeEFVX3lxTE9iX21RRTdBQkE0bGp1RWM0TG9KZ2FCYUN2cHdGQ19vSFVHWXV3RlIxS1VINW03UE9Qd0xpS0pRRTNMeEwzQ1YwSDN6ajhkWmdRTVFhQ0Rway11emlnaE92eUtGdkg0ellCZWFFOXg5cTM4VkppVFNuYw?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-29T11:01+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "2027학년도 1학기 국가장학금 1차 신청 내년 1월 7일 오후 6시 마감",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94emxTNEpZVUNJNG9HVUNpelp3ZDBMUHFRWEQ1dURyZlFVSGJkd3I2cHZmMzUtOWkwNkxmWWsxeHp3cE1xNlMtZ1I4aFRfX3BVcTlLMjFqYw?oc=5",
-   "source": "디시인사이드",
-   "published": "2026-12-29T10:49+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "내년 1학기 국가장학금 1월 7일 신청 마감…지방 국립대생도 필수",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVb3ZiUjJBQnNoOEhaSUJydVJQUUVRVXprVlB4NXZEb0NSWGM2czc4QlI2VXhLajJ5QWJsdUlIUWhwVzQ5dnkyQ2xMZG5seW1JV0xqRUVBbjZnZw?oc=5",
-   "source": "뉴스1",
-   "published": "2026-12-29T10:36+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "[전주시] 청년 1인 소상공인·농어업인 출산 시 최대 90만 원 지원",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jNE45c1p3NjF0OGU2TDB2TF9PS0EyaTdhLVI3SFQ5WDg3Zmx4RTdCc0JvYkJDQkI0OUVaRWxsaExKUFFCNWJuQm9nZDloMlNIY2w1ZVhiR2l2Q09oZ25GV0VyaU9rakF2?oc=5",
-   "source": "투데이안",
-   "published": "2026-12-29T10:35+09:00",
-   "tags": [
-    "지원금"
-   ]
-  },
-  {
-   "title": "iM뱅크, ‘2027년 iM대학생홍보대사’ 모집…브랜드마케팅·금융 교육 분야 70명 선발",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kTHRkU05nMmtIUkVPa2p2RVNlaC1nRUVXRmJlSkJLY2VEVWlEVS1oM3F4blloWmtuTXBBV2VQa3lTYWdZVWtuakdZLWtyUWlKVGc?oc=5",
-   "source": "더나은미래",
-   "published": "2026-12-29T10:23+09:00",
-   "tags": [
-    "모집"
-   ]
-  },
-  {
-   "title": "국가장학금 1차 1월 7일 마감, 합격 전에도 신청 가능",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQVHg4VUUzUGl4VTEzRC1MN0dHR0RJUXdOeTRjaThfTU5USGE5TnpEcnBreXYteUt6TjE4NmZWVmxqa1Jtdll2dFBidFZxX01l?oc=5",
-   "source": "경남포스트",
-   "published": "2026-12-29T09:58+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "영통발전연대, 영통구에 장학금 ․ 난방용품 기탁하며 이웃사랑 실천",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IcExVYXprMXo0SzlSSlo5bDU2S3BtZS1WRndWdTRtWERxVGFIWFZtbFNZLUNqN0I0dFE1NzlFY3NZYmU3MGRhOWR3dmIxeUk2bU9KN0s1czdiWXJwajVr?oc=5",
-   "source": "누리일보",
-   "published": "2026-12-29T09:50+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "수원시 영통구 영통발전연대,영통구에 장학금 ․ 난방용품 기탁하며 이웃사랑 실천",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hWlZMTVdZWEhmdG1oak1obnRCVXQ1Wkd5b2h0dnNIeHA3ZXUxN3pOQzlOSS1VaTdfd21xTXRhLWNBa19QSklyUTZSRVh6b2o5ckZyWkpXclVHSDRZMkdMam9tNEozTkZZYm13?oc=5",
-   "source": "일간투데이",
-   "published": "2026-12-29T09:24+09:00",
-   "tags": [
-    "장학금"
-   ]
-  },
-  {
-   "title": "청년농 지원 문턱 낮아진다… 부모 농장 임차해도 지원 가능",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qOE9XWEZmOGljWVF2Sk5tcGFlLUl2SDk3WkVlRWlrelRvQWhnclFUWE9TMkNlOWxwc0xZNWhpUkxWNENja0s1b1N2c25CeHdBQVNGdXgtY0QyLUkzWG5BOEJSSmJjNTJj0gFsQVVfeXFMTU1xZURQNXZYR3Z6T2JGczgzbDNiN25zbHJ0aXVXTmlOYm8zZ1AyU3poazE4cEFDYndqcUtrcWJUaUxnTnp0YlVSWkhJOG5yVHBqaWVBdWNCWmthT0NNOXg0R3BoZHM5d21jQWM4?oc=5",
-   "source": "한돈뉴스",
-   "published": "2026-12-29T05:41+09:00",
    "tags": []
   }
  ]
