@@ -1,14 +1,14 @@
 {
- "updated_at": "2027-01-02T07:11+09:00",
+ "updated_at": "2027-01-02T11:54+09:00",
  "place": "제주 아라캠퍼스",
  "source": "MET Norway",
  "current": {
-  "temp": 3.0,
-  "wind": 12.9,
-  "humidity": 71,
-  "code": "cloudy",
-  "icon": "☁️",
-  "desc": "흐림"
+  "temp": 3.6,
+  "wind": 12.8,
+  "humidity": 65,
+  "code": "lightsleet",
+  "icon": "🌨️",
+  "desc": "진눈깨비"
  },
  "daily": [
   {
@@ -16,17 +16,17 @@
    "min": 2,
    "max": 4,
    "rain_mm": 1.7,
-   "wind_max": 13.8,
-   "code": "lightsleetshowers_day",
+   "wind_max": 13.9,
+   "code": "lightsleet",
    "icon": "🌨️",
    "desc": "진눈깨비"
   },
   {
    "date": "2027-01-03",
-   "min": -1,
+   "min": -2,
    "max": 2,
-   "rain_mm": 3.2,
-   "wind_max": 11.2,
+   "rain_mm": 3.4,
+   "wind_max": 11.3,
    "code": "lightsleet",
    "icon": "🌨️",
    "desc": "진눈깨비"
@@ -36,8 +36,8 @@
    "min": 0,
    "max": 7,
    "rain_mm": 4.5,
-   "wind_max": 9.0,
-   "code": "lightrainshowers_night",
+   "wind_max": 9.1,
+   "code": "lightrainshowers_day",
    "icon": "🌦️",
    "desc": "약한 소나기"
   },
@@ -45,9 +45,9 @@
    "date": "2027-01-05",
    "min": 1,
    "max": 4,
-   "rain_mm": 3.6,
-   "wind_max": 6.4,
-   "code": "lightsleet",
+   "rain_mm": 3.9,
+   "wind_max": 10.7,
+   "code": "lightsleetshowers_day",
    "icon": "🌨️",
    "desc": "진눈깨비"
   }
